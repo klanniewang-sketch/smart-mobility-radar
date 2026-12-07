@@ -2,12 +2,8 @@ name: Daily Update, Validate & Deploy to GitHub Pages
 
 on:
   schedule:
-    # 每日定时更新：北京时间 06:15 (UTC 22:15)
-    - cron: '15 22 * * *'
-    # 每周一定时生成周报：北京时间周一 06:30 (UTC 周日 22:30)
-    - cron: '30 22 * * 0'
-    # 每月 1 日定时生成月报：北京时间每月 1 日 08:00 (UTC 00:00)
-    - cron: '0 0 1 * *'
+    # 每周一定时更新与周报生成：北京时间周一 06:15 (UTC 周日 22:15)
+    - cron: '15 22 * * 0'
   workflow_dispatch:
     inputs:
       mode:
@@ -67,9 +63,8 @@ jobs:
             RUN_MODE="${{ github.event.inputs.mode }}"
           elif [ "${{ github.event_name }}" = "schedule" ]; then
             case "${{ github.event.schedule }}" in
-              "30 22 * * 0") RUN_MODE="weekly" ;;
-              "0 0 1 * *")   RUN_MODE="monthly" ;;
-              *)             RUN_MODE="daily" ;;
+              "15 22 * * 0") RUN_MODE="weekly" ;;
+              *)             RUN_MODE="weekly" ;;
             esac
           else
             # push 到 main 分支时默认以 dry_run 模式执行校验与部署，避免代码改动意外消耗 API 额度
