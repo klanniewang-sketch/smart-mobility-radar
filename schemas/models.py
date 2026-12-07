@@ -41,6 +41,29 @@ SIGNAL_CLASSIFICATIONS = {
 }
 CREDIBILITY_LEVELS = {"high", "medium", "pending"}
 OPPORTUNITY_GRADES = {"S", "A", "B", "C", "pending"}
+EVENT_STATUSES = {
+    "confirmed",
+    "registration_open",
+    "upcoming",
+    "to_be_announced",
+    "recurring_watch",
+    "registration_closed",
+    "postponed",
+    "cancelled",
+    "ended",
+}
+EVENT_ARCHIVE_STATUSES = {"ended", "postponed", "cancelled"}
+EVENT_REGION_GROUPS = {"domestic", "international"}
+TIANJIN_MATCH_LEVELS = {"high", "medium", "low"}
+OUTREACH_PRIORITIES = {"P0", "P1", "P2"}
+EVENT_SCORE_DIMS = (
+    "tianjin_match",
+    "target_companies",
+    "executive_access",
+    "matchmaking_value",
+    "industry_influence",
+    "cost_convenience",
+)
 
 SECRET_LEAK_PATTERNS = [
     re.compile(r"\bsk-[A-Za-z0-9]{20,}\b"),
@@ -160,6 +183,31 @@ if HAS_PYDANTIC:
         last_run_at: str
         status: str
         counts: Dict[str, Any]
+
+    class EventModel(_FlexibleModel):
+        id: str
+        name: str
+        event_type: str
+        industry: str
+        date_display: str
+        country: str
+        city: str
+        region_group: str
+        status: str
+        registration: Dict[str, Any]
+        resources: Dict[str, Any]
+        ai_analysis: Dict[str, Any]
+
+    class ChannelModel(_FlexibleModel):
+        id: str
+        name: str
+        category: str
+        region: str
+        website: str
+        background: str
+        tianjin_match_level: str
+        official_contact: str
+        source_url: str
 
 
 # --- Helper Validators ---
@@ -506,6 +554,260 @@ def validate_opportunity_item(
         result.add_warning(f"{ctx}: company_id '{cid}' not found in companies.json")
 
 
+def validate_event_item(
+    item: Any,
+    idx: int,
+    company_ids: set[str],
+    channel_ids: set[str],
+    result: ValidationResult,
+    *,
+    is_archive: bool = False,
+) -> None:
+    prefix = "archive_events" if is_archive else "events"
+    ctx = f"{prefix}[{idx}]"
+    if not isinstance(item, dict):
+        result.add_error(f"{ctx}: must be an object")
+        return
+    if HAS_PYDANTIC:
+        _validate_with_pydantic(EventModel, item, ctx, result)
+
+    _check_required_keys(
+        item,
+        [
+            "id",
+            "name",
+            "event_type",
+            "industry",
+            "date_display",
+            "country",
+            "city",
+            "region_group",
+            "status",
+            "registration",
+            "resources",
+            "ai_analysis",
+        ],
+        ctx,
+        result,
+    )
+    status = item.get("status")
+    _check_enum(status, EVENT_STATUSES, "status", ctx, result)
+    if is_archive and status not in EVENT_ARCHIVE_STATUSES:
+        result.add_error(
+            f"{ctx}: archived event status='{status}' must be one of {sorted(EVENT_ARCHIVE_STATUSES)}"
+        )
+    _check_enum(item.get("region_group"), EVENT_REGION_GROUPS, "region_group", ctx, result)
+
+    start_date = item.get("start_date")
+    end_date = item.get("end_date")
+    if status in {"to_be_announced", "recurring_watch"}:
+        if start_date is not None or end_date is not None:
+            result.add_error(
+                f"{ctx}: unannounced event (status='{status}') must have start_date=null and end_date=null"
+            )
+    if isinstance(start_date, str) and isinstance(end_date, str) and start_date > end_date:
+        result.add_error(f"{ctx}: start_date '{start_date}' is after end_date '{end_date}'")
+
+    website = item.get("website")
+    if website and not _is_valid_url(website):
+        result.add_error(f"{ctx}: website must be a valid http(s) URL")
+
+    resources = item.get("resources")
+    if isinstance(resources, dict):
+        for group_key in ("exhibitors", "attendees", "speakers"):
+            entries = resources.get(group_key, [])
+            if isinstance(entries, list):
+                for e_idx, entry in enumerate(entries):
+                    if not isinstance(entry, dict):
+                        continue
+                    ectx = f"{ctx}.resources.{group_key}[{e_idx}]"
+                    if not _is_non_empty_str(str(entry.get("edition", ""))):
+                        result.add_error(f"{ectx}: missing 'edition' (must distinguish past vs current edition)")
+                    if not _is_valid_url(entry.get("source_url")):
+                        result.add_error(f"{ectx}: source_url must be a valid http(s) URL")
+                    cid = entry.get("company_id")
+                    if cid and company_ids and cid not in company_ids:
+                        result.add_error(f"{ectx}: company_id '{cid}' not found in companies.json")
+
+    ai = item.get("ai_analysis")
+    if isinstance(ai, dict):
+        grade = ai.get("grade")
+        _check_enum(grade, OPPORTUNITY_GRADES, "ai_analysis.grade", ctx, result)
+        _check_enum(ai.get("credibility"), CREDIBILITY_LEVELS, "ai_analysis.credibility", ctx, result)
+        if not isinstance(ai.get("is_provisional"), bool):
+            result.add_error(f"{ctx}: ai_analysis.is_provisional must be a boolean")
+
+        breakdown = ai.get("score_breakdown")
+        total_score = ai.get("total_score")
+        if not isinstance(breakdown, dict):
+            result.add_error(f"{ctx}: ai_analysis.score_breakdown must be an object")
+        else:
+            numeric_vals: List[float] = []
+            for dim in EVENT_SCORE_DIMS:
+                if dim not in breakdown:
+                    result.add_error(f"{ctx}: ai_analysis.score_breakdown missing '{dim}'")
+                else:
+                    val = breakdown[dim]
+                    if val is not None:
+                        if not isinstance(val, (int, float)) or val < 0:
+                            result.add_error(f"{ctx}: score_breakdown.{dim} must be >= 0 or null")
+                        else:
+                            numeric_vals.append(float(val))
+            if grade == "pending":
+                if total_score is not None and not isinstance(total_score, (int, float)):
+                    result.add_error(f"{ctx}: total_score must be null or numeric when grade='pending'")
+            else:
+                if not isinstance(total_score, (int, float)) or not (0 <= total_score <= 100):
+                    result.add_error(f"{ctx}: ai_analysis.total_score must be in [0, 100]")
+                elif len(numeric_vals) == len(EVENT_SCORE_DIMS):
+                    if abs(sum(numeric_vals) - float(total_score)) > 1e-6:
+                        result.add_error(
+                            f"{ctx}: score_breakdown sum ({sum(numeric_vals)}) != total_score ({total_score})"
+                        )
+
+        for cid in ai.get("target_company_ids", []) or []:
+            if cid and company_ids and cid not in company_ids:
+                result.add_error(f"{ctx}: target_company_ids '{cid}' not found in companies.json")
+        for ch_id in ai.get("partner_channel_ids", []) or []:
+            if ch_id and channel_ids and ch_id not in channel_ids:
+                result.add_error(f"{ctx}: partner_channel_ids '{ch_id}' not found in channels.json")
+
+
+def validate_channel_item(
+    item: Any, idx: int, company_ids: set[str], result: ValidationResult
+) -> None:
+    ctx = f"channels[{idx}]"
+    if not isinstance(item, dict):
+        result.add_error(f"{ctx}: must be an object")
+        return
+    if HAS_PYDANTIC:
+        _validate_with_pydantic(ChannelModel, item, ctx, result)
+
+    _check_required_keys(
+        item,
+        [
+            "id",
+            "name",
+            "category",
+            "region",
+            "website",
+            "background",
+            "tianjin_match_level",
+            "official_contact",
+            "source_url",
+        ],
+        ctx,
+        result,
+    )
+    _check_enum(item.get("tianjin_match_level"), TIANJIN_MATCH_LEVELS, "tianjin_match_level", ctx, result)
+    if not _is_valid_url(item.get("source_url")):
+        result.add_error(f"{ctx}: source_url must be a valid http(s) URL")
+    for cid in item.get("linked_company_ids", []) or []:
+        if cid and company_ids and cid not in company_ids:
+            result.add_error(f"{ctx}: linked_company_ids '{cid}' not found in companies.json")
+
+
+def validate_outreach_list(
+    data: Any,
+    company_ids: set[str],
+    all_event_ids: set[str],
+    channel_ids: set[str],
+    result: ValidationResult,
+) -> None:
+    ctx = "outreach_list.json"
+    if not isinstance(data, dict):
+        result.add_error(f"{ctx}: root must be an object")
+        return
+    _check_required_keys(data, ["matched_companies", "candidate_companies"], ctx, result)
+
+    matched = data.get("matched_companies", [])
+    if isinstance(matched, list):
+        for i, m in enumerate(matched):
+            mctx = f"{ctx}.matched_companies[{i}]"
+            if not isinstance(m, dict):
+                result.add_error(f"{mctx}: must be an object")
+                continue
+            _check_required_keys(m, ["company_id", "company_name", "priority"], mctx, result)
+            _check_enum(m.get("priority"), OUTREACH_PRIORITIES, "priority", mctx, result)
+            cid = m.get("company_id")
+            if cid and company_ids and cid not in company_ids:
+                result.add_error(f"{mctx}: company_id '{cid}' not found in companies.json")
+            for eid in (m.get("upcoming_event_ids", []) or []) + (m.get("past_event_ids", []) or []):
+                if eid and all_event_ids and eid not in all_event_ids:
+                    result.add_error(f"{mctx}: event_id '{eid}' not found in events/archive_events")
+            for ch_id in m.get("via_channel_ids", []) or []:
+                if ch_id and channel_ids and ch_id not in channel_ids:
+                    result.add_error(f"{mctx}: channel_id '{ch_id}' not found in channels.json")
+
+    candidates = data.get("candidate_companies", [])
+    if isinstance(candidates, list):
+        for i, c in enumerate(candidates):
+            cctx = f"{ctx}.candidate_companies[{i}]"
+            if not isinstance(c, dict):
+                result.add_error(f"{cctx}: must be an object")
+                continue
+            _check_required_keys(c, ["id", "name", "source_url", "status"], cctx, result)
+            if not _is_valid_url(c.get("source_url")):
+                result.add_error(f"{cctx}: source_url must be a valid http(s) URL")
+            seid = c.get("source_event_id")
+            if seid and all_event_ids and seid not in all_event_ids:
+                result.add_error(f"{cctx}: source_event_id '{seid}' not found in events/archive_events")
+
+
+def validate_action_plans(
+    data: Any,
+    company_ids: set[str],
+    all_event_ids: set[str],
+    channel_ids: set[str],
+    result: ValidationResult,
+) -> None:
+    ctx = "action_plans.json"
+    if not isinstance(data, dict):
+        result.add_error(f"{ctx}: root must be an object")
+        return
+    _check_required_keys(data, ["action_plans", "weekly_channel_report"], ctx, result)
+
+    plans = data.get("action_plans", [])
+    if isinstance(plans, list):
+        for i, p in enumerate(plans):
+            pctx = f"{ctx}.action_plans[{i}]"
+            if not isinstance(p, dict):
+                result.add_error(f"{pctx}: must be an object")
+                continue
+            _check_required_keys(
+                p,
+                [
+                    "event_id",
+                    "event_name",
+                    "grade",
+                    "is_provisional",
+                    "part1_value",
+                    "part2_companies",
+                    "part3_channels",
+                    "part4_schedule",
+                    "part5_prep",
+                    "part6_conclusion",
+                ],
+                pctx,
+                result,
+            )
+            eid = p.get("event_id")
+            if eid and all_event_ids and eid not in all_event_ids:
+                result.add_error(f"{pctx}: event_id '{eid}' not found in events/archive_events")
+            for comp in p.get("part2_companies", []) or []:
+                if isinstance(comp, dict) and comp.get("company_id") and company_ids:
+                    if comp["company_id"] not in company_ids:
+                        result.add_error(
+                            f"{pctx}: part2_companies company_id '{comp['company_id']}' not found in companies.json"
+                        )
+            for ch in p.get("part3_channels", []) or []:
+                if isinstance(ch, dict) and ch.get("channel_id") and channel_ids:
+                    if ch["channel_id"] not in channel_ids:
+                        result.add_error(
+                            f"{pctx}: part3_channels channel_id '{ch['channel_id']}' not found in channels.json"
+                        )
+
+
 def validate_system_status(
     data: Any,
     actual_counts: Dict[str, int],
@@ -649,5 +951,58 @@ def validate_all_data(data_dir: Path, strict_counts: bool = True) -> ValidationR
 
     if system_status is not None:
         validate_system_status(system_status, actual_counts, result, strict_counts=strict_counts)
+
+    # Optional Channels & Events module datasets (validated strictly whenever present)
+    channel_paths = {
+        "events": data_dir / "events" / "events.json",
+        "channels": data_dir / "channels" / "channels.json",
+        "outreach": data_dir / "event-companies" / "outreach_list.json",
+        "action_plans": data_dir / "event-recommendations" / "action_plans.json",
+        "archive_events": data_dir / "event-archive" / "archive_events.json",
+    }
+    if any(p.exists() for p in channel_paths.values()):
+        events_data = _load_json_file(channel_paths["events"], result)
+        channels_data = _load_json_file(channel_paths["channels"], result)
+        outreach_data = _load_json_file(channel_paths["outreach"], result)
+        plans_data = _load_json_file(channel_paths["action_plans"], result)
+        archive_events_data = _load_json_file(channel_paths["archive_events"], result)
+
+        channel_ids: set[str] = set()
+        if isinstance(channels_data, list):
+            for i, ch in enumerate(channels_data):
+                validate_channel_item(ch, i, company_ids, result)
+                if isinstance(ch, dict) and _is_non_empty_str(ch.get("id")):
+                    cid = ch["id"]
+                    if cid in channel_ids:
+                        result.add_error(f"channels[{i}]: duplicate channel id '{cid}'")
+                    channel_ids.add(cid)
+        elif channels_data is not None:
+            result.add_error("channels/channels.json: root must be a list")
+
+        all_event_ids: set[str] = set()
+        if isinstance(events_data, list):
+            for i, ev in enumerate(events_data):
+                validate_event_item(ev, i, company_ids, channel_ids, result, is_archive=False)
+                if isinstance(ev, dict) and _is_non_empty_str(ev.get("id")):
+                    eid = ev["id"]
+                    if eid in all_event_ids:
+                        result.add_error(f"events[{i}]: duplicate event id '{eid}'")
+                    all_event_ids.add(eid)
+        elif events_data is not None:
+            result.add_error("events/events.json: root must be a list")
+
+        if isinstance(archive_events_data, list):
+            for i, ev in enumerate(archive_events_data):
+                validate_event_item(ev, i, company_ids, channel_ids, result, is_archive=True)
+                if isinstance(ev, dict) and _is_non_empty_str(ev.get("id")):
+                    all_event_ids.add(ev["id"])
+        elif archive_events_data is not None:
+            result.add_error("event-archive/archive_events.json: root must be a list")
+
+        if outreach_data is not None:
+            validate_outreach_list(outreach_data, company_ids, all_event_ids, channel_ids, result)
+
+        if plans_data is not None:
+            validate_action_plans(plans_data, company_ids, all_event_ids, channel_ids, result)
 
     return result

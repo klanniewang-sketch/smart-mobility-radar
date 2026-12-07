@@ -1,13 +1,17 @@
 import React, { createContext, useContext, useEffect, useState, useCallback } from 'react';
 import type {
+  ActionPlansData,
   AllRadarData,
   ChainData,
+  ChannelInstitution,
   Company,
   DailyBrief,
+  EventItem,
   FundingEvent,
   HistoryIndexEntry,
   MarketData,
   Opportunity,
+  OutreachListData,
   PeriodicReport,
   PolicyItem,
   SystemStatus,
@@ -24,9 +28,19 @@ interface DataContextValue {
   toggleCompanyBookmark: (id: string) => void;
   bookmarkedOpportunities: string[];
   toggleOpportunityBookmark: (id: string) => void;
+  bookmarkedEvents: string[];
+  toggleEventBookmark: (id: string) => void;
+  bookmarkedChannels: string[];
+  toggleChannelBookmark: (id: string) => void;
   selectedCompanyId: string | null;
   openCompanyDetail: (id: string) => void;
   closeCompanyDetail: () => void;
+  selectedEventId: string | null;
+  openEventDetail: (id: string) => void;
+  closeEventDetail: () => void;
+  selectedChannelId: string | null;
+  openChannelDetail: (id: string) => void;
+  closeChannelDetail: () => void;
   compareIds: string[];
   toggleCompareCompany: (id: string) => void;
   clearCompare: () => void;
@@ -47,6 +61,11 @@ const emptyData: AllRadarData = {
   weeklyReports: [],
   monthlyReports: [],
   historyIndex: [],
+  events: [],
+  channels: [],
+  outreachList: null,
+  actionPlans: null,
+  archiveEvents: [],
 };
 
 const DataContext = createContext<DataContextValue | null>(null);
@@ -80,7 +99,11 @@ export const DataProvider: React.FC<{ children: React.ReactNode }> = ({ children
     'smr_bookmarked_opportunities',
     []
   );
+  const [bookmarkedEvents, setBookmarkedEvents] = useLocalStorage<string[]>('smr_bookmarked_events', []);
+  const [bookmarkedChannels, setBookmarkedChannels] = useLocalStorage<string[]>('smr_bookmarked_channels', []);
   const [selectedCompanyId, setSelectedCompanyId] = useState<string | null>(null);
+  const [selectedEventId, setSelectedEventId] = useState<string | null>(null);
+  const [selectedChannelId, setSelectedChannelId] = useState<string | null>(null);
   const [compareIds, setCompareIds] = useState<string[]>([]);
   const [isCompareOpen, setCompareOpen] = useState(false);
 
@@ -101,6 +124,11 @@ export const DataProvider: React.FC<{ children: React.ReactNode }> = ({ children
       ['weeklyReports', './data/reports/weekly_reports.json'],
       ['monthlyReports', './data/reports/monthly_reports.json'],
       ['historyIndex', './data/archive/history_index.json'],
+      ['events', './data/events/events.json'],
+      ['channels', './data/channels/channels.json'],
+      ['outreachList', './data/event-companies/outreach_list.json'],
+      ['actionPlans', './data/event-recommendations/action_plans.json'],
+      ['archiveEvents', './data/event-archive/archive_events.json'],
     ] as const;
 
     const results = await Promise.allSettled(tasks.map(([, path]) => fetchJson<unknown>(path)));
@@ -128,6 +156,11 @@ export const DataProvider: React.FC<{ children: React.ReactNode }> = ({ children
       weeklyReports: unwrapArray<PeriodicReport>(rawMap.weeklyReports, ['reports', 'weekly_reports', 'items']),
       monthlyReports: unwrapArray<PeriodicReport>(rawMap.monthlyReports, ['reports', 'monthly_reports', 'items']),
       historyIndex: unwrapArray<HistoryIndexEntry>(rawMap.historyIndex, ['entries', 'history', 'items', 'archives']),
+      events: unwrapArray<EventItem>(rawMap.events, ['events', 'items', 'data']),
+      channels: unwrapArray<ChannelInstitution>(rawMap.channels, ['channels', 'items', 'data']),
+      outreachList: (rawMap.outreachList as OutreachListData) ?? null,
+      actionPlans: (rawMap.actionPlans as ActionPlansData) ?? null,
+      archiveEvents: unwrapArray<EventItem>(rawMap.archiveEvents, ['events', 'archive_events', 'items', 'data']),
     });
     setErrors(nextErrors);
     setLoading(false);
@@ -149,6 +182,20 @@ export const DataProvider: React.FC<{ children: React.ReactNode }> = ({ children
       setBookmarkedOpportunities((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));
     },
     [setBookmarkedOpportunities]
+  );
+
+  const toggleEventBookmark = useCallback(
+    (id: string) => {
+      setBookmarkedEvents((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));
+    },
+    [setBookmarkedEvents]
+  );
+
+  const toggleChannelBookmark = useCallback(
+    (id: string) => {
+      setBookmarkedChannels((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));
+    },
+    [setBookmarkedChannels]
   );
 
   const toggleCompareCompany = useCallback((id: string) => {
@@ -175,9 +222,19 @@ export const DataProvider: React.FC<{ children: React.ReactNode }> = ({ children
         toggleCompanyBookmark,
         bookmarkedOpportunities,
         toggleOpportunityBookmark,
+        bookmarkedEvents,
+        toggleEventBookmark,
+        bookmarkedChannels,
+        toggleChannelBookmark,
         selectedCompanyId,
         openCompanyDetail: (id: string) => setSelectedCompanyId(id),
         closeCompanyDetail: () => setSelectedCompanyId(null),
+        selectedEventId,
+        openEventDetail: (id: string) => setSelectedEventId(id),
+        closeEventDetail: () => setSelectedEventId(null),
+        selectedChannelId,
+        openChannelDetail: (id: string) => setSelectedChannelId(id),
+        closeChannelDetail: () => setSelectedChannelId(null),
         compareIds,
         toggleCompareCompany,
         clearCompare,

@@ -553,6 +553,22 @@ def run_pipeline(
             else "DEEPSEEK_API_KEY not configured; preserving existing valid dataset"
         )
         log("INFO", f"Skipping AI analysis: {reason}")
+        # Non-fatal rolling-12-month channels maintenance check
+        channels_summary: Dict[str, Any] = {}
+        try:
+            from scripts.update_channels import run_channels_update
+
+            channels_summary = run_channels_update(
+                data_dir=data_dir,
+                config_dir=config_dir,
+                mode=mode,
+                allow_network=allow_network,
+                client=client,
+            )
+        except Exception as exc:  # noqa: BLE001
+            log("WARN", f"Channels module non-fatal check skipped: {exc}")
+            channels_summary = {"status": "warn", "error": str(exc)}
+
         final_status = "no_new_data" if not failed_sources else "partial"
         if mode != "dry_run":
             update_status_only_on_failure(
@@ -567,6 +583,7 @@ def run_pipeline(
             "status": final_status,
             "raw_items": len(raw_items),
             "reason": reason,
+            "channels": channels_summary,
         }
 
     # Load existing valid datasets into memory (never mutated directly until validation passes)
@@ -723,18 +740,34 @@ def run_pipeline(
         ):
             atomic_write_json(data_dir / rel, json.loads((stage_dir / rel).read_text(encoding="utf-8")))
 
-    # Step 14: Versioned archiving
+    # Step 14: Versioned archiving + non-fatal Channels & Events module update
     archive_snapshot(
         data_dir,
         run_date=run_date,
         summary=f"Pipeline {mode} run ({run_status}): {len(clusters)} clusters processed.",
         status=run_status,
     )
+    channels_summary = {}
+    try:
+        from scripts.update_channels import run_channels_update
+
+        channels_summary = run_channels_update(
+            data_dir=data_dir,
+            config_dir=config_dir,
+            mode=mode,
+            allow_network=allow_network,
+            client=client,
+        )
+    except Exception as exc:  # noqa: BLE001
+        log("WARN", f"Non-fatal channels update error: {exc}")
+        channels_summary = {"status": "warn", "error": str(exc)}
+
     return {
         "status": run_status,
         "clusters_processed": len(clusters),
         "counts": counts,
         "token_usage": budget.to_status_dict(),
+        "channels": channels_summary,
     }
 
 

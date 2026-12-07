@@ -8,6 +8,7 @@ import { TechRadarPage } from './pages/TechRadarPage';
 import { IndustryChainPage } from './pages/IndustryChainPage';
 import { CompaniesPage } from './pages/CompaniesPage';
 import { MarketCapitalPage } from './pages/MarketCapitalPage';
+import { ChannelsPage } from './pages/ChannelsPage';
 import { OpportunitiesPage } from './pages/OpportunitiesPage';
 import { SystemHistoryPage } from './pages/SystemHistoryPage';
 
@@ -24,6 +25,7 @@ export const App: React.FC = () => {
             <Route path="/chain-leaders" element={<CompaniesPage role="chain_leader" />} />
             <Route path="/supporting" element={<CompaniesPage role="supporting" />} />
             <Route path="/market" element={<MarketCapitalPage />} />
+            <Route path="/channels" element={<ChannelsPage />} />
             <Route path="/opportunities" element={<OpportunitiesPage />} />
             <Route path="/system" element={<SystemHistoryPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />

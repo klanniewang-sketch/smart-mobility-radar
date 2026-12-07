@@ -1,0 +1,4351 @@
+[
+  {
+    "id": "evt-ev100-2027",
+    "name": "中国电动汽车百人会论坛（2027）（车百会年会暨智能电动汽车发展高层论坛）",
+    "english_name": "China EV100 Forum 2027",
+    "event_type": "高层峰会与产业论坛",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "高阶智能驾驶",
+      "端到端大模型",
+      "车规级芯片",
+      "固态电池",
+      "汽车出海"
+    ],
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-24",
+    "date_display": "2027年1月22日—1月24日（已官宣）",
+    "country": "中国",
+    "city": "北京",
+    "region_group": "domestic",
+    "venue": "北京国家会议中心",
+    "organizers": [
+      "中国电动汽车百人会（车百会）"
+    ],
+    "co_organizers": [
+      "清华大学",
+      "中国汽车工程学会",
+      "中国汽车工业协会"
+    ],
+    "supporting_units": [
+      "国家部委相关指导单位及行业龙头企业"
+    ],
+    "website": "https://www.chinaev100.com/",
+    "announcement_url": "https://www.chinaev100.com/",
+    "publish_date": "2026-11-20",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "registration_open",
+    "status_change_note": "2027年1月22—24日日程与主题“立足新发展格局实现汽车产业新增长”已官宣，进入参会报名窗口期",
+    "registration": {
+      "start_date": "2026-11-25",
+      "deadline": "2027-01-12",
+      "fee": "专业参会证/企业嘉宾证（以官网公示为准）",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.chinaev100.com/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": true,
+      "one_on_one_booking": true,
+      "official_contact": "官网参会咨询通道：https://www.chinaev100.com/（官方邮箱 info@chinaev100.com）"
+    },
+    "resources": {
+      "exhibitors": [
+        {
+          "name": "华为引望（往届核心展示，2027展位待官宣）",
+          "company_id": "cmp-huawei-yinwang",
+          "booth": "待官宣",
+          "edition": "2026届参考",
+          "source_url": "https://www.chinaev100.com/"
+        },
+        {
+          "name": "地平线（往届核心展示，2027展位待官宣）",
+          "company_id": "cmp-horizon",
+          "booth": "待官宣",
+          "edition": "2026届参考",
+          "source_url": "https://www.chinaev100.com/"
+        }
+      ],
+      "attendees": [
+        {
+          "name": "比亚迪",
+          "company_id": "cmp-byd",
+          "edition": "2026届参考",
+          "source_url": "https://www.chinaev100.com/"
+        },
+        {
+          "name": "小鹏汽车",
+          "company_id": "cmp-xpeng",
+          "edition": "2026届参考",
+          "source_url": "https://www.chinaev100.com/"
+        },
+        {
+          "name": "宁德时代",
+          "company_id": "cmp-catl",
+          "edition": "2026届参考",
+          "source_url": "https://www.chinaev100.com/"
+        },
+        {
+          "name": "轻舟智航",
+          "company_id": "cmp-qcraft",
+          "edition": "2026届参考",
+          "source_url": "https://www.chinaev100.com/"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "王传福",
+          "company": "比亚迪",
+          "company_id": "cmp-byd",
+          "title": "董事长兼总裁",
+          "edition": "2026届往届演讲参考",
+          "source_url": "https://www.chinaev100.com/"
+        },
+        {
+          "name": "余凯",
+          "company": "地平线",
+          "company_id": "cmp-horizon",
+          "title": "创始人兼CEO",
+          "edition": "2026届往届演讲参考",
+          "source_url": "https://www.chinaev100.com/"
+        },
+        {
+          "name": "何小鹏",
+          "company": "小鹏汽车",
+          "company_id": "cmp-xpeng",
+          "title": "董事长兼CEO",
+          "edition": "2026届往届演讲参考",
+          "source_url": "https://www.chinaev100.com/"
+        }
+      ],
+      "investors": [
+        {
+          "name": "蔚来资本",
+          "channel_id": "chn-nio-capital",
+          "edition": "2026届参考"
+        },
+        {
+          "name": "中金公司投行部",
+          "channel_id": "chn-cicc",
+          "edition": "2026届参考"
+        }
+      ],
+      "research_institutes": [
+        "清华大学车辆与运载学院",
+        "中汽中心",
+        "国家智能网联汽车创新中心"
+      ],
+      "associations": [
+        "中国电动汽车百人会",
+        "中国汽车工业协会",
+        "中国汽车工程学会"
+      ],
+      "key_forums": [
+        "高层论坛（主论坛）",
+        "智能汽车与高阶智驾主题论坛",
+        "车规芯片与基础软件分论坛",
+        "汽车国际化与出海论坛"
+      ],
+      "roadshow_projects": [
+        "车百会智能网联创新项目闭门路演（往届常设）"
+      ],
+      "historical_scale": "参会代表超3000人，汇聚部委领导、全球车企董事长及头部供应链CEO",
+      "historical_scale_edition": "2026届",
+      "historical_exhibitors": [
+        "华为引望",
+        "地平线",
+        "黑芝麻智能",
+        "宁德时代",
+        "比亚迪",
+        "德赛西威"
+      ],
+      "historical_source_url": "https://www.chinaev100.com/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "距天津仅30分钟高铁，为2027开年全国规格最高、一把手密度最高的智能汽车盛会，极度适合滨海高新区高规格组团开展高层对接与京津冀外溢招商。",
+      "chain_segments": [
+        "车规级芯片",
+        "高阶智驾算法",
+        "整车链主",
+        "车用OS",
+        "动力电池"
+      ],
+      "target_company_ids": [
+        "cmp-horizon",
+        "cmp-blacksesame",
+        "cmp-huawei-yinwang",
+        "cmp-qcraft",
+        "cmp-momenta",
+        "cmp-neolix",
+        "cmp-trunk"
+      ],
+      "partner_channel_ids": [
+        "chn-ev100",
+        "chn-caicv",
+        "chn-catarc",
+        "chn-nio-capital"
+      ],
+      "meeting_opportunities": "高层论坛茶歇、专题闭门研讨会及百人会政企对接专场提供与董事长/副总裁级决策者直接建联机会。",
+      "executive_participation": "极高（历届为部委领导与主流车企/独角兽创始人必到盛会，2027具体演讲名单待终版议程确认）",
+      "recommended_forums": [
+        "高层论坛（主论坛）",
+        "智能汽车与高阶智驾主题论坛",
+        "车规芯片与基础软件分论坛"
+      ],
+      "priority_companies": [
+        "地平线",
+        "轻舟智航",
+        "Momenta",
+        "黑芝麻智能",
+        "主线科技",
+        "新石器无人车"
+      ],
+      "total_score": 96,
+      "grade": "S",
+      "is_provisional": false,
+      "missing_evidence": [
+        "2027届最终确认演讲嘉宾名单与展位平面图尚未公布（当前基于2026届参考）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 24,
+        "target_companies": 24,
+        "executive_access": 19,
+        "matchmaking_value": 14,
+        "industry_influence": 10,
+        "cost_convenience": 5
+      },
+      "score_rationale": {
+        "tianjin_match": "聚焦高阶智驾、车规芯片与AI大模型，高度契合滨海高新区信创+车规软件招商定位（24/25）。",
+        "target_companies": "覆盖数据库内超过半数核心链主与独角兽（24/25）。",
+        "executive_access": "全国汽车界一把手参会密度最高峰会（19/20）。",
+        "matchmaking_value": "设有政企闭门会与产业对接专场，可由百人会渠道提前预约（14/15）。",
+        "industry_influence": "国家级汽车行业开年风向标盛会（10/10）。",
+        "cost_convenience": "北京国家会议中心举办，京津高铁30分钟直达，差旅成本极低（5/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "委领导带队高规格参会 + 招商专班3天驻场 + 提前通过车百会预约6—8家重点企业闭门拜访",
+      "next_steps": [
+        "2026年12月20日前完成官方注册并对接车百会会员部申请政企交流席位",
+        "锁定地平线、轻舟智航、新石器、主线科技等北京周边靶向企业会期一对一拜访"
+      ]
+    }
+  },
+  {
+    "id": "evt-autoshanghai-2027",
+    "name": "2027第二十二届上海国际汽车工业展览会（Auto Shanghai 2027）",
+    "english_name": "Auto Shanghai 2027",
+    "event_type": "国际A级大型车展与供应链展",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "智能电动整车",
+      "高阶辅助驾驶",
+      "激光雷达",
+      "智能座舱与AR-HUD",
+      "线控底盘",
+      "车规芯片"
+    ],
+    "start_date": "2027-04-23",
+    "end_date": "2027-05-02",
+    "date_display": "2027年4月23日—5月2日（媒体日4月23—24日，已官宣）",
+    "country": "中国",
+    "city": "上海",
+    "region_group": "domestic",
+    "venue": "国家会展中心（上海）",
+    "organizers": [
+      "中国汽车工业协会",
+      "上海市国际贸易促进委员会",
+      "中国国际贸易促进委员会汽车行业分会"
+    ],
+    "co_organizers": [
+      "上海市国际展览（集团）有限公司"
+    ],
+    "supporting_units": [],
+    "website": "https://www.autoshanghai.org/",
+    "announcement_url": "https://www.autoshanghai.org/",
+    "publish_date": "2026-10-15",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "confirmed",
+    "status_change_note": "单数年上海国际车展正式定档2027年4月23日—5月2日，汽车科技及供应链专馆规模预计再创新高",
+    "registration": {
+      "start_date": "2027-02-01",
+      "deadline": "2027-04-20",
+      "fee": "专业观众日门票/媒体证（以官网公告为准）",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.autoshanghai.org/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": true,
+      "one_on_one_booking": true,
+      "official_contact": "官网组委会渠道：https://www.autoshanghai.org/"
+    },
+    "resources": {
+      "exhibitors": [
+        {
+          "name": "华为引望（往届核心参展，2027展位待公布）",
+          "company_id": "cmp-huawei-yinwang",
+          "booth": "汽车科技与供应链馆（待官宣）",
+          "edition": "2025届参考",
+          "source_url": "https://www.autoshanghai.org/"
+        },
+        {
+          "name": "禾赛科技（往届核心参展，2027展位待公布）",
+          "company_id": "cmp-hesai",
+          "booth": "汽车科技与供应链馆（待官宣）",
+          "edition": "2025届参考",
+          "source_url": "https://www.autoshanghai.org/"
+        },
+        {
+          "name": "速腾聚创（往届核心参展，2027展位待公布）",
+          "company_id": "cmp-robosense",
+          "booth": "汽车科技与供应链馆（待官宣）",
+          "edition": "2025届参考",
+          "source_url": "https://www.autoshanghai.org/"
+        },
+        {
+          "name": "德赛西威（往届核心参展，2027展位待公布）",
+          "company_id": "cmp-desaysv",
+          "booth": "汽车科技与供应链馆（待官宣）",
+          "edition": "2025届参考",
+          "source_url": "https://www.autoshanghai.org/"
+        },
+        {
+          "name": "地平线（往届核心参展，2027展位待公布）",
+          "company_id": "cmp-horizon",
+          "booth": "汽车科技与供应链馆（待官宣）",
+          "edition": "2025届参考",
+          "source_url": "https://www.autoshanghai.org/"
+        },
+        {
+          "name": "Momenta（往届核心参展，2027展位待公布）",
+          "company_id": "cmp-momenta",
+          "booth": "汽车科技与供应链馆（待官宣）",
+          "edition": "2025届参考",
+          "source_url": "https://www.autoshanghai.org/"
+        },
+        {
+          "name": "伯特利（往届核心参展，2027展位待公布）",
+          "company_id": "cmp-bethel",
+          "booth": "供应链馆（待官宣）",
+          "edition": "2025届参考",
+          "source_url": "https://www.autoshanghai.org/"
+        },
+        {
+          "name": "保隆科技（往届核心参展，2027展位待公布）",
+          "company_id": "cmp-baolong",
+          "booth": "供应链馆（待官宣）",
+          "edition": "2025届参考",
+          "source_url": "https://www.autoshanghai.org/"
+        }
+      ],
+      "attendees": [
+        {
+          "name": "比亚迪",
+          "company_id": "cmp-byd",
+          "edition": "2025届参考",
+          "source_url": "https://www.autoshanghai.org/"
+        },
+        {
+          "name": "理想汽车",
+          "company_id": "cmp-lixiang",
+          "edition": "2025届参考",
+          "source_url": "https://www.autoshanghai.org/"
+        },
+        {
+          "name": "小鹏汽车",
+          "company_id": "cmp-xpeng",
+          "edition": "2025届参考",
+          "source_url": "https://www.autoshanghai.org/"
+        },
+        {
+          "name": "经纬恒润",
+          "company_id": "cmp-hirain",
+          "edition": "2025届参考",
+          "source_url": "https://www.autoshanghai.org/"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "各参展车企与Tier1高管（2027发布会日程待公布）",
+          "company": "多家链主及Tier1",
+          "company_id": null,
+          "title": "董事长/CEO/CTO",
+          "edition": "2027届待定",
+          "source_url": "https://www.autoshanghai.org/"
+        }
+      ],
+      "investors": [
+        {
+          "name": "蔚来资本",
+          "channel_id": "chn-nio-capital",
+          "edition": "2025届参考"
+        },
+        {
+          "name": "中金公司投行部",
+          "channel_id": "chn-cicc",
+          "edition": "2025届参考"
+        }
+      ],
+      "research_institutes": [
+        "中汽中心",
+        "盖世汽车研究院",
+        "同济大学汽车学院"
+      ],
+      "associations": [
+        "中国汽车工业协会",
+        "中国贸促会汽车行业分会"
+      ],
+      "key_forums": [
+        "汽车科技与供应链主题馆发布会",
+        "全球汽车领袖闭门峰会",
+        "智能驾驶与芯片生态专场"
+      ],
+      "roadshow_projects": [
+        "各大Tier1与芯片企业新品发布会及客户闭门交流会"
+      ],
+      "historical_scale": "展出面积超36万平方米，吸引全球近1000家整车及科技供应链企业参展",
+      "historical_scale_edition": "2025第二十一届上海车展",
+      "historical_exhibitors": [
+        "华为引望",
+        "比亚迪",
+        "宁德时代",
+        "地平线",
+        "黑芝麻智能",
+        "禾赛科技",
+        "速腾聚创",
+        "德赛西威",
+        "Momenta",
+        "伯特利",
+        "保隆科技",
+        "均胜电子",
+        "华阳集团",
+        "科博达"
+      ],
+      "historical_source_url": "https://www.autoshanghai.org/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "全球规模最大、供应链最全的A级车展，其“汽车科技与供应链馆”一次性集齐几乎全部32家数据库重点企业，是全年扫馆招商效率最高的窗口。",
+      "chain_segments": [
+        "整车制造",
+        "激光雷达",
+        "4D毫米波雷达",
+        "车规芯片",
+        "域控制器",
+        "线控底盘",
+        "智能座舱"
+      ],
+      "target_company_ids": [
+        "cmp-hesai",
+        "cmp-robosense",
+        "cmp-chengtech",
+        "cmp-desaysv",
+        "cmp-bethel",
+        "cmp-baolong",
+        "cmp-foryou",
+        "cmp-momenta",
+        "cmp-qcraft",
+        "cmp-horizon",
+        "cmp-blacksesame"
+      ],
+      "partner_channel_ids": [
+        "chn-caam",
+        "chn-gasgoo",
+        "chn-catarc",
+        "chn-nio-capital"
+      ],
+      "meeting_opportunities": "4月23—26日媒体日与专业观众日展台高管驻场率极高，可集中完成15—20家目标企业高管约见。",
+      "executive_participation": "极高（媒体日与专业日各企业创始人、CEO、战投负责人集中驻场）",
+      "recommended_forums": [
+        "汽车科技与供应链馆密集新品发布会",
+        "车展同期上海智能网联产业沙龙"
+      ],
+      "priority_companies": [
+        "承泰科技",
+        "禾赛科技",
+        "速腾聚创",
+        "德赛西威",
+        "伯特利",
+        "保隆科技",
+        "华阳集团",
+        "Momenta"
+      ],
+      "total_score": 94,
+      "grade": "S",
+      "is_provisional": false,
+      "missing_evidence": [
+        "2027届正式展商名录与具体展位号预计于2027年3月公布"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 23,
+        "target_companies": 25,
+        "executive_access": 18,
+        "matchmaking_value": 14,
+        "industry_influence": 10,
+        "cost_convenience": 4
+      },
+      "score_rationale": {
+        "tianjin_match": "全产业链科技供应链馆直击滨海高新区补链核心（雷达、线控底盘、域控、芯片）（23/25）。",
+        "target_companies": "几乎100%覆盖数据库重点目标企业（25/25）。",
+        "executive_access": "媒体日及前两日专业日高管密集在场（18/20）。",
+        "matchmaking_value": "展台直接洽谈+可联动同期慕尼黑上海电子展及长三角企业顺访（14/15）。",
+        "industry_influence": "全球顶级国际A级车展（10/10）。",
+        "cost_convenience": "上海虹桥交通便利，但展期酒店紧俏需提前预订（4/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "分3组招商小分队于4月23—26日（媒体日+专业日）集中扫馆，并顺访上海/苏州重点企业总部",
+      "next_steps": [
+        "2027年2月前预订虹桥周边酒店并申请专业观众证件",
+        "按“雷达/底盘/域控/算法”分组制定15家企业展台预约表"
+      ]
+    }
+  },
+  {
+    "id": "evt-teda-2027",
+    "name": "第二十三届中国汽车产业发展（泰达）国际论坛（2027）",
+    "english_name": "23rd TEDA Auto Forum 2027",
+    "event_type": "国家级行业智库论坛",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "智能网联政策法规",
+      "L3准入标准",
+      "车规级芯片",
+      "AI与汽车融合",
+      "汽车出海"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年9月中下旬（年度固定举办，2027确切日期尚待官宣）",
+    "country": "中国",
+    "city": "天津",
+    "region_group": "domestic",
+    "venue": "天津滨海新区（往届多于天津万丽泰达酒店及会议中心举办）",
+    "organizers": [
+      "中国汽车技术研究中心有限公司（中汽中心）",
+      "中国汽车工程学会",
+      "中国汽车工业协会",
+      "中国汽车报社"
+    ],
+    "co_organizers": [],
+    "supporting_units": [
+      "天津经济技术开发区管委会",
+      "天津市相关部门"
+    ],
+    "website": "https://www.catarc.ac.cn/",
+    "announcement_url": "https://www.catarc.ac.cn/",
+    "publish_date": "2026-09-21",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "recurring_watch",
+    "status_change_note": "第二十二届已于2026年9月17—20日在天津滨海新区成功举办，2027届进入年度固定跟踪清单",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.catarc.ac.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "中汽中心泰达论坛组委会官方通道：https://www.catarc.ac.cn/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "中汽中心",
+          "company_id": "cmp-catarc",
+          "edition": "2026届主办方",
+          "source_url": "https://www.catarc.ac.cn/"
+        },
+        {
+          "name": "经纬恒润",
+          "company_id": "cmp-hirain",
+          "edition": "2026届参考",
+          "source_url": "https://www.catarc.ac.cn/"
+        },
+        {
+          "name": "地平线",
+          "company_id": "cmp-horizon",
+          "edition": "2026届参考",
+          "source_url": "https://www.catarc.ac.cn/"
+        }
+      ],
+      "speakers": [
+        {
+          "name": "安铁成",
+          "company": "中汽中心",
+          "company_id": "cmp-catarc",
+          "title": "党委书记、董事长",
+          "edition": "2026届主办致辞参考",
+          "source_url": "https://www.catarc.ac.cn/"
+        }
+      ],
+      "investors": [
+        {
+          "name": "海河产业基金",
+          "channel_id": "chn-haihe-fund",
+          "edition": "2026届参考"
+        }
+      ],
+      "research_institutes": [
+        "中汽中心",
+        "中汽政研",
+        "中汽数据",
+        "天津大学"
+      ],
+      "associations": [
+        "中国汽车工程学会",
+        "中国汽车工业协会"
+      ],
+      "key_forums": [
+        "开幕大会暨高层峰会",
+        "智能网联与人工智能融合论坛",
+        "车规芯片与基础软件专题会",
+        "政企闭门研讨会"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "被誉为中国汽车界“达沃斯”，汇集国家部委、央国企车企、头部科技公司与天津市政府高层超1000人",
+      "historical_scale_edition": "2026第二十二届泰达汽车论坛",
+      "historical_exhibitors": [
+        "中汽中心",
+        "一汽集团",
+        "东风集团",
+        "比亚迪",
+        "华为引望",
+        "地平线"
+      ],
+      "historical_source_url": "https://www.catarc.ac.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "在天津滨海新区本土举办的国家级顶级汽车政策论坛！滨海高新区具备绝对主场便利，可直接在会期承办闭门招商推介会并邀请外地参会高管顺道考察高新区。",
+      "chain_segments": [
+        "L3准入与标准",
+        "车规级芯片",
+        "AI大模型",
+        "智能网联整车",
+        "数据合规"
+      ],
+      "target_company_ids": [
+        "cmp-catarc",
+        "cmp-horizon",
+        "cmp-blacksesame",
+        "cmp-huawei-yinwang",
+        "cmp-bethel",
+        "cmp-navinfo"
+      ],
+      "partner_channel_ids": [
+        "chn-catarc",
+        "chn-caam",
+        "chn-sae-china",
+        "chn-haihe-fund"
+      ],
+      "meeting_opportunities": "本土主场零距离接触全国来津参会的车企与供应链高管，极易组织“高新区智能网联专场闭门晚宴/考察”。",
+      "executive_participation": "极高（部委司局领导、主流车企与供应链高管集中赴津）",
+      "recommended_forums": [
+        "开幕大会",
+        "智能网联与车用AI专题论坛",
+        "天津滨海高新区自办同期招商对接会"
+      ],
+      "priority_companies": [
+        "地平线",
+        "黑芝麻智能",
+        "伯特利",
+        "四维图新",
+        "华为引望"
+      ],
+      "total_score": 93,
+      "grade": "S",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027届确切日期、主题及嘉宾名单尚待中汽中心2027年夏季官宣（当前为基于2026届的暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 25,
+        "target_companies": 21,
+        "executive_access": 19,
+        "matchmaking_value": 14,
+        "industry_influence": 9,
+        "cost_convenience": 5
+      },
+      "score_rationale": {
+        "tianjin_match": "天津滨海本土主场国家级汽车盛会，契合度满分（25/25）。",
+        "target_companies": "吸引全国头部车企及核心供应链高管赴津（21/25）。",
+        "executive_access": "政策风向标会议，高管云集且便于本土领导直接会见（19/20）。",
+        "matchmaking_value": "可依托中汽中心提前锁定来津嘉宾名单并安排实地考察高新区（14/15）。",
+        "industry_influence": "中国汽车行业顶级政策与战略论坛（9/10）。",
+        "cost_convenience": "天津滨海本地举办，几乎零差旅成本（5/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "作为天津本土核心主场活动，提前3个月与中汽中心联动申请同期分论坛或招商闭门专场",
+      "next_steps": [
+        "2027年5月起对接中汽中心组委会争取成为滨海协同支持单位",
+        "筛选拟赴津参会的目标企业名单，提前安排高新区实地考察路线"
+      ]
+    }
+  },
+  {
+    "id": "evt-wicv-2027",
+    "name": "2027世界智能网联汽车大会（WICV 2027）",
+    "english_name": "World Intelligent Connected Vehicles Conference 2027",
+    "event_type": "国家级智能网联专业大会与展览",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "L3/L4自动驾驶",
+      "车路云一体化",
+      "车用基础软件",
+      "车规芯片",
+      "无人物流与Robotaxi"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年10月中下旬（年度固定举办，2027确切日期尚待官宣）",
+    "country": "中国",
+    "city": "北京",
+    "region_group": "domestic",
+    "venue": "北京亦庄·北人亦创国际会展中心（往届固定场馆）",
+    "organizers": [
+      "工业和信息化部",
+      "交通运输部",
+      "北京市人民政府"
+    ],
+    "co_organizers": [
+      "中国汽车技术研究中心",
+      "中国汽车工程学会",
+      "中国信息通信研究院"
+    ],
+    "supporting_units": [],
+    "website": "https://www.wicvc.com/",
+    "announcement_url": "https://www.wicvc.com/",
+    "publish_date": "2026-10-24",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "recurring_watch",
+    "status_change_note": "2026届已于2026年10月21—23日在北京亦庄圆满举办，2027届列为年度核心跟踪项目",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.wicvc.com/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "大会官网官方通道：https://www.wicvc.com/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "百度萝卜快跑",
+          "company_id": "cmp-apollo",
+          "edition": "2026届参考",
+          "source_url": "https://www.wicvc.com/"
+        },
+        {
+          "name": "小马智行",
+          "company_id": "cmp-pony",
+          "edition": "2026届参考",
+          "source_url": "https://www.wicvc.com/"
+        },
+        {
+          "name": "新石器无人车",
+          "company_id": "cmp-neolix",
+          "edition": "2026届参考",
+          "source_url": "https://www.wicvc.com/"
+        },
+        {
+          "name": "主线科技",
+          "company_id": "cmp-trunk",
+          "edition": "2026届参考",
+          "source_url": "https://www.wicvc.com/"
+        },
+        {
+          "name": "四维图新",
+          "company_id": "cmp-navinfo",
+          "edition": "2026届参考",
+          "source_url": "https://www.wicvc.com/"
+        }
+      ],
+      "speakers": [],
+      "investors": [
+        {
+          "name": "蔚来资本",
+          "channel_id": "chn-nio-capital",
+          "edition": "2026届参考"
+        }
+      ],
+      "research_institutes": [
+        "中汽中心",
+        "国家智能网联汽车创新中心",
+        "中国信通院"
+      ],
+      "associations": [
+        "中国智能网联汽车产业创新联盟（CAICV）",
+        "中国汽车工程学会"
+      ],
+      "key_forums": [
+        "全体大会",
+        "车路云一体化专题论坛",
+        "基础软件与芯片生态论坛",
+        "京津冀智能网联协同专题"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "我国首个经国务院批准的国家级智能网联汽车专业大会，汇聚超250家智能网联核心展商",
+      "historical_scale_edition": "2026世界智能网联汽车大会",
+      "historical_exhibitors": [
+        "百度萝卜快跑",
+        "小马智行",
+        "新石器无人车",
+        "主线科技",
+        "地平线",
+        "华为引望",
+        "四维图新",
+        "蘑菇车联",
+        "经纬恒润"
+      ],
+      "historical_source_url": "https://www.wicvc.com/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "垂直聚焦智能网联与自动驾驶的全国最高规格大会，且就在北京亦庄举办（距天津滨海高新区高铁+城际约1小时），是招引亦庄自动驾驶外溢制造与测试项目的头号阵地。",
+      "chain_segments": [
+        "L4自动驾驶",
+        "无人物流",
+        "车路云一体化",
+        "基础软件与数据合规",
+        "车规芯片"
+      ],
+      "target_company_ids": [
+        "cmp-neolix",
+        "cmp-trunk",
+        "cmp-pony",
+        "cmp-apollo",
+        "cmp-navinfo",
+        "cmp-horizon",
+        "cmp-qcraft"
+      ],
+      "partner_channel_ids": [
+        "chn-caicv",
+        "chn-cicv-alliance",
+        "chn-catarc",
+        "chn-sae-china"
+      ],
+      "meeting_opportunities": "同期举办京津冀智能网联协同对接与亦庄示范区实车体验，便于一对一拜访亦庄本地自动驾驶企业。",
+      "executive_participation": "极高（工信部/交通部领导及全国L4自动驾驶独角兽CEO高度集中）",
+      "recommended_forums": [
+        "全体大会",
+        "车路云一体化与京津冀协同论坛",
+        "车用基础软件与AI安全论坛"
+      ],
+      "priority_companies": [
+        "新石器无人车",
+        "主线科技",
+        "小马智行",
+        "百度萝卜快跑",
+        "轻舟智航",
+        "四维图新"
+      ],
+      "total_score": 96,
+      "grade": "S",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027届确切日期、展商名单与议程待工信部及组委会2027年下半年公布（当前为暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 25,
+        "target_companies": 24,
+        "executive_access": 18,
+        "matchmaking_value": 14,
+        "industry_influence": 10,
+        "cost_convenience": 5
+      },
+      "score_rationale": {
+        "tianjin_match": "100%垂直聚焦智能网联汽车与京津冀协同（25/25）。",
+        "target_companies": "几乎囊括全部L4自动驾驶、RoboVan、车路云及芯片软件目标企业（24/25）。",
+        "executive_access": "独角兽创始人与部委领导集中出席（18/20）。",
+        "matchmaking_value": "亦庄主场便于会期直接顺访新石器、小马、百度、地平线总部（14/15）。",
+        "industry_influence": "国务院批准的国家级智能网联顶级大会（10/10）。",
+        "cost_convenience": "紧邻天津，往返极其便捷（5/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "全员重点出击：观展+参会+顺访北京亦庄重点企业总部",
+      "next_steps": [
+        "2027年7月起跟踪工信部与WICV官网正式日程发布",
+        "筹备京津冀智能网联协同推介材料"
+      ]
+    }
+  },
+  {
+    "id": "evt-wic-tj-2027",
+    "name": "2027世界智能产业博览会（天津/重庆轮办观察）",
+    "english_name": "World Intelligence Expo 2027",
+    "event_type": "国家级综合智能科技博览会",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "人工智能大模型",
+      "智能网联汽车",
+      "信创算力",
+      "具身智能机器人",
+      "低空经济"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年5月下旬（天津/重庆轮办机制，2027举办地与确切日期待官宣）",
+    "country": "中国",
+    "city": "天津",
+    "region_group": "domestic",
+    "venue": "国家会展中心（天津）（如2027轮值天津，以官方正式公告为准）",
+    "organizers": [
+      "天津市人民政府",
+      "重庆市人民政府（双城协同打造）"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.wicongress.org.cn/",
+    "announcement_url": "https://www.wicongress.org.cn/",
+    "publish_date": "2026-10-01",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "to_be_announced",
+    "status_change_note": "世界智能产业博览会由天津与重庆轮流主办，2027届具体举办城市及日期需以官方最新通告为准",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.wicongress.org.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "大会官网官方通道：https://www.wicongress.org.cn/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "科大讯飞",
+          "company_id": "cmp-iflytek",
+          "edition": "往届天津展参考",
+          "source_url": "https://www.wicongress.org.cn/"
+        },
+        {
+          "name": "华为引望",
+          "company_id": "cmp-huawei-yinwang",
+          "edition": "往届参考",
+          "source_url": "https://www.wicongress.org.cn/"
+        },
+        {
+          "name": "主线科技",
+          "company_id": "cmp-trunk",
+          "edition": "往届天津展参考",
+          "source_url": "https://www.wicongress.org.cn/"
+        },
+        {
+          "name": "中汽中心",
+          "company_id": "cmp-catarc",
+          "edition": "往届天津展参考",
+          "source_url": "https://www.wicongress.org.cn/"
+        }
+      ],
+      "speakers": [],
+      "investors": [
+        {
+          "name": "海河产业基金",
+          "channel_id": "chn-haihe-fund",
+          "edition": "往届参考"
+        }
+      ],
+      "research_institutes": [
+        "天津大学",
+        "南开大学",
+        "中汽中心",
+        "国家超算天津中心"
+      ],
+      "associations": [
+        "中国汽车工程学会",
+        "天津市智能网联汽车产业促进会"
+      ],
+      "key_forums": [
+        "智能网联汽车主题展区与赛事",
+        "中国信创谷与AI大模型高峰论坛",
+        "京津冀招商签约专场"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "展出面积约10万平方米，集聚国内外500余家AI与智能网联科技企业",
+      "historical_scale_edition": "往届天津主办届次参考",
+      "historical_exhibitors": [
+        "华为",
+        "科大讯飞",
+        "百度",
+        "联想",
+        "中科曙光",
+        "飞腾",
+        "麒麟软件",
+        "主线科技",
+        "经纬恒润"
+      ],
+      "historical_source_url": "https://www.wicongress.org.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "天津最具影响力的国家级智能产业主场名片，深度融合“中国信创谷+智能网联汽车+具身智能”，是滨海高新区集中签约与对外展示政策红利的绝佳平台。",
+      "chain_segments": [
+        "信创算力与车用OS",
+        "AI大模型座舱",
+        "自动驾驶测试",
+        "具身智能"
+      ],
+      "target_company_ids": [
+        "cmp-iflytek",
+        "cmp-trunk",
+        "cmp-hirain",
+        "cmp-huawei-yinwang",
+        "cmp-catarc"
+      ],
+      "partner_channel_ids": [
+        "chn-tiankai",
+        "chn-haihe-fund",
+        "chn-tju",
+        "chn-nankai",
+        "chn-catarc"
+      ],
+      "meeting_opportunities": "若轮值天津则为绝对主场，可直接依托滨海高新区展台邀请重点企业签约与对接；若轮值重庆则可派招商分队精准赴渝招引。",
+      "executive_participation": "高（AI大模型与智能网联龙头高管普遍参会）",
+      "recommended_forums": [
+        "智能网联汽车生态论坛",
+        "世界智能驾驶挑战赛（WIDC）",
+        "滨海高新区招商推介专场"
+      ],
+      "priority_companies": [
+        "科大讯飞",
+        "主线科技",
+        "华为引望",
+        "经纬恒润"
+      ],
+      "total_score": 90,
+      "grade": "S",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027届举办城市（天津或重庆）及具体开幕日期尚未正式公告（当前为暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 25,
+        "target_companies": 20,
+        "executive_access": 17,
+        "matchmaking_value": 14,
+        "industry_influence": 9,
+        "cost_convenience": 5
+      },
+      "score_rationale": {
+        "tianjin_match": "与天津滨海高新区信创+智能网联定位100%契合（25/25）。",
+        "target_companies": "覆盖AI大模型、信创与智能网联重点标的（20/25）。",
+        "executive_access": "市级高规格邀约保障高管参会（17/20）。",
+        "matchmaking_value": "具备集中签约与招商推介专场机制（14/15）。",
+        "industry_influence": "国家级综合智能科技盛会（9/10）。",
+        "cost_convenience": "本土主场或成渝直飞便利（5/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "紧盯2027年Q1官方举办地官宣，若在天津则全力筹备高新区特装展台与签约项目包",
+      "next_steps": [
+        "向市工信局/智博会筹备办核实2027届举办地与档期",
+        "提前储备2—3个拟签约智慧出行重点项目"
+      ]
+    }
+  },
+  {
+    "id": "evt-ces-2027",
+    "name": "CES 2027 国际消费类电子产品展览会（汽车科技与自动驾驶专区）",
+    "english_name": "CES 2027 (Consumer Electronics Show)",
+    "event_type": "全球顶级科技与汽车电子展",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "AI定义汽车",
+      "激光雷达",
+      "车规级AI芯片",
+      "AR-HUD与智能座舱",
+      "Robotaxi出海"
+    ],
+    "start_date": "2027-01-06",
+    "end_date": "2027-01-09",
+    "date_display": "2027年1月6日—1月9日（媒体日1月4—5日，已官宣）",
+    "country": "美国",
+    "city": "拉斯维加斯",
+    "region_group": "international",
+    "venue": "Las Vegas Convention Center (LVCC West Hall 汽车科技馆)",
+    "organizers": [
+      "Consumer Technology Association (CTA)"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.ces.tech/",
+    "announcement_url": "https://www.ces.tech/",
+    "publish_date": "2026-09-01",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "registration_open",
+    "status_change_note": "距离开幕不足30天，注册通道已开放，LVCC西馆为全球汽车科技与自动驾驶核心展区",
+    "registration": {
+      "start_date": "2026-09-15",
+      "deadline": "2026-12-28",
+      "fee": "行业观众注册费约149—350美元（以CES官网实时阶梯价为准）",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.ces.tech/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": true,
+      "one_on_one_booking": true,
+      "official_contact": "CTA官网通道：https://www.ces.tech/"
+    },
+    "resources": {
+      "exhibitors": [
+        {
+          "name": "禾赛科技（往届西馆核心展商，2027以官网清单为准）",
+          "company_id": "cmp-hesai",
+          "booth": "LVCC West Hall（待核验）",
+          "edition": "2026届参考",
+          "source_url": "https://www.ces.tech/"
+        },
+        {
+          "name": "速腾聚创（往届核心展商，2027以官网清单为准）",
+          "company_id": "cmp-robosense",
+          "booth": "LVCC West Hall（待核验）",
+          "edition": "2026届参考",
+          "source_url": "https://www.ces.tech/"
+        },
+        {
+          "name": "黑芝麻智能（往届参展参考）",
+          "company_id": "cmp-blacksesame",
+          "booth": "待核验",
+          "edition": "2026届参考",
+          "source_url": "https://www.ces.tech/"
+        },
+        {
+          "name": "德赛西威（往届参展参考）",
+          "company_id": "cmp-desaysv",
+          "booth": "待核验",
+          "edition": "2026届参考",
+          "source_url": "https://www.ces.tech/"
+        }
+      ],
+      "attendees": [
+        {
+          "name": "小鹏汽车",
+          "company_id": "cmp-xpeng",
+          "edition": "往届参考",
+          "source_url": "https://www.ces.tech/"
+        },
+        {
+          "name": "文远知行",
+          "company_id": "cmp-weride",
+          "edition": "往届参考",
+          "source_url": "https://www.ces.tech/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "全球头部车企研究院及芯片原厂"
+      ],
+      "associations": [
+        "CTA（美国消费技术协会）"
+      ],
+      "key_forums": [
+        "LVCC West Hall 移动出行与自动驾驶主题展",
+        "AI芯片与软件定义汽车主题演讲"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "全球最大消费电子与汽车科技展，超4000家展商、逾13万专业观众，中国智驾供应链出海必选舞台",
+      "historical_scale_edition": "CES 2026",
+      "historical_exhibitors": [
+        "禾赛科技",
+        "速腾聚创",
+        "图达通",
+        "黑芝麻智能",
+        "德赛西威",
+        "小鹏汇天",
+        "文远知行",
+        "极氪"
+      ],
+      "historical_source_url": "https://www.ces.tech/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "全球智能网联年度技术风向标，适合跟踪下一代车规芯片、激光雷达与物理AI趋势；因出境差旅成本与审批周期，建议以“远程情报跟踪为主、或视市级海外团组统筹参会”。",
+      "chain_segments": [
+        "车规芯片",
+        "激光雷达",
+        "智能座舱",
+        "Robotaxi出海",
+        "飞行汽车"
+      ],
+      "target_company_ids": [
+        "cmp-hesai",
+        "cmp-robosense",
+        "cmp-seyond",
+        "cmp-blacksesame",
+        "cmp-desaysv",
+        "cmp-weride"
+      ],
+      "partner_channel_ids": [
+        "chn-gasgoo",
+        "chn-ggai"
+      ],
+      "meeting_opportunities": "中国出海智驾企业高管普遍亲赴拉斯维加斯，适合通过海外团组或会后国内回访快速切入。",
+      "executive_participation": "高（全球芯片及中国出海激光雷达/智驾龙头创始人密集出席）",
+      "recommended_forums": [
+        "LVCC West Hall 汽车科技馆巡馆",
+        "NVIDIA/Qualcomm 汽车AI主题演讲（线上同步跟踪）"
+      ],
+      "priority_companies": [
+        "禾赛科技",
+        "速腾聚创",
+        "黑芝麻智能",
+        "德赛西威"
+      ],
+      "total_score": 83,
+      "grade": "A",
+      "is_provisional": false,
+      "missing_evidence": [
+        "2027届中国展商最终展位号需在CES官方Exhibitor Directory逐一核验"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 20,
+        "target_companies": 22,
+        "executive_access": 17,
+        "matchmaking_value": 12,
+        "industry_influence": 10,
+        "cost_convenience": 2
+      },
+      "score_rationale": {
+        "tianjin_match": "引领全球车规芯片、激光雷达与座舱技术路线（20/25）。",
+        "target_companies": "中国头部出海激光雷达、芯片及域控企业高度集中（22/25）。",
+        "executive_access": "国际级发布会创始人与CTO亲临（17/20）。",
+        "matchmaking_value": "海外展商接待节奏快，适合作为会后国内拜访的绝佳破冰话题（12/15）。",
+        "industry_influence": "全球消费与汽车科技第一风向标（10/10）。",
+        "cost_convenience": "赴美签证、出境审批与差旅成本高，距开幕不足30天（2/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "优先线上实时情报跟踪 + 收集CES新品发布清单，1月下旬借百人会论坛在国内集中回访出海企业",
+      "next_steps": [
+        "安排情报团队在2027年1月6—9日专项跟踪禾赛、速腾、黑芝麻、德赛西威CES新品发布",
+        "整理CES技术亮点用于1月22日北京百人会拜访破冰"
+      ]
+    }
+  },
+  {
+    "id": "evt-electronica-2027",
+    "name": "2027慕尼黑上海电子展（electronica China 2027）",
+    "english_name": "electronica China 2027",
+    "event_type": "半导体与汽车电子专业展",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "车规级芯片",
+      "功率半导体SiC/IGBT",
+      "车载连接器与线束",
+      "传感器与4D雷达",
+      "域控制器"
+    ],
+    "start_date": "2027-04-14",
+    "end_date": "2027-04-16",
+    "date_display": "2027年4月14日—4月16日（已官宣）",
+    "country": "中国",
+    "city": "上海",
+    "region_group": "domestic",
+    "venue": "上海新国际博览中心",
+    "organizers": [
+      "慕尼黑展览（上海）有限公司"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.electronicachina.com.cn/",
+    "announcement_url": "https://www.electronicachina.com.cn/",
+    "publish_date": "2026-10-10",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "confirmed",
+    "status_change_note": "2027年4月14—16日已正式定档，与一周后的上海国际车展形成“上海电子+车展”春季黄金联动档期",
+    "registration": {
+      "start_date": "2027-01-15",
+      "deadline": "2027-04-13",
+      "fee": "专业观众预登记免费",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.electronicachina.com.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": true,
+      "official_contact": "慕尼黑展览上海官网：https://www.electronicachina.com.cn/"
+    },
+    "resources": {
+      "exhibitors": [
+        {
+          "name": "地平线（汽车电子展区往届参考）",
+          "company_id": "cmp-horizon",
+          "booth": "待公布",
+          "edition": "2026届参考",
+          "source_url": "https://www.electronicachina.com.cn/"
+        },
+        {
+          "name": "黑芝麻智能（往届参考）",
+          "company_id": "cmp-blacksesame",
+          "booth": "待公布",
+          "edition": "2026届参考",
+          "source_url": "https://www.electronicachina.com.cn/"
+        },
+        {
+          "name": "经纬恒润（往届参考）",
+          "company_id": "cmp-hirain",
+          "booth": "待公布",
+          "edition": "2026届参考",
+          "source_url": "https://www.electronicachina.com.cn/"
+        }
+      ],
+      "attendees": [
+        {
+          "name": "科博达",
+          "company_id": "cmp-keboda",
+          "edition": "往届参考",
+          "source_url": "https://www.electronicachina.com.cn/"
+        },
+        {
+          "name": "承泰科技",
+          "company_id": "cmp-chengtech",
+          "edition": "往届参考",
+          "source_url": "https://www.electronicachina.com.cn/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "中国半导体行业协会",
+        "汽车芯片产业创新战略联盟"
+      ],
+      "associations": [
+        "中国电子学会",
+        "中国半导体行业协会"
+      ],
+      "key_forums": [
+        "国际汽车电子技术创新论坛",
+        "车规级半导体与SiC功率器件论坛",
+        "高速车载连接器与线束论坛"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "展出面积约10万平方米，汇聚超1600家全球半导体、车规芯片、连接器与传感器企业",
+      "historical_scale_edition": "2026慕尼黑上海电子展",
+      "historical_exhibitors": [
+        "英飞凌",
+        "恩智浦",
+        "意法半导体",
+        "地平线",
+        "黑芝麻智能",
+        "芯驰科技",
+        "泰科电子",
+        "瑞可达"
+      ],
+      "historical_source_url": "https://www.electronicachina.com.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "上游车规芯片、功率半导体、高速连接器及毫米波射频器件最密集的专业展，高度契合滨海高新区集成电路与汽车电子补链方向。",
+      "chain_segments": [
+        "车规级芯片",
+        "功率半导体",
+        "高速连接器",
+        "车规传感器"
+      ],
+      "target_company_ids": [
+        "cmp-horizon",
+        "cmp-blacksesame",
+        "cmp-chengtech",
+        "cmp-keboda",
+        "cmp-hirain"
+      ],
+      "partner_channel_ids": [
+        "chn-messe-muenchen",
+        "chn-horizon-eco",
+        "chn-gasgoo"
+      ],
+      "meeting_opportunities": "专业度极高、几乎无C端喧闹干扰，极易在展位与芯片及连接器企业技术副总/市场总监深度洽谈。",
+      "executive_participation": "中高（以半导体与汽车电子企业VP、研发/市场负责人为主）",
+      "recommended_forums": [
+        "国际汽车电子技术创新论坛",
+        "车规级芯片与功能安全分论坛"
+      ],
+      "priority_companies": [
+        "黑芝麻智能",
+        "地平线",
+        "承泰科技",
+        "科博达",
+        "芯驰科技（候选）"
+      ],
+      "total_score": 86,
+      "grade": "A",
+      "is_provisional": false,
+      "missing_evidence": [
+        "2027届完整展商名录待2027年2月上线"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 24,
+        "target_companies": 21,
+        "executive_access": 15,
+        "matchmaking_value": 13,
+        "industry_influence": 9,
+        "cost_convenience": 4
+      },
+      "score_rationale": {
+        "tianjin_match": "精准直击滨海高新区集成电路、车规芯片、功率器件与高速连接器上游短板（24/25）。",
+        "target_companies": "集聚大量上游专精特新芯片与器件隐形冠军（21/25）。",
+        "executive_access": "以BU负责人、研发及市场VP为主（15/20）。",
+        "matchmaking_value": "B2B洽谈氛围极佳，且可与一周后的上海车展联程规划（13/15）。",
+        "industry_influence": "亚洲最具影响力的电子与车规半导体专业展（9/10）。",
+        "cost_convenience": "上海举办且专业观众免费预登记（4/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "IC与汽车电子专班2天精准扫馆，重点发掘未入库的上游车规MCU、SiC、高速连接器专精特新企业",
+      "next_steps": [
+        "2027年1月完成专业观众免费预登记",
+        "结合2027年4月下旬上海车展规划华东连线出差"
+      ]
+    }
+  },
+  {
+    "id": "evt-productronica-2027",
+    "name": "2027慕尼黑上海电子生产设备展（productronica China 2027）",
+    "english_name": "productronica China 2027",
+    "event_type": "汽车电子智能制造与SMT设备展",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "车规SMT产线",
+      "线束加工自动化",
+      "激光雷达精密封装",
+      "半导体封测设备"
+    ],
+    "start_date": "2027-03-24",
+    "end_date": "2027-03-26",
+    "date_display": "2027年3月24日—3月26日（已官宣）",
+    "country": "中国",
+    "city": "上海",
+    "region_group": "domestic",
+    "venue": "上海新国际博览中心",
+    "organizers": [
+      "慕尼黑展览（上海）有限公司"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.productronicachina.com.cn/",
+    "announcement_url": "https://www.productronicachina.com.cn/",
+    "publish_date": "2026-10-10",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "upcoming",
+    "status_change_note": "2027年3月24—26日正式定档并开放预登记",
+    "registration": {
+      "start_date": "2026-11-01",
+      "deadline": "2027-03-23",
+      "fee": "专业观众预登记免费",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.productronicachina.com.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "官网预登记通道：https://www.productronicachina.com.cn/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "德赛西威",
+          "company_id": "cmp-desaysv",
+          "edition": "往届专业买家参考",
+          "source_url": "https://www.productronicachina.com.cn/"
+        },
+        {
+          "name": "经纬恒润",
+          "company_id": "cmp-hirain",
+          "edition": "往届专业买家参考",
+          "source_url": "https://www.productronicachina.com.cn/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "中国电子专用设备工业协会"
+      ],
+      "associations": [
+        "慕尼黑展览电子制造生态"
+      ],
+      "key_forums": [
+        "新能源汽车线束与电子制造高峰论坛",
+        "车规级SiC与功率模块封装技术论坛"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "展出面积约9万平方米，汇聚近1000家电子制造与汽车线束自动化设备展商",
+      "historical_scale_edition": "2026届参考",
+      "historical_exhibitors": [
+        "ASMPT",
+        "大族激光",
+        "迈为",
+        "海目星",
+        "库迈思"
+      ],
+      "historical_source_url": "https://www.productronicachina.com.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "适合面向滨海高新区海洋科技园高端装备与汽车电子制造设备板块开展定向补链招商。",
+      "chain_segments": [
+        "汽车电子制造装备",
+        "高速线束加工",
+        "功率半导体封测"
+      ],
+      "target_company_ids": [
+        "cmp-hirain",
+        "cmp-desaysv",
+        "cmp-keboda"
+      ],
+      "partner_channel_ids": [
+        "chn-messe-muenchen"
+      ],
+      "meeting_opportunities": "可接触有扩产需求的汽车电子制造装备商及前往采购设备的Tier1工厂负责人。",
+      "executive_participation": "中（以制造总监、设备采购及装备商销售总监为主）",
+      "recommended_forums": [
+        "新能源汽车电子制造与线束自动化论坛"
+      ],
+      "priority_companies": [
+        "经纬恒润",
+        "德赛西威",
+        "科博达"
+      ],
+      "total_score": 69,
+      "grade": "B",
+      "is_provisional": false,
+      "missing_evidence": [
+        "2027届完整展商名录持续更新中"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 19,
+        "target_companies": 15,
+        "executive_access": 12,
+        "matchmaking_value": 11,
+        "industry_influence": 8,
+        "cost_convenience": 4
+      },
+      "score_rationale": {
+        "tianjin_match": "侧重电子制造装备，与高新区海洋园高端装备有较好契合度（19/25）。",
+        "target_companies": "直接核心智驾链主较少，多为上游装备商（15/25）。",
+        "executive_access": "以制造及工程负责人为主（12/20）。",
+        "matchmaking_value": "B2B专业交流氛围良好（11/15）。",
+        "industry_influence": "亚洲领先电子生产设备展（8/10）。",
+        "cost_convenience": "上海举办、免费预登记（4/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "由海洋园高端装备招商小分队精干赴沪1—2天定向对接",
+      "next_steps": [
+        "提前筛选新能源汽车线束及车规SMT设备重点展商清单"
+      ]
+    }
+  },
+  {
+    "id": "evt-gba-autoshow-2027",
+    "name": "2027（第三十一届）粤港澳大湾区国际汽车博览会（深圳）",
+    "english_name": "Guangdong-Hong Kong-Macao Greater Bay Area International Auto Show 2027",
+    "event_type": "科技导向大型国际车展",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "鸿蒙智行与华为乾崑",
+      "全民智驾",
+      "车载激光雷达",
+      "4D毫米波雷达",
+      "智能座舱"
+    ],
+    "start_date": "2027-06-05",
+    "end_date": "2027-06-13",
+    "date_display": "2027年6月5日—6月13日（已官宣）",
+    "country": "中国",
+    "city": "深圳",
+    "region_group": "domestic",
+    "venue": "深圳国际会展中心（宝安）",
+    "organizers": [
+      "中国机械国际合作股份有限公司",
+      "深圳市汽车经销商商会",
+      "深圳工业总会"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.szautoshow.com/",
+    "announcement_url": "https://www.szautoshow.com/",
+    "publish_date": "2026-10-20",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "confirmed",
+    "status_change_note": "2027第三十一届粤港澳大湾区车展已正式定档2027年6月5—13日，同期举办未来汽车先行者大会",
+    "registration": {
+      "start_date": "2027-04-01",
+      "deadline": "2027-06-04",
+      "fee": "专业观众票/先行者大会嘉宾票（以官网为准）",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.szautoshow.com/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": true,
+      "one_on_one_booking": false,
+      "official_contact": "官网组委会渠道：https://www.szautoshow.com/"
+    },
+    "resources": {
+      "exhibitors": [
+        {
+          "name": "华为引望/鸿蒙智行（深圳主场核心展商，2027待官宣）",
+          "company_id": "cmp-huawei-yinwang",
+          "booth": "核心专馆（待官宣）",
+          "edition": "2026届参考",
+          "source_url": "https://www.szautoshow.com/"
+        },
+        {
+          "name": "比亚迪（深圳主场专馆，2027待官宣）",
+          "company_id": "cmp-byd",
+          "booth": "比亚迪专馆（待官宣）",
+          "edition": "2026届参考",
+          "source_url": "https://www.szautoshow.com/"
+        }
+      ],
+      "attendees": [
+        {
+          "name": "速腾聚创",
+          "company_id": "cmp-robosense",
+          "edition": "深圳本地生态参考",
+          "source_url": "https://www.szautoshow.com/"
+        },
+        {
+          "name": "承泰科技",
+          "company_id": "cmp-chengtech",
+          "edition": "深圳本地生态参考",
+          "source_url": "https://www.szautoshow.com/"
+        },
+        {
+          "name": "德赛西威",
+          "company_id": "cmp-desaysv",
+          "edition": "大湾区生态参考",
+          "source_url": "https://www.szautoshow.com/"
+        },
+        {
+          "name": "华阳集团",
+          "company_id": "cmp-foryou",
+          "edition": "大湾区生态参考",
+          "source_url": "https://www.szautoshow.com/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "高工智能汽车研究院"
+      ],
+      "associations": [
+        "深圳市智能网联汽车产业创新促进会"
+      ],
+      "key_forums": [
+        "2027未来汽车先行者大会",
+        "AI定义汽车与高阶智驾高峰论坛"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "展出规模超20万平方米，定位“面向科技、面向未来、面向市场”，华为与比亚迪主场声势极强",
+      "historical_scale_edition": "2026第三十届粤港澳大湾区车展",
+      "historical_exhibitors": [
+        "华为鸿蒙智行",
+        "比亚迪",
+        "小鹏汽车",
+        "蔚来",
+        "理想汽车",
+        "小米汽车"
+      ],
+      "historical_source_url": "https://www.szautoshow.com/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "深圳与惠州集聚了华为引望、比亚迪、速腾聚创、承泰科技、德赛西威、华阳集团等核心目标企业，借大湾区车展及先行者大会赴深开展“一趟串联深惠6家龙头”的招商出差性价比极高。",
+      "chain_segments": [
+        "全栈智驾平台",
+        "激光雷达",
+        "4D毫米波雷达",
+        "智能座舱与AR-HUD",
+        "新能源整车"
+      ],
+      "target_company_ids": [
+        "cmp-huawei-yinwang",
+        "cmp-byd",
+        "cmp-robosense",
+        "cmp-chengtech",
+        "cmp-desaysv",
+        "cmp-foryou"
+      ],
+      "partner_channel_ids": [
+        "chn-huawei-eco",
+        "chn-ggai"
+      ],
+      "meeting_opportunities": "参加“未来汽车先行者大会”主论坛，并顺道密集拜访深圳南山（速腾、承泰）、龙岗（华为引望）及惠州（德赛西威、华阳集团）总部。",
+      "executive_participation": "高（大湾区科技车企与华为系高层主场密集发声）",
+      "recommended_forums": [
+        "未来汽车先行者大会主论坛",
+        "智能驾驶与AI大模型专场"
+      ],
+      "priority_companies": [
+        "承泰科技",
+        "速腾聚创",
+        "华为引望",
+        "德赛西威",
+        "华阳集团"
+      ],
+      "total_score": 86,
+      "grade": "A",
+      "is_provisional": false,
+      "missing_evidence": [
+        "2027未来汽车先行者大会具体议程与嘉宾名单待2027年4月公布"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 22,
+        "target_companies": 23,
+        "executive_access": 16,
+        "matchmaking_value": 13,
+        "industry_influence": 9,
+        "cost_convenience": 3
+      },
+      "score_rationale": {
+        "tianjin_match": "大湾区硬科技硬件生态正是天津补链核心来源地（22/25）。",
+        "target_companies": "可一站式串联承泰、速腾、引望、德赛、华阳等S/A级目标总部（23/25）。",
+        "executive_access": "先行者大会高管密度高，且可预约深圳/惠州总部拜访（16/20）。",
+        "matchmaking_value": "以“参会+深惠总部连访”模式综合招商转化率高（13/15）。",
+        "industry_influence": "国内三大科技导向国际车展之一（9/10）。",
+        "cost_convenience": "津深直飞3小时，跨区域差旅成本中等（3/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "2027年6月第一周组织“深惠智驾硬件补链招商团”，参加先行者大会并集中拜访5家总部",
+      "next_steps": [
+        "提前锁定承泰科技、速腾聚创、华阳集团、德赛西威总部拜访日程",
+        "同步报名2027未来汽车先行者大会"
+      ]
+    }
+  },
+  {
+    "id": "evt-autogz-2027",
+    "name": "2027第二十五届广州国际汽车展览会（Auto Guangzhou 2027）",
+    "english_name": "Auto Guangzhou 2027",
+    "event_type": "国际A级大型车展与汽车产业链展",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "智能电动汽车",
+      "Robotaxi商业化",
+      "飞行汽车/低空出行",
+      "高阶智驾量产"
+    ],
+    "start_date": "2027-11-19",
+    "end_date": "2027-11-28",
+    "date_display": "2027年11月19日—11月28日（已官宣）",
+    "country": "中国",
+    "city": "广州",
+    "region_group": "domestic",
+    "venue": "中国进出口商品交易会展馆（广交会展馆）",
+    "organizers": [
+      "中国对外贸易中心",
+      "中国机械工业联合会",
+      "中国汽车工业协会",
+      "广州市贸促会"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.autoguangzhou.com.cn/",
+    "announcement_url": "https://www.autoguangzhou.com.cn/",
+    "publish_date": "2026-11-29",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "confirmed",
+    "status_change_note": "第二十四届广州车展闭幕后已正式官宣第二十五届定档2027年11月19—28日",
+    "registration": {
+      "start_date": "2027-09-01",
+      "deadline": "2027-11-18",
+      "fee": "专业观众票/媒体证（以官网公告为准）",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.autoguangzhou.com.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "官网渠道：https://www.autoguangzhou.com.cn/"
+    },
+    "resources": {
+      "exhibitors": [
+        {
+          "name": "小鹏汽车（广州主场，2027待官宣）",
+          "company_id": "cmp-xpeng",
+          "booth": "待官宣",
+          "edition": "2026届参考",
+          "source_url": "https://www.autoguangzhou.com.cn/"
+        },
+        {
+          "name": "文远知行（广州主场，2027待官宣）",
+          "company_id": "cmp-weride",
+          "booth": "待官宣",
+          "edition": "2026届参考",
+          "source_url": "https://www.autoguangzhou.com.cn/"
+        },
+        {
+          "name": "小马智行（广州南沙总部，2027待官宣）",
+          "company_id": "cmp-pony",
+          "booth": "待官宣",
+          "edition": "2026届参考",
+          "source_url": "https://www.autoguangzhou.com.cn/"
+        }
+      ],
+      "attendees": [
+        {
+          "name": "比亚迪",
+          "company_id": "cmp-byd",
+          "edition": "2026届参考",
+          "source_url": "https://www.autoguangzhou.com.cn/"
+        },
+        {
+          "name": "宁德时代",
+          "company_id": "cmp-catl",
+          "edition": "2026届参考",
+          "source_url": "https://www.autoguangzhou.com.cn/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "中汽中心广州检验中心"
+      ],
+      "associations": [
+        "中国汽车工业协会"
+      ],
+      "key_forums": [
+        "广州汽车发展高峰论坛",
+        "智能网联与未来出行专题展"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "展出规模超22万平方米，年底收官国际A级车展，覆盖全行业主流车企与华南L4自动驾驶龙头",
+      "historical_scale_edition": "2026第二十四届广州国际车展",
+      "historical_exhibitors": [
+        "广汽集团",
+        "小鹏汽车",
+        "比亚迪",
+        "华为鸿蒙智行",
+        "小马智行",
+        "文远知行",
+        "宁德时代"
+      ],
+      "historical_source_url": "https://www.autoguangzhou.com.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "华南年度收官大展，是顺访小马智行（广州南沙）、文远知行（广州黄埔）与小鹏汽车/汇天（广州天河）三大华南链主总部的理想节点。",
+      "chain_segments": [
+        "Robotaxi运营",
+        "智能电动整车",
+        "低空飞行汽车",
+        "汽车供应链"
+      ],
+      "target_company_ids": [
+        "cmp-pony",
+        "cmp-weride",
+        "cmp-xpeng",
+        "cmp-byd"
+      ],
+      "partner_channel_ids": [
+        "chn-caam",
+        "chn-catarc"
+      ],
+      "meeting_opportunities": "媒体日巡馆叠加广州南沙/黄埔/天河三地企业总部精准拜访。",
+      "executive_participation": "高（主流车企与广州本土L4双上市公司高管主场出席）",
+      "recommended_forums": [
+        "广州国际车展媒体日发布会",
+        "智能网联汽车发展高峰论坛"
+      ],
+      "priority_companies": [
+        "小马智行",
+        "文远知行",
+        "小鹏汽车"
+      ],
+      "total_score": 81,
+      "grade": "A",
+      "is_provisional": false,
+      "missing_evidence": [
+        "2027届具体展位分布与论坛议程待2027年秋季发布"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 20,
+        "target_companies": 21,
+        "executive_access": 16,
+        "matchmaking_value": 12,
+        "industry_influence": 9,
+        "cost_convenience": 3
+      },
+      "score_rationale": {
+        "tianjin_match": "与小马智行京津塘干线、小鹏汇天低空示范具备较好契合度（20/25）。",
+        "target_companies": "集中覆盖广州L4双龙头与新势力整车（21/25）。",
+        "executive_access": "媒体日高管集中亮相，便于同步约访总部（16/20）。",
+        "matchmaking_value": "年底盘点全年行业趋势并铺垫次年招商计划（12/15）。",
+        "industry_influence": "全国年底收官A级车展（9/10）。",
+        "cost_convenience": "津穗直飞3小时，差旅成本中等（3/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "2027年11月媒体日精干小分队赴穗，结合南沙/黄埔L4企业总部拜访",
+      "next_steps": [
+        "2027年9月预约小马智行南沙总部、文远知行黄埔总部及小鹏汇天考察"
+      ]
+    }
+  },
+  {
+    "id": "evt-iaa-2027",
+    "name": "IAA Mobility 2027 德国慕尼黑国际车展及智慧出行博览会",
+    "english_name": "IAA Mobility 2027 Munich",
+    "event_type": "国际顶级智慧出行博览会",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "全球汽车智能化出海",
+      "欧洲L3/L4合规",
+      "动力电池与电驱",
+      "激光雷达与域控出海"
+    ],
+    "start_date": "2027-09-07",
+    "end_date": "2027-09-12",
+    "date_display": "2027年9月7日—9月12日（媒体日9月6日，已官宣）",
+    "country": "德国",
+    "city": "慕尼黑",
+    "region_group": "international",
+    "venue": "Messe München（慕尼黑展览中心）及慕尼黑市中心开放展区",
+    "organizers": [
+      "德国汽车工业协会（VDA）",
+      "慕尼黑博览集团（Messe München）"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.iaa-mobility.com/",
+    "announcement_url": "https://www.iaa-mobility.com/",
+    "publish_date": "2026-06-01",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "confirmed",
+    "status_change_note": "单数年举办，IAA Mobility 2027已正式定档2027年9月7—12日",
+    "registration": {
+      "start_date": "2027-03-01",
+      "deadline": "2027-09-05",
+      "fee": "IAA Summit专业观众票（以VDA官网为准）",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.iaa-mobility.com/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": true,
+      "one_on_one_booking": true,
+      "official_contact": "官网官方渠道：https://www.iaa-mobility.com/"
+    },
+    "resources": {
+      "exhibitors": [
+        {
+          "name": "宁德时代（往届欧洲核心展商）",
+          "company_id": "cmp-catl",
+          "booth": "待公布",
+          "edition": "2025届参考",
+          "source_url": "https://www.iaa-mobility.com/"
+        },
+        {
+          "name": "地平线（往届出海参考）",
+          "company_id": "cmp-horizon",
+          "booth": "待公布",
+          "edition": "2025届参考",
+          "source_url": "https://www.iaa-mobility.com/"
+        },
+        {
+          "name": "比亚迪（往届核心展商）",
+          "company_id": "cmp-byd",
+          "booth": "待公布",
+          "edition": "2025届参考",
+          "source_url": "https://www.iaa-mobility.com/"
+        }
+      ],
+      "attendees": [
+        {
+          "name": "Momenta",
+          "company_id": "cmp-momenta",
+          "edition": "欧洲研发中心参考",
+          "source_url": "https://www.iaa-mobility.com/"
+        },
+        {
+          "name": "经纬恒润",
+          "company_id": "cmp-hirain",
+          "edition": "欧洲布局参考",
+          "source_url": "https://www.iaa-mobility.com/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "德国弗劳恩霍夫研究所",
+        "VDA"
+      ],
+      "associations": [
+        "德国汽车工业协会（VDA）"
+      ],
+      "key_forums": [
+        "IAA Summit 未来出行峰会",
+        "中德智能网联汽车合作分论坛"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "欧洲最大智慧出行博览会，超750家国际展商、约50万观众，中国智驾供应链进军欧洲的核心窗口",
+      "historical_scale_edition": "IAA Mobility 2025",
+      "historical_exhibitors": [
+        "宝马",
+        "奔驰",
+        "大众",
+        "博世",
+        "大陆",
+        "宁德时代",
+        "比亚迪",
+        "地平线",
+        "禾赛科技",
+        "轻舟智航"
+      ],
+      "historical_source_url": "https://www.iaa-mobility.com/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "适合开展欧洲外资Tier1（德系汽车电子/传感器）来华投资吸引与中德智能网联合作招商，可纳入天津市级2027欧洲经贸团组统筹安排。",
+      "chain_segments": [
+        "欧洲外资Tier1",
+        "中国车企与供应链出海",
+        "L3法规标准"
+      ],
+      "target_company_ids": [
+        "cmp-catl",
+        "cmp-byd",
+        "cmp-horizon",
+        "cmp-momenta",
+        "cmp-hesai"
+      ],
+      "partner_channel_ids": [
+        "chn-messe-muenchen",
+        "chn-catarc"
+      ],
+      "meeting_opportunities": "接触德系隐形冠军汽车电子/测试软件企业，推介天津滨海高新区对德合作基础与中汽中心认证服务。",
+      "executive_participation": "极高（全球车企与欧洲Tier1高层云集）",
+      "recommended_forums": [
+        "IAA Summit 汽车软件与自动驾驶峰会",
+        "中德汽车产业对接会"
+      ],
+      "priority_companies": [
+        "宁德时代",
+        "地平线",
+        "Momenta",
+        "德系汽车电子隐形冠军"
+      ],
+      "total_score": 82,
+      "grade": "A",
+      "is_provisional": false,
+      "missing_evidence": [
+        "2027届中国展商及德系参展清单待2027年Q2发布"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 20,
+        "target_companies": 20,
+        "executive_access": 17,
+        "matchmaking_value": 13,
+        "industry_influence": 10,
+        "cost_convenience": 2
+      },
+      "score_rationale": {
+        "tianjin_match": "适合承接德系汽车电子外资项目及中国车企经天津港出海业务（20/25）。",
+        "target_companies": "汇聚中欧顶级整车与智驾Tier1（20/25）。",
+        "executive_access": "国际峰会高管规格极高（17/20）。",
+        "matchmaking_value": "VDA与中汽中心长期合作，中德对接渠道顺畅（13/15）。",
+        "industry_influence": "欧洲第一智慧出行大展（10/10）。",
+        "cost_convenience": "赴德出境团组成本及审批周期较高（2/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "申请纳入天津市/滨海新区2027年欧洲招商团组，定向对接德系汽车软件与测试验证隐形冠军",
+      "next_steps": [
+        "2027年Q1向区外事/商务部门申报2027年9月赴德团组计划"
+      ]
+    }
+  },
+  {
+    "id": "evt-saecce-2027",
+    "name": "SAECCE 2027 第三十四届中国汽车工程学会年会暨展览会",
+    "english_name": "SAECCE 2027 (China-SAE Congress & Exhibition)",
+    "event_type": "顶级汽车工程技术年会与专业展",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "车用RISC-V芯片",
+      "线控底盘EMB",
+      "端到端与VLA",
+      "车用OS",
+      "仿真测试与功能安全"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年10月下旬（年度固定举办，2027地点与确切日期待官宣）",
+    "country": "中国",
+    "city": "苏州",
+    "region_group": "domestic",
+    "venue": "待官宣（2026届于苏州国际博览中心举办）",
+    "organizers": [
+      "中国汽车工程学会（China-SAE）"
+    ],
+    "co_organizers": [
+      "国家智能网联汽车创新中心",
+      "中国汽车技术研究中心"
+    ],
+    "supporting_units": [],
+    "website": "https://www.saecce.org.cn/",
+    "announcement_url": "https://www.saecce.org.cn/",
+    "publish_date": "2026-10-31",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "recurring_watch",
+    "status_change_note": "SAECCE 2026已于2026年10月27—30日在苏州圆满落幕，2027届进入年度固定跟踪清单",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.saecce.org.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "中国汽车工程学会官网：https://www.saecce.org.cn/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "中汽中心",
+          "company_id": "cmp-catarc",
+          "edition": "2026届参考",
+          "source_url": "https://www.saecce.org.cn/"
+        },
+        {
+          "name": "经纬恒润",
+          "company_id": "cmp-hirain",
+          "edition": "2026届参考",
+          "source_url": "https://www.saecce.org.cn/"
+        },
+        {
+          "name": "伯特利",
+          "company_id": "cmp-bethel",
+          "edition": "2026届参考",
+          "source_url": "https://www.saecce.org.cn/"
+        },
+        {
+          "name": "九识智能",
+          "company_id": "cmp-zelos",
+          "edition": "苏州本地生态参考",
+          "source_url": "https://www.saecce.org.cn/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "清华大学",
+        "天津大学",
+        "同济大学",
+        "中汽中心"
+      ],
+      "associations": [
+        "中国汽车工程学会"
+      ],
+      "key_forums": [
+        "中国汽车十大技术趋势发布会",
+        "自动驾驶与端到端架构专题分会",
+        "智能底盘与EMB工程分会",
+        "汽车芯片与基础软件分会"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "参会工程技术专家与研发VP超6000人，为国内汽车硬科技研发负责人最密集的年度技术大会",
+      "historical_scale_edition": "SAECCE 2026（苏州）",
+      "historical_exhibitors": [
+        "华为引望",
+        "地平线",
+        "黑芝麻智能",
+        "经纬恒润",
+        "伯特利",
+        "德赛西威",
+        "博世",
+        "宁德时代"
+      ],
+      "historical_source_url": "https://www.saecce.org.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "CTO、总工程师与高校院士最集中的硬核技术年会，极度适合滨海高新区招引研发中心、联合实验室及高校科技成果转化项目。",
+      "chain_segments": [
+        "线控底盘",
+        "车规芯片",
+        "车用OS",
+        "仿真测试",
+        "产学研转化"
+      ],
+      "target_company_ids": [
+        "cmp-bethel",
+        "cmp-horizon",
+        "cmp-blacksesame",
+        "cmp-hirain",
+        "cmp-zelos",
+        "cmp-momenta"
+      ],
+      "partner_channel_ids": [
+        "chn-sae-china",
+        "chn-tju",
+        "chn-caicv",
+        "chn-catarc"
+      ],
+      "meeting_opportunities": "精准对接企业CTO/研发副总裁及高校产业化教授团队，挖掘早期高成长硬科技转化项目。",
+      "executive_participation": "高（研发VP、首席科学家、总工程师及高校院士最密集）",
+      "recommended_forums": [
+        "汽车十大技术趋势发布",
+        "智能底盘与线控执行专题",
+        "车规芯片与基础软件专题"
+      ],
+      "priority_companies": [
+        "伯特利",
+        "黑芝麻智能",
+        "地平线",
+        "九识智能",
+        "Momenta"
+      ],
+      "total_score": 87,
+      "grade": "A",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027届举办城市、确切日期及参展名单尚待中国汽车工程学会2027年Q2公布（暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 23,
+        "target_companies": 22,
+        "executive_access": 16,
+        "matchmaking_value": 13,
+        "industry_influence": 9,
+        "cost_convenience": 4
+      },
+      "score_rationale": {
+        "tianjin_match": "硬科技研发与产学研转化高度契合高新区定位（23/25）。",
+        "target_companies": "覆盖大量底盘、芯片、软件及高校衍生硬科技企业（22/25）。",
+        "executive_access": "技术决策层（CTO/研发VP）高度集中（16/20）。",
+        "matchmaking_value": "专业分会场交流深入，易发现未融资早期优质项目（13/15）。",
+        "industry_influence": "中国汽车工程领域最高权威年会（9/10）。",
+        "cost_convenience": "国内重点城市举办，差旅便利（4/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "联合天津大学车辆/精仪学院产学研团队共同参会，挖掘研发中心与教授创业项目",
+      "next_steps": [
+        "2027年6月关注China-SAE官网公布2027年举办地与议程"
+      ]
+    }
+  },
+  {
+    "id": "evt-caf-2027",
+    "name": "2027第十七届中国汽车论坛（CAAM主办）",
+    "english_name": "17th China Auto Forum 2027",
+    "event_type": "国家级行业高层峰会",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "新能源汽车产业政策",
+      "智能网联商业化",
+      "供应链韧性",
+      "全球化出海"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年7月中旬（年度固定举办，2027确切日期待中汽协官宣）",
+    "country": "中国",
+    "city": "上海",
+    "region_group": "domestic",
+    "venue": "上海嘉定（往届常设举办地，以2027官宣为准）",
+    "organizers": [
+      "中国汽车工业协会（CAAM）"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.caam.org.cn/",
+    "announcement_url": "https://www.caam.org.cn/",
+    "publish_date": "2026-10-01",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "to_be_announced",
+    "status_change_note": "年度固定于7月中旬在上海嘉定召开，2027届确切日期尚待中汽协正式通知",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.caam.org.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "中汽协官网通道：https://www.caam.org.cn/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "比亚迪",
+          "company_id": "cmp-byd",
+          "edition": "往届参考",
+          "source_url": "https://www.caam.org.cn/"
+        },
+        {
+          "name": "地平线",
+          "company_id": "cmp-horizon",
+          "edition": "往届参考",
+          "source_url": "https://www.caam.org.cn/"
+        },
+        {
+          "name": "禾赛科技",
+          "company_id": "cmp-hesai",
+          "edition": "上海嘉定本地参考",
+          "source_url": "https://www.caam.org.cn/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "中汽协研究院",
+        "中汽中心"
+      ],
+      "associations": [
+        "中国汽车工业协会",
+        "世界汽车组织（OICA）"
+      ],
+      "key_forums": [
+        "闭门峰会",
+        "大会论坛",
+        "智能网联与软件定义汽车主题论坛"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "汇集政府高层、主流车企集团领导及核心零部件CEO约2000人",
+      "historical_scale_edition": "2026第十六届中国汽车论坛",
+      "historical_exhibitors": [
+        "上汽",
+        "一汽",
+        "比亚迪",
+        "华为引望",
+        "地平线",
+        "禾赛科技"
+      ],
+      "historical_source_url": "https://www.caam.org.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "年中汽车行业顶级风向标会议，举办地上海嘉定紧邻禾赛科技、保隆科技、科博达、嬴彻科技等上海重点标的，适合年中赴沪开展“参会+回访”。",
+      "chain_segments": [
+        "整车制造",
+        "智能网联政策",
+        "汽车供应链",
+        "出海生态"
+      ],
+      "target_company_ids": [
+        "cmp-hesai",
+        "cmp-baolong",
+        "cmp-keboda",
+        "cmp-inceptio",
+        "cmp-blacksesame"
+      ],
+      "partner_channel_ids": [
+        "chn-caam",
+        "chn-gasgoo"
+      ],
+      "meeting_opportunities": "对接中汽协高层及长三角核心汽车电子上市公司战略负责人。",
+      "executive_participation": "高（车企集团及中汽协理事单位高层云集）",
+      "recommended_forums": [
+        "大会论坛",
+        "智能网联汽车商业化主题论坛"
+      ],
+      "priority_companies": [
+        "保隆科技",
+        "禾赛科技",
+        "科博达",
+        "黑芝麻智能（上海）"
+      ],
+      "total_score": 83,
+      "grade": "A",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027届确切日期及主题待中汽协2027年春季发布（暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 21,
+        "target_companies": 20,
+        "executive_access": 17,
+        "matchmaking_value": 12,
+        "industry_influence": 9,
+        "cost_convenience": 4
+      },
+      "score_rationale": {
+        "tianjin_match": "覆盖智能网联与供应链核心议题（21/25）。",
+        "target_companies": "便于同步拜访上海嘉定/浦东/松江重点配套企业（20/25）。",
+        "executive_access": "中汽协核心会员高层齐聚（17/20）。",
+        "matchmaking_value": "通过中汽协渠道引荐效率较高（12/15）。",
+        "industry_influence": "国家级行业协会年度旗舰论坛（9/10）。",
+        "cost_convenience": "京沪高铁直达便捷（4/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "2027年7月结合上海重点配套企业回访行程同步参会",
+      "next_steps": [
+        "2027年4月关注中汽协官网发布论坛议程与报名通道"
+      ]
+    }
+  },
+  {
+    "id": "evt-wuhan-icv-2027",
+    "name": "2027武汉“中国车谷”智能网联与新能源汽车产业发展论坛",
+    "english_name": "Wuhan China Auto Valley ICV Summit 2027",
+    "event_type": "区域产业集群高峰论坛",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "Robotaxi全域商业化",
+      "车规级芯片",
+      "车路云一体化",
+      "智能座舱"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年Q2—Q3（年度观察，2027确切日期待武汉经开区官宣）",
+    "country": "中国",
+    "city": "武汉",
+    "region_group": "domestic",
+    "venue": "武汉经开区（中国车谷）国际会展与会议中心（往届参考）",
+    "organizers": [
+      "武汉经济技术开发区管委会",
+      "行业协会联合主办"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.wuhan.gov.cn/",
+    "announcement_url": "https://www.wuhan.gov.cn/",
+    "publish_date": "2026-10-01",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "recurring_watch",
+    "status_change_note": "武汉为全国Robotaxi规模最大与车规芯片重镇，2027年活动排期待官方通知",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.wuhan.gov.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "武汉市政府/经开区官网公开通道：https://www.wuhan.gov.cn/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "百度萝卜快跑",
+          "company_id": "cmp-apollo",
+          "edition": "武汉主战场参考",
+          "source_url": "https://www.apollo.auto/"
+        },
+        {
+          "name": "黑芝麻智能",
+          "company_id": "cmp-blacksesame",
+          "edition": "武汉总部参考",
+          "source_url": "https://www.bst.ai/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "华中科技大学",
+        "武汉理工大学",
+        "国家智能网联汽车（武汉）测试示范区"
+      ],
+      "associations": [
+        "湖北省汽车工程学会"
+      ],
+      "key_forums": [
+        "Robotaxi商业化运营经验交流",
+        "车规级芯片与自主生态论坛"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "汇集华中整车（东风系）、车规芯片（黑芝麻、芯擎）及Robotaxi生态企业约800人",
+      "historical_scale_edition": "往届参考",
+      "historical_exhibitors": [
+        "东风汽车",
+        "百度萝卜快跑",
+        "黑芝麻智能",
+        "芯擎科技",
+        "亿咖通"
+      ],
+      "historical_source_url": "https://www.wuhan.gov.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "兼具“对标学习武汉全域场景招商打法”与“顺访黑芝麻智能武汉总部、芯擎科技等华中芯片企业”双重价值。",
+      "chain_segments": [
+        "Robotaxi运营",
+        "车规级芯片",
+        "车路云一体化"
+      ],
+      "target_company_ids": [
+        "cmp-blacksesame",
+        "cmp-apollo",
+        "cmp-baolong"
+      ],
+      "partner_channel_ids": [
+        "chn-catarc",
+        "chn-ev100"
+      ],
+      "meeting_opportunities": "实地调研武汉Robotaxi运营监管机制，并顺访黑芝麻智能总部及芯擎科技探讨华北分支布局。",
+      "executive_participation": "中高（武汉本土芯片及华中汽车生态高管出席）",
+      "recommended_forums": [
+        "车规级芯片自主生态论坛",
+        "Robotaxi商业化政策专题"
+      ],
+      "priority_companies": [
+        "黑芝麻智能",
+        "百度萝卜快跑",
+        "芯擎科技（候选）"
+      ],
+      "total_score": 80,
+      "grade": "A",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027届确切日期、主办细则与议程待官宣（暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 22,
+        "target_companies": 19,
+        "executive_access": 15,
+        "matchmaking_value": 12,
+        "industry_influence": 8,
+        "cost_convenience": 4
+      },
+      "score_rationale": {
+        "tianjin_match": "车规芯片+全无人运营立法对天津极具直接对标与招商价值（22/25）。",
+        "target_companies": "可精准拜访黑芝麻智能总部及芯擎科技等核心芯片企业（19/25）。",
+        "executive_access": "华中区域核心企业高管出席率高（15/20）。",
+        "matchmaking_value": "便于“调研学习+企业拜访”一举两得（12/15）。",
+        "industry_influence": "全国重要智能网联示范区标杆活动（8/10）。",
+        "cost_convenience": "京广高铁/直飞交通便利（4/5）。"
+      },
+      "credibility": "medium",
+      "attendance_mode": "2027年Q2—Q3择机赴汉调研学习+拜访黑芝麻智能及芯擎科技",
+      "next_steps": [
+        "跟踪武汉经开区2027年官方活动排期"
+      ]
+    }
+  },
+  {
+    "id": "evt-hefei-wmc-2027",
+    "name": "2027世界制造业大会·智能网联新能源汽车专题展（合肥）",
+    "english_name": "World Manufacturing Convention 2027 - Smart EV Pavilion",
+    "event_type": "国家级制造业大会智能汽车专题",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "新能源整车集群",
+      "智能座舱与大模型语音",
+      "空气悬架与线控底盘",
+      "车路云一体化"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年9月下旬（年度固定举办，2027确切日期待官宣）",
+    "country": "中国",
+    "city": "合肥",
+    "region_group": "domestic",
+    "venue": "合肥滨湖国际会展中心",
+    "organizers": [
+      "安徽省人民政府",
+      "国家相关部委及行业协会"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.hefei.gov.cn/",
+    "announcement_url": "https://www.hefei.gov.cn/",
+    "publish_date": "2026-10-01",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "recurring_watch",
+    "status_change_note": "世界制造业大会固定于每年9月下旬在合肥举办，智能网联新能源汽车为核心展区",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.hefei.gov.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "合肥市政府/大会官网通道：https://www.hefei.gov.cn/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "科大讯飞",
+          "company_id": "cmp-iflytek",
+          "edition": "合肥总部参考",
+          "source_url": "https://www.iflytek.com/"
+        },
+        {
+          "name": "保隆科技",
+          "company_id": "cmp-baolong",
+          "edition": "合肥空悬基地参考",
+          "source_url": "https://www.baolong.biz/"
+        },
+        {
+          "name": "伯特利",
+          "company_id": "cmp-bethel",
+          "edition": "安徽芜湖龙头参考",
+          "source_url": "https://www.btl-auto.com/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "中国科学技术大学",
+        "合肥工业大学"
+      ],
+      "associations": [
+        "安徽省汽车行业协会"
+      ],
+      "key_forums": [
+        "新能源汽车与智能网联产业集群对接会",
+        "大模型赋能智能制造论坛"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "展出面积约8万平方米，安徽新能源与智能网联全产业链集中亮相",
+      "historical_scale_edition": "2026世界制造业大会参考",
+      "historical_exhibitors": [
+        "比亚迪",
+        "蔚来",
+        "大众安徽",
+        "江淮尊界",
+        "科大讯飞",
+        "奇瑞",
+        "国轩高科"
+      ],
+      "historical_source_url": "https://www.hefei.gov.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "深度对接科大讯飞汽车BU（合肥）、保隆科技（合肥空悬园）及邻近芜湖的伯特利，同时调研合肥“基金+整车”招商经验。",
+      "chain_segments": [
+        "智能座舱大模型",
+        "线控底盘与空悬",
+        "车规MCU（杰发科技）"
+      ],
+      "target_company_ids": [
+        "cmp-iflytek",
+        "cmp-baolong",
+        "cmp-bethel",
+        "cmp-navinfo"
+      ],
+      "partner_channel_ids": [
+        "chn-ev100",
+        "chn-gasgoo"
+      ],
+      "meeting_opportunities": "可串联拜访合肥科大讯飞、四维图新旗下杰发科技（合肥）、保隆科技合肥基地及芜湖伯特利。",
+      "executive_participation": "中高（安徽汽车产业链高管密集参与）",
+      "recommended_forums": [
+        "智能网联新能源汽车专题对接会"
+      ],
+      "priority_companies": [
+        "科大讯飞",
+        "伯特利",
+        "保隆科技",
+        "杰发科技（四维图新）"
+      ],
+      "total_score": 80,
+      "grade": "A",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027届确切开幕日期与参展名录待2027年夏季公布（暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 21,
+        "target_companies": 20,
+        "executive_access": 15,
+        "matchmaking_value": 12,
+        "industry_influence": 8,
+        "cost_convenience": 4
+      },
+      "score_rationale": {
+        "tianjin_match": "精准衔接讯飞大模型、杰发车规MCU、伯特利与保隆底盘补链（21/25）。",
+        "target_companies": "一站式覆盖合肥+芜湖4家核心目标企业（20/25）。",
+        "executive_access": "区域核心龙头高管主场出席（15/20）。",
+        "matchmaking_value": "参会+合肥/芜湖总部拜访协同性强（12/15）。",
+        "industry_influence": "国家级制造业大会核心专题（8/10）。",
+        "cost_convenience": "津合高铁约4小时直达（4/5）。"
+      },
+      "credibility": "medium",
+      "attendance_mode": "2027年9月结合合肥/芜湖“底盘+芯片+座舱”专项招商出差同步参与",
+      "next_steps": [
+        "提前预约科大讯飞汽车BU、杰发科技与芜湖伯特利拜访"
+      ]
+    }
+  },
+  {
+    "id": "evt-chongqing-auto-2027",
+    "name": "2027中国汽车重庆论坛暨重庆国际汽车展览会",
+    "english_name": "China Auto Chongqing Summit & Auto Show 2027",
+    "event_type": "行业思想峰会与大型区域车展",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "L3准入与上路试点",
+      "华为引望生态",
+      "智能电动整车",
+      "车路云一体化"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年6月上旬（年度固定举办，2027确切日期待官宣）",
+    "country": "中国",
+    "city": "重庆",
+    "region_group": "domestic",
+    "venue": "重庆国际博览中心（悦来）",
+    "organizers": [
+      "中国国际贸易促进委员会汽车行业分会",
+      "重庆市相关行业机构"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.cq.gov.cn/",
+    "announcement_url": "https://www.cq.gov.cn/",
+    "publish_date": "2026-10-01",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "to_be_announced",
+    "status_change_note": "中国汽车重庆论坛每年6月上旬举办，2027届确切日期待主办方正式公布",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.cq.gov.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "重庆市政府及贸促会汽车分会官网通道：https://www.cq.gov.cn/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "华为引望",
+          "company_id": "cmp-huawei-yinwang",
+          "edition": "长安/赛力斯生态参考",
+          "source_url": "https://auto.huawei.com/"
+        },
+        {
+          "name": "比亚迪",
+          "company_id": "cmp-byd",
+          "edition": "往届参考",
+          "source_url": "https://www.bydglobal.com/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "中国汽研",
+        "重庆大学"
+      ],
+      "associations": [
+        "中国贸促会汽车行业分会"
+      ],
+      "key_forums": [
+        "中国汽车重庆论坛全体大会",
+        "L3级自动驾驶上路通行经验专题"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "西南最大车展及极具影响力的年中汽车思想峰会，长安、赛力斯、比亚迪等高管激辩行业趋势",
+      "historical_scale_edition": "2026中国汽车重庆论坛参考",
+      "historical_exhibitors": [
+        "长安汽车",
+        "赛力斯问界",
+        "阿维塔",
+        "比亚迪",
+        "华为鸿蒙智行"
+      ],
+      "historical_source_url": "https://www.cq.gov.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "重点跟踪重庆全国首批L3准入专用号牌落地经验及华为引望（长安/赛力斯）供应链外溢动向。",
+      "chain_segments": [
+        "L3准入上路",
+        "华为引望供应链",
+        "新能源整车"
+      ],
+      "target_company_ids": [
+        "cmp-huawei-yinwang",
+        "cmp-byd",
+        "cmp-blacksesame"
+      ],
+      "partner_channel_ids": [
+        "chn-caam",
+        "chn-gasgoo"
+      ],
+      "meeting_opportunities": "调研重庆L3监管实践，并接触华为系/长安系有意拓展华北市场的二级配套供应商。",
+      "executive_participation": "高（主流自主车企董事长与高管高频出席）",
+      "recommended_forums": [
+        "中国汽车重庆论坛主论坛",
+        "L3智能网联准入分论坛"
+      ],
+      "priority_companies": [
+        "华为引望",
+        "黑芝麻智能（重庆研发）"
+      ],
+      "total_score": 80,
+      "grade": "A",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027届确切日期与议程待2027年Q1公布（暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 20,
+        "target_companies": 19,
+        "executive_access": 17,
+        "matchmaking_value": 12,
+        "industry_influence": 9,
+        "cost_convenience": 3
+      },
+      "score_rationale": {
+        "tianjin_match": "L3试点与华为系供应链经验对天津极具参考价值（20/25）。",
+        "target_companies": "可覆盖华为引望生态与西南整车配套商（19/25）。",
+        "executive_access": "车企一把手出席密度高（17/20）。",
+        "matchmaking_value": "论坛观点碰撞密集，便于建立行业高层人脉（12/15）。",
+        "industry_influence": "国内最具话题度年中汽车论坛之一（9/10）。",
+        "cost_convenience": "津渝直飞约2.5小时（3/5）。"
+      },
+      "credibility": "medium",
+      "attendance_mode": "精干调研小组参会，重点学习L3准入管理并摸排华为/长安系配套商北方扩产意向",
+      "next_steps": [
+        "2027年3月关注中国贸促会汽车分会正式通知"
+      ]
+    }
+  },
+  {
+    "id": "evt-ggai-2026",
+    "name": "2026（第十届）高工智能汽车年会暨金球奖颁奖典礼",
+    "english_name": "10th GGAI Intelligent Vehicle Annual Conference 2026",
+    "event_type": "智能汽车供应链专业年会",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "城市NOA量产",
+      "AR-HUD",
+      "车规芯片",
+      "4D毫米波雷达",
+      "舱驾一体"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "2026年12月中旬（年度收官，公开报名已临近关闭/以主办方确认为准）",
+    "country": "中国",
+    "city": "上海",
+    "region_group": "domestic",
+    "venue": "上海（具体酒店会场以高工智能汽车官方通知为准）",
+    "organizers": [
+      "高工智能汽车研究院（GGAI）"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.gg-ai.com/",
+    "announcement_url": "https://www.gg-ai.com/",
+    "publish_date": "2026-10-15",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "registration_closed",
+    "status_change_note": "作为年度收官专业峰会，普通公开早鸟与常规报名通道已临近关闭，需通过高工机构渠道定向补录",
+    "registration": {
+      "start_date": null,
+      "deadline": "2026-12-05",
+      "fee": "行业闭门会议参会费（以主办方公示为准）",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.gg-ai.com/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": true,
+      "one_on_one_booking": true,
+      "official_contact": "高工智能汽车官网渠道：https://www.gg-ai.com/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "地平线",
+          "company_id": "cmp-horizon",
+          "edition": "历届金球奖参会参考",
+          "source_url": "https://www.gg-ai.com/"
+        },
+        {
+          "name": "华阳集团",
+          "company_id": "cmp-foryou",
+          "edition": "历届参考",
+          "source_url": "https://www.gg-ai.com/"
+        },
+        {
+          "name": "轻舟智航",
+          "company_id": "cmp-qcraft",
+          "edition": "历届参考",
+          "source_url": "https://www.gg-ai.com/"
+        },
+        {
+          "name": "承泰科技",
+          "company_id": "cmp-chengtech",
+          "edition": "历届参考",
+          "source_url": "https://www.gg-ai.com/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "高工智能汽车研究院"
+      ],
+      "associations": [
+        "高工智能汽车供应链生态"
+      ],
+      "key_forums": [
+        "高阶智驾量产专场",
+        "舱驾一体与AR-HUD专场",
+        "高工金球奖年度供应链颁奖"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "汇集超500家智能驾驶与座舱前装量产供应链企业高管，专精特新密度极高",
+      "historical_scale_edition": "历届高工智能汽车年会参考",
+      "historical_exhibitors": [
+        "地平线",
+        "黑芝麻智能",
+        "速腾聚创",
+        "禾赛科技",
+        "承泰科技",
+        "华阳集团",
+        "德赛西威",
+        "轻舟智航"
+      ],
+      "historical_source_url": "https://www.gg-ai.com/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "前装量产供应链“专精特新”企业最集中的行业年会，涵盖大量尚未上市但正处于量产放量期的优质中小型智驾配套企业。",
+      "chain_segments": [
+        "城市NOA算法",
+        "4D雷达",
+        "AR-HUD",
+        "域控制器",
+        "车规芯片"
+      ],
+      "target_company_ids": [
+        "cmp-chengtech",
+        "cmp-qcraft",
+        "cmp-foryou",
+        "cmp-horizon",
+        "cmp-blacksesame"
+      ],
+      "partner_channel_ids": [
+        "chn-ggai",
+        "chn-gasgoo"
+      ],
+      "meeting_opportunities": "可直接获取年度前装量产榜单（金球奖）名单，精准挖掘成长型配套企业线索。",
+      "executive_participation": "高（中小专精特新供应链创始人亲自出席率极高）",
+      "recommended_forums": [
+        "高阶智驾与传感器量产专场",
+        "金球奖年度榜单发布"
+      ],
+      "priority_companies": [
+        "承泰科技",
+        "轻舟智航",
+        "华阳集团",
+        "高工金球奖新锐获奖企业"
+      ],
+      "total_score": 85,
+      "grade": "A",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2026年12月确切日程及补录名额需直接联系高工组委会核实"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 23,
+        "target_companies": 22,
+        "executive_access": 16,
+        "matchmaking_value": 13,
+        "industry_influence": 7,
+        "cost_convenience": 4
+      },
+      "score_rationale": {
+        "tianjin_match": "精准覆盖智驾前装量产供应链细分冠军（23/25）。",
+        "target_companies": "高工榜单企业与滨海高新区配套招商目标高度重合（22/25）。",
+        "executive_access": "供应链企业创始人与市场VP直面交流（16/20）。",
+        "matchmaking_value": "主办方提供产业链精准引荐服务（13/15）。",
+        "industry_influence": "智能汽车前装数据与供应链细分领域权威年会（7/10）。",
+        "cost_convenience": "上海举办，交通便捷（4/5）。"
+      },
+      "credibility": "medium",
+      "attendance_mode": "联系高工渠道申请政府招商定向补录名额，或会后获取完整2026年度金球奖获奖企业清单开展定向跟进",
+      "next_steps": [
+        "立即联系高工智能汽车官方渠道核实是否可补录政府招商席位，并预约2027年度合作"
+      ]
+    }
+  },
+  {
+    "id": "evt-gasgoo-2027",
+    "name": "2027盖世汽车智能驾驶与智能座舱生态大会（春季/秋季系列）",
+    "english_name": "Gasgoo ADAS & Smart Cockpit Summit 2027",
+    "event_type": "产业链精准对接峰会",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "城市NOA",
+      "线控底盘",
+      "车规芯片",
+      "智能座舱大模型",
+      "供应链出海"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年3月中旬（参考春季档期，具体日期以盖世官网最终通知为准）",
+    "country": "中国",
+    "city": "上海",
+    "region_group": "domestic",
+    "venue": "上海（盖世汽车活动中心/虹桥会场，以官网通知为准）",
+    "organizers": [
+      "盖世汽车"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.gasgoo.com/",
+    "announcement_url": "https://www.gasgoo.com/",
+    "publish_date": "2026-11-10",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "to_be_announced",
+    "status_change_note": "盖世汽车春季智能驾驶大会列为2027年Q1重点关注活动，可与3月下旬慕尼黑上海电子生产设备展联程",
+    "registration": {
+      "start_date": "2027-01-10",
+      "deadline": "2027-03-15",
+      "fee": "专业参会证/政企合作通道（以盖世官网为准）",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.gasgoo.com/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": true,
+      "one_on_one_booking": true,
+      "official_contact": "盖世汽车官网活动频道：https://www.gasgoo.com/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "Momenta",
+          "company_id": "cmp-momenta",
+          "edition": "往届参考",
+          "source_url": "https://www.gasgoo.com/"
+        },
+        {
+          "name": "保隆科技",
+          "company_id": "cmp-baolong",
+          "edition": "往届参考",
+          "source_url": "https://www.gasgoo.com/"
+        },
+        {
+          "name": "德赛西威",
+          "company_id": "cmp-desaysv",
+          "edition": "往届参考",
+          "source_url": "https://www.gasgoo.com/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "盖世汽车研究院"
+      ],
+      "associations": [
+        "盖世汽车供应链生态圈"
+      ],
+      "key_forums": [
+        "高阶智驾量产与端到端论坛",
+        "主机厂采购与供应链一对一闭门对接会"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "单场汇集约600—1000名主机厂采购、研发与核心Tier1高管",
+      "historical_scale_edition": "2026盖世系列峰会参考",
+      "historical_exhibitors": [
+        "地平线",
+        "黑芝麻智能",
+        "禾赛科技",
+        "速腾聚创",
+        "德赛西威",
+        "伯特利",
+        "保隆科技"
+      ],
+      "historical_source_url": "https://www.gasgoo.com/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "盖世汽车深耕汽车供应链供需撮合，可与高新区直接合作定制“天津滨海高新区智能网联招商闭门对接专场”，精准度高。",
+      "chain_segments": [
+        "高阶智驾",
+        "智能座舱",
+        "线控底盘",
+        "车规传感器"
+      ],
+      "target_company_ids": [
+        "cmp-momenta",
+        "cmp-baolong",
+        "cmp-desaysv",
+        "cmp-keboda",
+        "cmp-seyond"
+      ],
+      "partner_channel_ids": [
+        "chn-gasgoo"
+      ],
+      "meeting_opportunities": "主办方具备成熟的一对一采购与政企撮合机制，适合作为长期招商合作外脑。",
+      "executive_participation": "中高（供应链VP、总工及主机厂采购负责人为主）",
+      "recommended_forums": [
+        "智能驾驶量产论坛",
+        "一对一供应链闭门撮合会"
+      ],
+      "priority_companies": [
+        "Momenta",
+        "保隆科技",
+        "图达通",
+        "科博达"
+      ],
+      "total_score": 83,
+      "grade": "A",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027春季大会最终确切日期与议程待盖世汽车2027年1月官宣（暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 22,
+        "target_companies": 21,
+        "executive_access": 15,
+        "matchmaking_value": 14,
+        "industry_influence": 7,
+        "cost_convenience": 4
+      },
+      "score_rationale": {
+        "tianjin_match": "全量聚焦智能网联核心零部件（22/25）。",
+        "target_companies": "精准触达长三角大批智驾与底盘配套企业（21/25）。",
+        "executive_access": "供应链业务及研发负责人占比高（15/20）。",
+        "matchmaking_value": "撮合属性极强，适合定制政企对接专场（14/15）。",
+        "industry_influence": "国内汽车供应链垂直媒体头部品牌（7/10）。",
+        "cost_convenience": "上海举办、可联程出差（4/5）。"
+      },
+      "credibility": "medium",
+      "attendance_mode": "对接盖世汽车渠道，探索在2027年春季峰会植入高新区招商推介环节",
+      "next_steps": [
+        "2027年1月对接盖世汽车官方商务渠道获取2027全年会议排期表"
+      ]
+    }
+  },
+  {
+    "id": "evt-chengdu-auto-2027",
+    "name": "2027第三十届成都国际汽车展览会",
+    "english_name": "Chengdu Motor Show 2027",
+    "event_type": "西部最大A级国际车展",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "新能源乘用车",
+      "智能座舱",
+      "辅助驾驶普及",
+      "西南汽车消费市场"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年8月下旬—9月上旬（年度固定举办，2027确切日期待官宣）",
+    "country": "中国",
+    "city": "成都",
+    "region_group": "domestic",
+    "venue": "中国西部国际博览城",
+    "organizers": [
+      "成都市人民政府",
+      "中国国际贸易促进委员会汽车行业分会"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.cd-motorshow.com/",
+    "announcement_url": "https://www.cd-motorshow.com/",
+    "publish_date": "2026-09-10",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "recurring_watch",
+    "status_change_note": "年度固定于每年8月底举办，2027届确切日期待官宣",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.cd-motorshow.com/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "官网渠道：https://www.cd-motorshow.com/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "宁德时代",
+          "company_id": "cmp-catl",
+          "edition": "四川宜宾基地生态参考",
+          "source_url": "https://www.catl.com/"
+        },
+        {
+          "name": "德赛西威",
+          "company_id": "cmp-desaysv",
+          "edition": "成都中西部基地参考",
+          "source_url": "https://www.desaysv.com/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "电子科技大学",
+        "西南交通大学"
+      ],
+      "associations": [
+        "中国贸促会汽车行业分会"
+      ],
+      "key_forums": [
+        "西部智能网联汽车发展论坛"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "展出面积超20万平方米，中国四大A级车展之一",
+      "historical_scale_edition": "2026第二十九届成都车展参考",
+      "historical_exhibitors": [
+        "比亚迪",
+        "理想",
+        "小鹏",
+        "蔚来",
+        "华为鸿蒙智行",
+        "吉利",
+        "长安"
+      ],
+      "historical_source_url": "https://www.cd-motorshow.com/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "偏重整车消费展示，对天津招商直接紧迫性次于京沪深津，建议作为西部市场趋势观察窗口。",
+      "chain_segments": [
+        "新能源整车",
+        "汽车软件与域控"
+      ],
+      "target_company_ids": [
+        "cmp-desaysv",
+        "cmp-catl",
+        "cmp-blacksesame"
+      ],
+      "partner_channel_ids": [
+        "chn-caam"
+      ],
+      "meeting_opportunities": "可顺访德赛西威成都中西部基地及黑芝麻智能成都研发中心。",
+      "executive_participation": "中（以区域市场及销售高管为主）",
+      "recommended_forums": [
+        "媒体日新车发布与西部智能网联论坛"
+      ],
+      "priority_companies": [
+        "德赛西威",
+        "黑芝麻智能"
+      ],
+      "total_score": 68,
+      "grade": "B",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027届确切日期及专业论坛安排待2027年Q2公布（暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 16,
+        "target_companies": 17,
+        "executive_access": 13,
+        "matchmaking_value": 10,
+        "industry_influence": 9,
+        "cost_convenience": 3
+      },
+      "score_rationale": {
+        "tianjin_match": "以C端整车销售展为主，产业链招商浓度低于上海车展与WICV（16/25）。",
+        "target_companies": "可覆盖部分在蓉设研发/制造基地的重点企业（17/25）。",
+        "executive_access": "销售与营销高管占比偏高（13/20）。",
+        "matchmaking_value": "B2B供应链专馆规模弱于上海车展（10/15）。",
+        "industry_influence": "中国四大A级车展之一（9/10）。",
+        "cost_convenience": "跨区域赴蓉差旅成本中等（3/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "线上跟踪为主，如有西部专项出差任务可顺道观展",
+      "next_steps": [
+        "纳入常规年度观察清单，不单独安排大规模出差团组"
+      ]
+    }
+  },
+  {
+    "id": "evt-hangzhou-icv-2027",
+    "name": "2027全球数字贸易博览会·智能网联与智慧出行专区（杭州）",
+    "english_name": "Global Digital Trade Expo 2027 - Smart Mobility Zone",
+    "event_type": "国家级数字贸易与AI出行展",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "AI大模型座舱",
+      "自动驾驶数据合规",
+      "具身智能与无人配送",
+      "低空出行"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年9月下旬（年度固定举办，2027确切日期待官宣）",
+    "country": "中国",
+    "city": "杭州",
+    "region_group": "domestic",
+    "venue": "杭州大会展中心",
+    "organizers": [
+      "浙江省人民政府",
+      "商务部"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.gdte.org.cn/",
+    "announcement_url": "https://www.gdte.org.cn/",
+    "publish_date": "2026-10-01",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "recurring_watch",
+    "status_change_note": "每年9月下旬在杭州举办，2027届具体日期待商务部与浙江省官宣",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.gdte.org.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "官网渠道：https://www.gdte.org.cn/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "九识智能",
+          "company_id": "cmp-zelos",
+          "edition": "菜鸟杭州生态参考",
+          "source_url": "https://www.zelostech.com.cn/"
+        },
+        {
+          "name": "舜宇光学",
+          "company_id": "cmp-sunny",
+          "edition": "浙江光学龙头参考",
+          "source_url": "https://www.sunnyoptical.com/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "浙江大学",
+        "之江实验室"
+      ],
+      "associations": [
+        "浙江省汽车行业协会"
+      ],
+      "key_forums": [
+        "数字出行与数据跨境合规论坛",
+        "具身智能与无人物流专题"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "国家级数字贸易展会，集聚浙江数字经济、AI大模型、阿里/菜鸟无人物流及吉利生态",
+      "historical_scale_edition": "2026届数贸会参考",
+      "historical_exhibitors": [
+        "阿里巴巴/菜鸟",
+        "吉利汽车",
+        "宇树科技",
+        "零跑汽车",
+        "舜宇光学"
+      ],
+      "historical_source_url": "https://www.gdte.org.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "高度契合滨海高新区数字经济、AI软件与数据合规方向，可顺访杭州菜鸟无人车（已与九识合并）及浙江光学/激光雷达工厂。",
+      "chain_segments": [
+        "无人物流",
+        "AI大模型",
+        "汽车数据合规",
+        "车载光学"
+      ],
+      "target_company_ids": [
+        "cmp-zelos",
+        "cmp-sunny",
+        "cmp-hesai",
+        "cmp-joyson"
+      ],
+      "partner_channel_ids": [
+        "chn-gasgoo"
+      ],
+      "meeting_opportunities": "对接阿里/菜鸟物流体系与浙江智能汽车电子企业。",
+      "executive_participation": "中高（数字经济与浙江科技企业高管出席）",
+      "recommended_forums": [
+        "数字出行与AI大模型应用论坛"
+      ],
+      "priority_companies": [
+        "九识智能（菜鸟生态）",
+        "舜宇光学",
+        "禾赛科技（杭州工厂）"
+      ],
+      "total_score": 74,
+      "grade": "B",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027届确切日期与智慧出行专区参展名单待2027年Q2公布（暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 20,
+        "target_companies": 17,
+        "executive_access": 14,
+        "matchmaking_value": 11,
+        "industry_influence": 8,
+        "cost_convenience": 4
+      },
+      "score_rationale": {
+        "tianjin_match": "数字经济+数据合规+无人物流与高新区契合良好（20/25）。",
+        "target_companies": "可串联拜访菜鸟生态及浙江光学/雷达基地（17/25）。",
+        "executive_access": "数字科技企业高管云集（14/20）。",
+        "matchmaking_value": "综合展属性，垂直汽车专场占比相对适中（11/15）。",
+        "industry_influence": "国家级数字贸易博览会（8/10）。",
+        "cost_convenience": "津杭高铁/直飞便利（4/5）。"
+      },
+      "credibility": "medium",
+      "attendance_mode": "结合浙江（杭州/宁波）企业拜访行程精干参会",
+      "next_steps": [
+        "2027年夏季跟进数贸会智慧出行专区议程"
+      ]
+    }
+  },
+  {
+    "id": "evt-jms-2027",
+    "name": "Japan Mobility Show 2027（日本移动出行展）",
+    "english_name": "Japan Mobility Show 2027",
+    "event_type": "国际顶级移动出行展",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "日系车企智能化转型",
+      "丰田自动驾驶生态",
+      "固态电池",
+      "未来出行机器人"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年10月下旬—11月上旬（单数年举办，确切日期待JAMA官宣）",
+    "country": "日本",
+    "city": "东京",
+    "region_group": "international",
+    "venue": "Tokyo Big Sight（东京国际展示场）",
+    "organizers": [
+      "日本汽车工业协会（JAMA）"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.japan-mobility-show.com/",
+    "announcement_url": "https://www.japan-mobility-show.com/",
+    "publish_date": "2026-08-01",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "to_be_announced",
+    "status_change_note": "单数年举办，预计2027年10月底至11月初开幕，确切官方日期尚待JAMA正式公告",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.japan-mobility-show.com/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "JAMA官方渠道：https://www.japan-mobility-show.com/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "小马智行",
+          "company_id": "cmp-pony",
+          "edition": "丰田战略合作参考",
+          "source_url": "https://www.pony.ai/"
+        },
+        {
+          "name": "Momenta",
+          "company_id": "cmp-momenta",
+          "edition": "丰田智驾合作参考",
+          "source_url": "https://www.momenta.cn/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "日本汽车研究所（JARI）"
+      ],
+      "associations": [
+        "日本汽车工业协会（JAMA）"
+      ],
+      "key_forums": [
+        "Future Mobility 主题展区",
+        "日系供应链电动智能化转型峰会"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "亚洲最具影响力的国际移动出行大展之一，观众超百万人次",
+      "historical_scale_edition": "Japan Mobility Show 2025参考",
+      "historical_exhibitors": [
+        "丰田",
+        "本田",
+        "日产",
+        "电装DENSO",
+        "爱信",
+        "比亚迪",
+        "宁德时代"
+      ],
+      "historical_source_url": "https://www.japan-mobility-show.com/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "天津滨海新区拥有一汽丰田整车基地及大量日系零部件配套企业，跟踪丰田系智能化与固态电池最新动向对天津存量日系汽车生态升级意义重大。",
+      "chain_segments": [
+        "日系整车智能化",
+        "固态电池",
+        "精密汽车电子"
+      ],
+      "target_company_ids": [
+        "cmp-pony",
+        "cmp-momenta",
+        "cmp-byd",
+        "cmp-catl"
+      ],
+      "partner_channel_ids": [
+        "chn-catarc"
+      ],
+      "meeting_opportunities": "对接丰田、电装等日系巨头在华智能化升级配套需求，赋能天津一汽丰田生态延链。",
+      "executive_participation": "高（日系车企与零部件巨头高层云集）",
+      "recommended_forums": [
+        "丰田未来出行与智能化发布会（线上+团组跟踪）"
+      ],
+      "priority_companies": [
+        "丰田/电装体系",
+        "小马智行",
+        "Momenta"
+      ],
+      "total_score": 70,
+      "grade": "B",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027届确切开幕日期与参展名录待JAMA于2027年上半年正式公布（暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 19,
+        "target_companies": 15,
+        "executive_access": 14,
+        "matchmaking_value": 11,
+        "industry_influence": 9,
+        "cost_convenience": 2
+      },
+      "score_rationale": {
+        "tianjin_match": "与天津一汽丰田生态智能化升级有较强关联（19/25）。",
+        "target_companies": "以日系车企及Tier1为主，国内直接招商标的较少（15/25）。",
+        "executive_access": "日系企业高层集中亮相（14/20）。",
+        "matchmaking_value": "适合对日外资招商专班跟进（11/15）。",
+        "industry_influence": "亚洲顶级国际移动出行展（9/10）。",
+        "cost_convenience": "赴日出境审批及差旅成本较高（2/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "由对日外资招商专班视市级出境团组安排参与，常规团队以线上跟踪为主",
+      "next_steps": [
+        "结合天津一汽丰田2027年电动化/智能化新车型规划同步跟踪JAMA官宣"
+      ]
+    }
+  },
+  {
+    "id": "evt-suzhou-icv-2027",
+    "name": "2027苏州（相城/高铁新城）国际智能网联汽车产业生态大会",
+    "english_name": "Suzhou ICV Industry Ecosystem Conference 2027",
+    "event_type": "产业集群生态与路演大会",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "城市NOA算法",
+      "RoboVan无人物流",
+      "激光雷达",
+      "车路云一体化"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年Q2（年度观察，2027确切日期待苏州市官宣）",
+    "country": "中国",
+    "city": "苏州",
+    "region_group": "domestic",
+    "venue": "苏州高铁新城国际会议中心（往届参考）",
+    "organizers": [
+      "苏州市人民政府",
+      "苏州相城区/高铁新城管委会"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.suzhou.gov.cn/",
+    "announcement_url": "https://www.suzhou.gov.cn/",
+    "publish_date": "2026-10-01",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "recurring_watch",
+    "status_change_note": "苏州为首批车路云试点城市及Momenta/九识/图达通/轻舟集聚地，列为重点区域观察",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.suzhou.gov.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "苏州市政府官网公开通道：https://www.suzhou.gov.cn/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "Momenta",
+          "company_id": "cmp-momenta",
+          "edition": "苏州总部参考",
+          "source_url": "https://www.momenta.cn/"
+        },
+        {
+          "name": "九识智能",
+          "company_id": "cmp-zelos",
+          "edition": "苏州总部参考",
+          "source_url": "https://www.zelostech.com.cn/"
+        },
+        {
+          "name": "图达通",
+          "company_id": "cmp-seyond",
+          "edition": "苏州总部参考",
+          "source_url": "https://www.seyond.com/"
+        },
+        {
+          "name": "轻舟智航",
+          "company_id": "cmp-qcraft",
+          "edition": "苏州基地参考",
+          "source_url": "https://www.qcraft.ai/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "清华大学苏州汽车研究院",
+        "长三角先进材料研究院"
+      ],
+      "associations": [
+        "苏州市智能网联汽车产业联盟"
+      ],
+      "key_forums": [
+        "长三角车路云一体化示范论坛",
+        "无人物流与高阶智驾创新路演"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "汇集苏州及长三角超200家智能网联独角兽与专精特新企业",
+      "historical_scale_edition": "往届苏州智能网联大会参考",
+      "historical_exhibitors": [
+        "Momenta",
+        "九识智能",
+        "轻舟智航",
+        "图达通",
+        "挚途科技",
+        "魔视智能"
+      ],
+      "historical_source_url": "https://www.suzhou.gov.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "苏州集聚了Momenta、九识智能、图达通、轻舟智航四大核心S/A级目标企业，赴苏参会可一站式开展“4大独角兽总部连访”，推介天津华北交付与出海枢纽价值。",
+      "chain_segments": [
+        "城市NOA算法",
+        "L4无人物流",
+        "车载激光雷达",
+        "车路云"
+      ],
+      "target_company_ids": [
+        "cmp-momenta",
+        "cmp-zelos",
+        "cmp-seyond",
+        "cmp-qcraft"
+      ],
+      "partner_channel_ids": [
+        "chn-gasgoo",
+        "chn-caicv"
+      ],
+      "meeting_opportunities": "精准拜访4大目标企业苏州总部，对接其华北区域总部、北方交付中心及天津港出海需求。",
+      "executive_participation": "高（苏州本地独角兽创始人与联合创始人出席率高）",
+      "recommended_forums": [
+        "无人物流商业化分论坛",
+        "长三角车路云试点交流会"
+      ],
+      "priority_companies": [
+        "九识智能",
+        "Momenta",
+        "轻舟智航",
+        "图达通"
+      ],
+      "total_score": 85,
+      "grade": "A",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027届确切日期待苏州市官方发布（暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 23,
+        "target_companies": 23,
+        "executive_access": 16,
+        "matchmaking_value": 12,
+        "industry_influence": 7,
+        "cost_convenience": 4
+      },
+      "score_rationale": {
+        "tianjin_match": "RoboVan+城市NOA+激光雷达均是天津高新区核心补链方向（23/25）。",
+        "target_companies": "单城集聚4家S/A级高优先级独角兽总部（23/25）。",
+        "executive_access": "便于借会期预约独角兽总部高管深谈（16/20）。",
+        "matchmaking_value": "高度垂直于智能网联细分赛道（12/15）。",
+        "industry_influence": "长三角极具代表性的智能网联集群盛会（7/10）。",
+        "cost_convenience": "京沪高铁直达苏州北站（高铁新城），交通极便（4/5）。"
+      },
+      "credibility": "medium",
+      "attendance_mode": "结合2027年4月上海车展行程，乘高铁25分钟顺访苏州高铁新城与工业园区4家独角兽总部",
+      "next_steps": [
+        "在2027年4月华东出差方案中将苏州站作为必选联程节点"
+      ]
+    }
+  },
+  {
+    "id": "evt-tj-bhgxq-icv-2027",
+    "name": "2027京津冀智能网联汽车（天津滨海高新区）产业协同对接会",
+    "english_name": "2027 Beijing-Tianjin-Hebei Smart Mobility Matchmaking (Tianjin Binhai High-Tech)",
+    "event_type": "本地主办政企招商对接会（规划观察）",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "车规芯片与信创软件",
+      "无人物流配送",
+      "智慧港口重卡",
+      "中汽中心L3测试认证"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "建议策划档期：2027年Q1—Q2（配合《天津市促进智能网联汽车发展条例》施行周年策划）",
+    "country": "中国",
+    "city": "天津",
+    "region_group": "domestic",
+    "venue": "天津滨海高新区（华苑科技园 / 海洋科技园）",
+    "organizers": [
+      "天津滨海高新区管委会（拟联动）",
+      "中汽中心（拟联合）"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.bhgxq.gov.cn/",
+    "announcement_url": "https://www.bhgxq.gov.cn/",
+    "publish_date": "2026-12-01",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "to_be_announced",
+    "status_change_note": "结合天津智能网联条例生效周年及中汽中心SAFER AI资源，建议策划的本级特色产业招商活动",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.bhgxq.gov.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "天津滨海高新区官网公开招商窗口：https://www.bhgxq.gov.cn/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "中汽中心",
+          "company_id": "cmp-catarc",
+          "edition": "拟联动本地核心平台",
+          "source_url": "https://www.catarc.ac.cn/"
+        },
+        {
+          "name": "经纬恒润",
+          "company_id": "cmp-hirain",
+          "edition": "本地龙头参考",
+          "source_url": "https://www.hirain.com/"
+        },
+        {
+          "name": "主线科技",
+          "company_id": "cmp-trunk",
+          "edition": "本地标杆参考",
+          "source_url": "https://www.trunk.tech/"
+        }
+      ],
+      "speakers": [],
+      "investors": [
+        {
+          "name": "海河产业基金",
+          "channel_id": "chn-haihe-fund",
+          "edition": "拟联动"
+        }
+      ],
+      "research_institutes": [
+        "中汽中心",
+        "天津大学",
+        "南开大学"
+      ],
+      "associations": [
+        "京津冀智能网联汽车协同生态"
+      ],
+      "key_forums": [
+        "天津新条例路权红利解读",
+        "中汽中心SAFER AI与芯片测评绿色通道发布",
+        "海河/滨海基金项目闭门路演"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "高新区定向精准招商专场（拟邀30—50家京津冀及全国核心链主与专精特新企业）",
+      "historical_scale_edition": "策划参考规模",
+      "historical_exhibitors": [],
+      "historical_source_url": "https://www.bhgxq.gov.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "自主策划主场活动，把“中汽中心检测+信创算力+天津新条例+海河基金”一次性打包推向北京亦庄、深圳与苏州重点靶向企业。",
+      "chain_segments": [
+        "全产业链定向招商",
+        "车规芯片",
+        "无人物流",
+        "4D雷达",
+        "线控底盘"
+      ],
+      "target_company_ids": [
+        "cmp-neolix",
+        "cmp-trunk",
+        "cmp-qcraft",
+        "cmp-chengtech",
+        "cmp-momenta",
+        "cmp-bethel"
+      ],
+      "partner_channel_ids": [
+        "chn-catarc",
+        "chn-haihe-fund",
+        "chn-tju",
+        "chn-nankai",
+        "chn-tiankai"
+      ],
+      "meeting_opportunities": "完全围绕高新区目标清单定向邀约，100%转化为一对一实质落地谈判。",
+      "executive_participation": "待邀约确认（需提前2个月联动中汽中心与海河基金共同发函）",
+      "recommended_forums": [
+        "高新区智能网联招商政策与场景清单发布",
+        "一对一基金与载体闭门洽谈"
+      ],
+      "priority_companies": [
+        "新石器无人车",
+        "主线科技",
+        "轻舟智航",
+        "承泰科技",
+        "Momenta",
+        "伯特利"
+      ],
+      "total_score": 85,
+      "grade": "pending",
+      "is_provisional": true,
+      "missing_evidence": [
+        "尚处于年度招商策划待立项阶段，确切日期与确认嘉宾名单待立项后更新"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 25,
+        "target_companies": 20,
+        "executive_access": 14,
+        "matchmaking_value": 15,
+        "industry_influence": 6,
+        "cost_convenience": 5
+      },
+      "score_rationale": {
+        "tianjin_match": "100%为天津滨海高新区量身定制的主场招商活动（25/25）。",
+        "target_companies": "定向邀约清单直指S/A级靶向企业（20/25）。",
+        "executive_access": "高管到场率取决于中汽中心+海河基金联合邀约力度（14/20）。",
+        "matchmaking_value": "全流程围绕项目签约与落地设计（15/15）。",
+        "industry_influence": "区域定向专场，重转化而非泛流量（6/10）。",
+        "cost_convenience": "高新区主场举办（5/5）。"
+      },
+      "credibility": "pending",
+      "attendance_mode": "作为2027年上半年高新区自办重点招商专场立项筹备",
+      "next_steps": [
+        "2026年12月下旬起草专场活动立项方案，联动中汽中心与海河产业基金确认联合主办意向"
+      ]
+    }
+  },
+  {
+    "id": "evt-cicv-2027",
+    "name": "2027第十四届国际智能网联汽车技术年会（CICV 2027）",
+    "english_name": "14th International Congress on ICV Technology (CICV 2027)",
+    "event_type": "智能网联垂直技术年会",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "车路云一体化架构",
+      "端到端大模型",
+      "预期功能安全SOTIF",
+      "车规芯片与OS"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年6月中旬（年度固定举办，2027确切日期待国汽智联官宣）",
+    "country": "中国",
+    "city": "北京",
+    "region_group": "domestic",
+    "venue": "北京亦庄（往届固定举办地）",
+    "organizers": [
+      "中国汽车工程学会",
+      "国家智能网联汽车创新中心（国汽智联）",
+      "北京经开区管委会"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.cicv.org.cn/",
+    "announcement_url": "https://www.cicv.org.cn/",
+    "publish_date": "2026-10-01",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "recurring_watch",
+    "status_change_note": "每年6月于北京亦庄召开，由李克强院士团队牵头，聚焦车路云与智能网联前沿技术",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.cicv.org.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "CICV官网渠道：https://www.cicv.org.cn/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "地平线",
+          "company_id": "cmp-horizon",
+          "edition": "往届参考",
+          "source_url": "https://www.cicv.org.cn/"
+        },
+        {
+          "name": "四维图新",
+          "company_id": "cmp-navinfo",
+          "edition": "往届参考",
+          "source_url": "https://www.cicv.org.cn/"
+        },
+        {
+          "name": "经纬恒润",
+          "company_id": "cmp-hirain",
+          "edition": "往届参考",
+          "source_url": "https://www.cicv.org.cn/"
+        },
+        {
+          "name": "轻舟智航",
+          "company_id": "cmp-qcraft",
+          "edition": "往届参考",
+          "source_url": "https://www.cicv.org.cn/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "国家智能网联汽车创新中心",
+        "清华大学",
+        "中汽中心"
+      ],
+      "associations": [
+        "中国智能网联汽车产业创新联盟（CAICV）"
+      ],
+      "key_forums": [
+        "车路云一体化系统架构峰会",
+        "端到端自动驾驶技术专题",
+        "车用操作系统与芯片生态论坛"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "参会专家与企业技术高管超3000人，院士与车路云标准核心起草人云集",
+      "historical_scale_edition": "CICV 2026参考",
+      "historical_exhibitors": [
+        "国汽智联",
+        "地平线",
+        "黑芝麻智能",
+        "华为",
+        "四维图新",
+        "经纬恒润",
+        "蘑菇车联"
+      ],
+      "historical_source_url": "https://www.cicv.org.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "距天津极近（北京亦庄），且是车路云标准与车用OS最核心的技术盛会，高度契合滨海高新区信创OS与车路云算力优势。",
+      "chain_segments": [
+        "车路云一体化",
+        "车用OS",
+        "高阶智驾算法",
+        "预期功能安全"
+      ],
+      "target_company_ids": [
+        "cmp-horizon",
+        "cmp-navinfo",
+        "cmp-qcraft",
+        "cmp-hirain",
+        "cmp-mogulink"
+      ],
+      "partner_channel_ids": [
+        "chn-caicv",
+        "chn-cicv-alliance",
+        "chn-sae-china",
+        "chn-catarc"
+      ],
+      "meeting_opportunities": "对接李克强院士团队（国汽智联）及亦庄车路云核心参研企业。",
+      "executive_participation": "高（院士、标准制定专家与智驾CTO云集）",
+      "recommended_forums": [
+        "车路云一体化主论坛",
+        "车用操作系统与基础软件分论坛"
+      ],
+      "priority_companies": [
+        "地平线",
+        "轻舟智航",
+        "四维图新",
+        "经纬恒润"
+      ],
+      "total_score": 88,
+      "grade": "A",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027届确切日期与议程待2027年Q1公布（暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 24,
+        "target_companies": 21,
+        "executive_access": 16,
+        "matchmaking_value": 13,
+        "industry_influence": 9,
+        "cost_convenience": 5
+      },
+      "score_rationale": {
+        "tianjin_match": "车用OS+车路云+功能安全与天津高新区高度匹配（24/25）。",
+        "target_companies": "集中覆盖北京亦庄及全国智驾核心软件企业（21/25）。",
+        "executive_access": "技术领军人物与CTO高度聚集（16/20）。",
+        "matchmaking_value": "便于联动国汽智联与CAICV开展精准引荐（13/15）。",
+        "industry_influence": "国内智能网联技术领域顶级学术与产业年会（9/10）。",
+        "cost_convenience": "北京亦庄紧邻天津，当日往返（5/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "2027年6月当日往返北京亦庄，精准参会并顺访国汽智联与亦庄目标企业",
+      "next_steps": [
+        "2027年3月跟踪CICV官网正式日程发布"
+      ]
+    }
+  },
+  {
+    "id": "evt-sz-icv-2027",
+    "name": "2027深圳国际智能网联汽车产业展览会（CICE / 九州汽车生态博览会智能网联专馆）",
+    "english_name": "Shenzhen International Smart Mobility & Auto Ecosystem Expo 2027",
+    "event_type": "华南汽车电子与智能网联供应链展",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "前装/后装智能座舱",
+      "车载雷达与摄像头",
+      "车联网硬件",
+      "新能源汽车电子"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年2月底—3月初（春季开年华南供应链大展，确切日期以官网最新公告为准）",
+    "country": "中国",
+    "city": "深圳",
+    "region_group": "domestic",
+    "venue": "深圳国际会展中心（宝安）",
+    "organizers": [
+      "九州国际会展传媒集团及行业协会"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.szautoshow.com/",
+    "announcement_url": "https://www.szautoshow.com/",
+    "publish_date": "2026-11-01",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "to_be_announced",
+    "status_change_note": "华南开年大型汽车科技与供应链展，适合开春挖掘珠三角成长型汽车电子配套商",
+    "registration": {
+      "start_date": "2026-12-15",
+      "deadline": "2027-02-24",
+      "fee": "专业观众预登记免费",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.szautoshow.com/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "主办方官网公开咨询通道：https://www.szautoshow.com/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "承泰科技",
+          "company_id": "cmp-chengtech",
+          "edition": "深圳生态参考",
+          "source_url": "https://www.cheng-tech.com/"
+        },
+        {
+          "name": "速腾聚创",
+          "company_id": "cmp-robosense",
+          "edition": "深圳生态参考",
+          "source_url": "https://www.robosense.ai/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "深圳市智能网联汽车产业创新促进会"
+      ],
+      "associations": [
+        "广东省汽车行业协会"
+      ],
+      "key_forums": [
+        "2027全球智能汽车前装供应链高峰论坛"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "展出规模超30万平方米，涵盖大量珠三角汽车电子、摄像头、HUD及车联网硬件厂商",
+      "historical_scale_edition": "2026届参考",
+      "historical_exhibitors": [
+        "华为生态伙伴",
+        "华阳集团",
+        "德赛西威",
+        "珠三角雷达及座舱硬件厂商"
+      ],
+      "historical_source_url": "https://www.szautoshow.com/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "适合开春赴深挖掘珠三角中小型高成长车载摄像头、HUD、毫米波雷达及连接器制造企业向北方扩产线索。",
+      "chain_segments": [
+        "智能座舱硬件",
+        "车载摄像头",
+        "毫米波雷达",
+        "汽车电子制造"
+      ],
+      "target_company_ids": [
+        "cmp-chengtech",
+        "cmp-robosense",
+        "cmp-foryou",
+        "cmp-desaysv"
+      ],
+      "partner_channel_ids": [
+        "chn-ggai"
+      ],
+      "meeting_opportunities": "B2B供应链展商数量庞大，适合一线招商经理扫馆发掘未上市专精特新硬件企业。",
+      "executive_participation": "中（以中小硬件企业老板、销售总监及市场负责人为主）",
+      "recommended_forums": [
+        "全球智能汽车前装供应链峰会"
+      ],
+      "priority_companies": [
+        "承泰科技",
+        "华阳集团",
+        "珠三角专精特新雷达/光学企业"
+      ],
+      "total_score": 72,
+      "grade": "B",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027届前装智能网联专馆展商名录待2027年1月公布（暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 19,
+        "target_companies": 18,
+        "executive_access": 13,
+        "matchmaking_value": 12,
+        "industry_influence": 7,
+        "cost_convenience": 3
+      },
+      "score_rationale": {
+        "tianjin_match": "覆盖大量珠三角汽车电子硬件厂商（19/25）。",
+        "target_companies": "可借机顺访深圳承泰、速腾及惠州华阳/德赛（18/25）。",
+        "executive_access": "中小企业创始人参展比例高（13/20）。",
+        "matchmaking_value": "扫馆发掘新线索效率高（12/15）。",
+        "industry_influence": "华南开年大型汽车生态展（7/10）。",
+        "cost_convenience": "津深直飞3小时（3/5）。"
+      },
+      "credibility": "medium",
+      "attendance_mode": "2027年2月底派2名一线招商经理赴深扫馆，重点发掘未入库硬件专精特新企业",
+      "next_steps": [
+        "2027年1月核实前装智能网联馆展商名单后再定具体扫馆路线"
+      ]
+    }
+  },
+  {
+    "id": "evt-bj-icv-demo-2027",
+    "name": "2027北京亦庄高级别自动驾驶示范区创新成果对接日",
+    "english_name": "Beijing Yizhuang Autonomous Driving Demo Zone Open Day 2027",
+    "event_type": "示范区产业路演与政企交流",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "全无人Robotaxi",
+      "L4无人物流",
+      "京津塘高速干线物流",
+      "车路云4.0"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "date_display": "预计2027年2月中下旬（季度生态开放日参考，具体日期以亦庄示范区通知为准）",
+    "country": "中国",
+    "city": "北京",
+    "region_group": "domestic",
+    "venue": "北京市高级别自动驾驶示范区创新运营中心（亦庄）",
+    "organizers": [
+      "北京市高级别自动驾驶示范区工作办公室"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.beijing.gov.cn/",
+    "announcement_url": "https://www.beijing.gov.cn/",
+    "publish_date": "2026-11-25",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "to_be_announced",
+    "status_change_note": "聚焦京津冀智能网联协同与示范区4.0扩区生态交流，距天津滨海高新区仅1小时车程",
+    "registration": {
+      "start_date": "2027-01-20",
+      "deadline": "2027-02-12",
+      "fee": "定向受邀免费",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.beijing.gov.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": true,
+      "one_on_one_booking": true,
+      "official_contact": "北京市经开区/示范区官网公开通道：https://www.beijing.gov.cn/"
+    },
+    "resources": {
+      "exhibitors": [],
+      "attendees": [
+        {
+          "name": "新石器无人车",
+          "company_id": "cmp-neolix",
+          "edition": "亦庄入驻企业",
+          "source_url": "https://www.neolix.cn/"
+        },
+        {
+          "name": "小马智行",
+          "company_id": "cmp-pony",
+          "edition": "亦庄入驻企业",
+          "source_url": "https://www.pony.ai/"
+        },
+        {
+          "name": "百度萝卜快跑",
+          "company_id": "cmp-apollo",
+          "edition": "亦庄入驻企业",
+          "source_url": "https://www.apollo.auto/"
+        },
+        {
+          "name": "主线科技",
+          "company_id": "cmp-trunk",
+          "edition": "京津塘干线伙伴",
+          "source_url": "https://www.trunk.tech/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "北京市高级别自动驾驶示范区工作办公室",
+        "国汽智联"
+      ],
+      "associations": [
+        "中关村智能网联汽车产业联盟"
+      ],
+      "key_forums": [
+        "京津冀跨省自动驾驶干线物流协同会",
+        "示范区入驻企业扩产与外溢对接沙龙"
+      ],
+      "roadshow_projects": [],
+      "historical_scale": "高密度闭门产业交流，汇聚亦庄30余家核心自动驾驶与车路云企业",
+      "historical_scale_edition": "历次示范区交流会参考",
+      "historical_exhibitors": [
+        "百度萝卜快跑",
+        "小马智行",
+        "新石器无人车",
+        "文远知行",
+        "京东物流"
+      ],
+      "historical_source_url": "https://www.beijing.gov.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "推进“北京亦庄研发+天津滨海高新区制造/测试/港口干线运营”京津双城联动招商的最直接通道。",
+      "chain_segments": [
+        "Robotaxi",
+        "RoboVan",
+        "Robotruck",
+        "车路云"
+      ],
+      "target_company_ids": [
+        "cmp-neolix",
+        "cmp-pony",
+        "cmp-apollo",
+        "cmp-trunk"
+      ],
+      "partner_channel_ids": [
+        "chn-caicv",
+        "chn-cicv-alliance"
+      ],
+      "meeting_opportunities": "以京津冀协同官方对接名义批量接触亦庄入驻的头部自动驾驶企业。",
+      "executive_participation": "中高（示范区政府事务与战略拓展总监及部分创始人出席）",
+      "recommended_forums": [
+        "京津冀跨省干线物流与测试互认专题"
+      ],
+      "priority_companies": [
+        "新石器无人车",
+        "小马智行",
+        "主线科技",
+        "百度萝卜快跑"
+      ],
+      "total_score": 86,
+      "grade": "A",
+      "is_provisional": true,
+      "missing_evidence": [
+        "2027年Q1具体开放日日期需与北京示范区办对接确认（暂定评分）"
+      ],
+      "score_breakdown": {
+        "tianjin_match": 24,
+        "target_companies": 21,
+        "executive_access": 15,
+        "matchmaking_value": 14,
+        "industry_influence": 7,
+        "cost_convenience": 5
+      },
+      "score_rationale": {
+        "tianjin_match": "精准服务京津双城研发—制造/运营协同（24/25）。",
+        "target_companies": "直连新石器、小马、百度、主线等核心L4标的（21/25）。",
+        "executive_access": "闭门小范围交流互动深度高（15/20）。",
+        "matchmaking_value": "政企直通对接效率极高（14/15）。",
+        "industry_influence": "全国最高级别自动驾驶示范区标杆（7/10）。",
+        "cost_convenience": "京津城际/高速1小时直达（5/5）。"
+      },
+      "credibility": "medium",
+      "attendance_mode": "由高新区智能网联专班赴北京亦庄开展常态化月度/季度互访",
+      "next_steps": [
+        "2027年1月致函北京示范区办商洽2027年Q1京津冀协同互访日程"
+      ]
+    }
+  }
+]

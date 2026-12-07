@@ -1,0 +1,193 @@
+# Smart Mobility Investment Radar - Investment Promotion Channels & Events Sources
+# Rolling 12-month monitoring for domestic & international smart-mobility events and institutions.
+
+defaults:
+  timeout_seconds: 15
+  overlap_hours: 24
+  rolling_window_months: 12
+  user_agent: "SmartMobilityRadarBot/1.0 (+https://github.com/smart-mobility-radar)"
+
+monitoring_cadence:
+  # Dynamic check frequency based on days until event start_date
+  days_0_30: daily
+  days_31_90: weekly
+  days_91_365: biweekly
+  to_be_announced: biweekly
+  recurring_watch: monthly
+
+monitored_industries:
+  - 智能网联汽车与自动驾驶
+  - 高阶辅助驾驶(NOA)与智能座舱
+  - 车规级芯片与车载算力
+  - 激光雷达与感知传感器
+  - 线控底盘与核心零部件
+  - 车路云一体化与V2X
+  - 无人配送与智慧物流
+  - 新能源汽车与三电协同
+
+priority_domestic_cities:
+  - 天津
+  - 北京
+  - 上海
+  - 深圳
+  - 广州
+  - 武汉
+  - 合肥
+  - 重庆
+  - 成都
+  - 杭州
+  - 苏州
+
+sources:
+  # --- Flagship Domestic Auto & Smart Mobility Events ---
+  - id: wicv-official
+    name: 世界智能网联汽车大会 (WICV)
+    tier: 1
+    type: html
+    url: https://www.wicv.cn/
+    region_group: domestic
+    city: 北京
+    category: event
+    enabled: true
+
+  - id: wic-tianjin
+    name: 世界智能产业博览会 (天津/重庆轮办)
+    tier: 1
+    type: html
+    url: https://www.wicongress.org.cn/
+    region_group: domestic
+    city: 天津
+    category: event
+    enabled: true
+
+  - id: saecce-official
+    name: 中国汽车工程学会年会暨展览会 (SAECCE)
+    tier: 1
+    type: html
+    url: https://www.saecce.org.cn/
+    region_group: domestic
+    city: 全国
+    category: event
+    enabled: true
+
+  - id: china-auto-forum
+    name: 中国汽车论坛 (CAAM)
+    tier: 1
+    type: html
+    url: https://www.chinaautoforum.org/
+    region_group: domestic
+    city: 上海
+    category: event
+    enabled: true
+
+  - id: auto-china-shanghai
+    name: 北京/上海国际汽车展览会 (Auto China / Auto Shanghai)
+    tier: 1
+    type: html
+    url: https://www.autoshanghai.org/
+    region_group: domestic
+    city: 上海
+    category: event
+    enabled: true
+
+  - id: auto-guangzhou
+    name: 广州国际汽车展览会
+    tier: 1
+    type: html
+    url: https://www.autoguangzhou.com.cn/
+    region_group: domestic
+    city: 广州
+    category: event
+    enabled: true
+
+  - id: electronica-china
+    name: 慕尼黑上海电子展 (electronica China)
+    tier: 1
+    type: html
+    url: https://www.electronicachina.com.cn/
+    region_group: domestic
+    city: 上海
+    category: event
+    enabled: true
+
+  # --- Flagship International Mobility Events ---
+  - id: ces-official
+    name: CES 国际消费电子展
+    tier: 1
+    type: html
+    url: https://www.ces.tech/
+    region_group: international
+    city: Las Vegas
+    category: event
+    enabled: true
+
+  - id: iaa-mobility
+    name: IAA Mobility 慕尼黑国际车展
+    tier: 1
+    type: html
+    url: https://www.iaa-mobility.com/
+    region_group: international
+    city: Munich
+    category: event
+    enabled: true
+
+  - id: japan-mobility-show
+    name: Japan Mobility Show 日本移动出行展
+    tier: 1
+    type: html
+    url: https://www.japan-mobility-show.com/
+    region_group: international
+    city: Tokyo
+    category: event
+    enabled: true
+
+  # --- Industry Associations, Alliances & Media Event Channels ---
+  - id: china-ev100
+    name: 中国电动汽车百人会论坛及活动
+    tier: 1
+    type: html
+    url: https://www.chinaev100.com/
+    region_group: domestic
+    city: 北京
+    category: channel
+    enabled: true
+
+  - id: catarc-events
+    name: 中汽中心 (CATARC) 行业会议与标准论坛
+    tier: 1
+    type: html
+    url: https://www.catarc.ac.cn/
+    region_group: domestic
+    city: 天津
+    category: channel
+    enabled: true
+
+  - id: gasgoo-events
+    name: 盖世汽车产业峰会与供应链对接会
+    tier: 2
+    type: html
+    url: https://auto.gasgoo.com/
+    region_group: domestic
+    city: 上海
+    category: channel
+    enabled: true
+
+  - id: ggoo-auto-events
+    name: 高工智能汽车年会与开发者大会
+    tier: 2
+    type: html
+    url: https://www.gg-ai.com/
+    region_group: domestic
+    city: 深圳
+    category: channel
+    enabled: true
+
+  - id: 36kr-events
+    name: 36氪WISE大会及出行产业峰会
+    tier: 2
+    type: rss
+    url: https://36kr.com/feed
+    region_group: domestic
+    city: 北京
+    category: channel
+    enabled: true

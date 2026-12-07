@@ -468,6 +468,281 @@ export interface HistoryIndexEntry {
   archive_path?: string;
 }
 
+export interface EventExhibitor {
+  name: string;
+  company_id?: string | null;
+  booth?: string | null;
+  edition?: string;
+  source_url?: string;
+}
+
+export interface EventAttendee {
+  name: string;
+  company_id?: string | null;
+  edition?: string;
+  source_url?: string;
+}
+
+export interface EventSpeaker {
+  name: string;
+  company?: string;
+  company_id?: string | null;
+  title?: string;
+  edition?: string;
+  source_url?: string;
+}
+
+export interface EventInvestor {
+  name: string;
+  channel_id?: string | null;
+  edition?: string;
+}
+
+export interface EventScoreBreakdown {
+  tianjin_match: number | null;
+  target_companies: number | null;
+  executive_access: number | null;
+  matchmaking_value: number | null;
+  industry_influence: number | null;
+  cost_convenience: number | null;
+}
+
+export interface EventItem {
+  id: string;
+  name: string;
+  english_name?: string;
+  event_type: string;
+  industry: string;
+  tech_directions: string[];
+  start_date: string | null;
+  end_date: string | null;
+  date_display: string;
+  country: string;
+  city: string;
+  region_group: 'domestic' | 'international' | string;
+  venue: string;
+  organizers: string[];
+  co_organizers: string[];
+  supporting_units: string[];
+  website: string;
+  announcement_url: string;
+  publish_date?: string;
+  last_verified_at?: string;
+  status:
+    | 'confirmed'
+    | 'registration_open'
+    | 'upcoming'
+    | 'to_be_announced'
+    | 'recurring_watch'
+    | 'registration_closed'
+    | 'postponed'
+    | 'cancelled'
+    | 'ended'
+    | string;
+  status_change_note?: string | null;
+  registration: {
+    start_date?: string | null;
+    deadline?: string | null;
+    fee?: string;
+    method?: string;
+    url?: string;
+    eligibility?: string;
+    public_allowed?: boolean;
+    pro_visitor_channel?: string;
+    matchmaking_session?: boolean | string;
+    roadshow_session?: boolean | string;
+    one_on_one_booking?: boolean | string;
+    official_contact?: string;
+  };
+  resources: {
+    exhibitors: EventExhibitor[];
+    attendees: EventAttendee[];
+    speakers: EventSpeaker[];
+    investors: EventInvestor[];
+    research_institutes: string[];
+    associations: string[];
+    key_forums: string[];
+    roadshow_projects: string[];
+    historical_scale?: string;
+    historical_scale_edition?: string;
+    historical_exhibitors?: string[];
+    historical_source_url?: string;
+  };
+  ai_analysis: {
+    tianjin_match: string;
+    chain_segments: string[];
+    target_company_ids: string[];
+    partner_channel_ids: string[];
+    meeting_opportunities: string;
+    executive_participation: string;
+    recommended_forums: string[];
+    priority_companies: string[];
+    total_score: number | null;
+    grade: 'S' | 'A' | 'B' | 'C' | 'pending' | string;
+    is_provisional: boolean;
+    missing_evidence: string[];
+    score_breakdown: EventScoreBreakdown;
+    score_rationale: Record<keyof EventScoreBreakdown, string>;
+    credibility: Credibility;
+    attendance_mode: string;
+    next_steps: string[];
+  };
+}
+
+export interface ChannelInstitution {
+  id: string;
+  name: string;
+  category: string;
+  region: string;
+  website: string;
+  background: string;
+  business_focus: string;
+  key_industries: string[];
+  linked_company_ids: string[];
+  member_or_portfolio_names: string[];
+  core_resources: string[];
+  public_leaders: string[];
+  official_contact: string;
+  regular_events: string[];
+  historical_events: string[];
+  recent_updates: string;
+  tianjin_match_level: 'high' | 'medium' | 'low' | string;
+  tianjin_match_reason: string;
+  cooperation_modes: string[];
+  ai_value_analysis: string;
+  source_url: string;
+  updated_at: string;
+}
+
+export interface MatchedOutreachCompany {
+  company_id: string;
+  company_name: string;
+  role: string;
+  track: string;
+  funding_summary: string;
+  opp_grade: string;
+  expansion_signal: string;
+  upcoming_event_ids: string[];
+  past_event_ids: string[];
+  public_representatives: string[];
+  via_channel_ids: string[];
+  priority: 'P0' | 'P1' | 'P2' | string;
+  outreach_angle: string;
+}
+
+export interface CandidateOutreachCompany {
+  id: string;
+  name: string;
+  industry: string;
+  discovery_channel: string;
+  source_event_id?: string | null;
+  source_event_name?: string;
+  basic_info: string;
+  preliminary_value: string;
+  verify_items: string[];
+  source_url: string;
+  status: string;
+}
+
+export interface OutreachListData {
+  matched_companies: MatchedOutreachCompany[];
+  candidate_companies: CandidateOutreachCompany[];
+}
+
+export interface EventActionPlan {
+  event_id: string;
+  event_name: string;
+  generated_at: string;
+  grade: string;
+  is_provisional: boolean;
+  part1_value: {
+    why_attend: string;
+    industry_status: string;
+    tianjin_significance: string;
+    target_company_types: string[] | string;
+  };
+  part2_companies: Array<{
+    company_id?: string | null;
+    company_name: string;
+    segment: string;
+    stage: string;
+    recent_dynamics: string;
+    value: string;
+    project_types: string[];
+    booth?: string | null;
+    confirmed_rep?: string | null;
+    pitch_angle: string;
+    key_questions: string[];
+  }>;
+  part3_channels: Array<{
+    channel_id?: string | null;
+    name: string;
+    category: string;
+    cooperation_goal: string;
+    official_contact: string;
+  }>;
+  part4_schedule: {
+    recommended_dates: string;
+    priority_forums: string[];
+    priority_booths: string[];
+    prebook_companies: string[];
+    matchmaking_sessions: string[];
+    roadshows: string[];
+    agenda_plan: string[];
+  };
+  part5_prep: {
+    companies_to_research: string[];
+    tianjin_materials: string[];
+    policies_to_verify: string[];
+    local_resources: string[];
+    departments_to_coordinate: string[];
+    core_questions: string[];
+  };
+  part6_conclusion: {
+    recommend_attend: boolean | string;
+    priority: string;
+    primary_goals: string[];
+    expected_outcomes: string[];
+    manual_verify_items: string[];
+  };
+}
+
+export interface PriorityRankingItem {
+  rank: number;
+  event_id: string;
+  event_name: string;
+  grade: string;
+  score: number;
+  reason: string;
+}
+
+export interface WeeklyChannelReport {
+  period: string;
+  generated_at: string;
+  title: string;
+  summary: string;
+  new_key_events: string[];
+  next_30d_focus: string[];
+  closing_soon: string[];
+  new_attending_companies: string[];
+  new_channels: string[];
+  event_changes: string[];
+  co_travel_suggestions: Array<{
+    region: string;
+    dates: string;
+    event_ids: string[];
+    event_names: string[];
+    rationale: string;
+  }>;
+  priority_rankings: Array<PriorityRankingItem | string>;
+  prep_actions: string[];
+}
+
+export interface ActionPlansData {
+  action_plans: EventActionPlan[];
+  weekly_channel_report: WeeklyChannelReport | null;
+}
+
 export interface AllRadarData {
   status: SystemStatus | null;
   dailyBrief: DailyBrief | null;
@@ -481,4 +756,9 @@ export interface AllRadarData {
   weeklyReports: PeriodicReport[];
   monthlyReports: PeriodicReport[];
   historyIndex: HistoryIndexEntry[];
+  events: EventItem[];
+  channels: ChannelInstitution[];
+  outreachList: OutreachListData | null;
+  actionPlans: ActionPlansData | null;
+  archiveEvents: EventItem[];
 }

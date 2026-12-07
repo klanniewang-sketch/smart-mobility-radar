@@ -14,6 +14,7 @@ import {
   FileText,
   CheckCircle2,
   HelpCircle,
+  CalendarRange,
 } from 'lucide-react';
 import { useRadarData } from '../hooks/useData';
 import { CredibilityBadge, ValueOrUnknown } from './Badges';
@@ -28,6 +29,8 @@ export const CompanyDetailDrawer: React.FC = () => {
     compareIds,
     toggleCompareCompany,
     openCompanyDetail,
+    openEventDetail,
+    openChannelDetail,
   } = useRadarData();
 
   if (!selectedCompanyId) return null;
@@ -37,6 +40,14 @@ export const CompanyDetailDrawer: React.FC = () => {
 
   const isBookmarked = bookmarkedCompanies.includes(company.id);
   const isCompared = compareIds.includes(company.id);
+
+  const linkedEvents = [...data.events, ...data.archiveEvents].filter(
+    (e) =>
+      (e.ai_analysis?.target_company_ids || []).includes(company.id) ||
+      (e.resources?.exhibitors || []).some((x) => x.company_id === company.id) ||
+      (e.resources?.speakers || []).some((x) => x.company_id === company.id)
+  );
+  const linkedChannels = data.channels.filter((ch) => (ch.linked_company_ids || []).includes(company.id));
 
   return (
     <div className="fixed inset-0 z-50 flex justify-end bg-slate-950/60 backdrop-blur-sm">
@@ -428,6 +439,51 @@ export const CompanyDetailDrawer: React.FC = () => {
                   );
                 })}
               </div>
+            </section>
+          )}
+
+          {/* 关联产业活动与招商渠道 */}
+          {(linkedEvents.length > 0 || linkedChannels.length > 0) && (
+            <section className="terminal-card p-4 space-y-3">
+              <h3 className="flex items-center gap-2 text-sm font-semibold text-brand-cyan">
+                <CalendarRange className="h-4 w-4" /> 关联产业活动与招商渠道
+              </h3>
+              {linkedEvents.length > 0 && (
+                <div>
+                  <div className="mb-1.5 text-xs font-medium text-slate-500">关联展会 / 峰会（点击打开活动档案）</div>
+                  <div className="flex flex-wrap gap-2">
+                    {linkedEvents.map((ev) => (
+                      <button
+                        key={ev.id}
+                        type="button"
+                        onClick={() => openEventDetail(ev.id)}
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-brand-cyan/35 bg-brand-cyan/10 px-2.5 py-1 text-xs text-brand-cyan hover:bg-brand-cyan/20"
+                      >
+                        <span className="font-medium">{ev.name}</span>
+                        <span className="text-[10px] opacity-80">({ev.date_display})</span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {linkedChannels.length > 0 && (
+                <div>
+                  <div className="mb-1.5 text-xs font-medium text-slate-500">关联长期招商渠道（点击打开机构详情）</div>
+                  <div className="flex flex-wrap gap-2">
+                    {linkedChannels.map((ch) => (
+                      <button
+                        key={ch.id}
+                        type="button"
+                        onClick={() => openChannelDetail(ch.id)}
+                        className="inline-flex items-center gap-1.5 rounded-lg border border-brand-orange/35 bg-brand-orange/10 px-2.5 py-1 text-xs text-brand-orange hover:bg-brand-orange/20"
+                      >
+                        <span className="font-medium">{ch.name}</span>
+                        <span className="text-[10px] opacity-80">· {ch.category}</span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
             </section>
           )}
 

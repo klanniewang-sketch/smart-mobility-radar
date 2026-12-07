@@ -8,6 +8,7 @@ import {
   Building2,
   Factory,
   TrendingUp,
+  CalendarRange,
   Target,
   Server,
   Search,
@@ -24,6 +25,8 @@ import { useTheme } from '../hooks/useLocalStorage';
 import { SystemStatusBadge } from './Badges';
 import { CompanyDetailDrawer } from './CompanyDetailDrawer';
 import { CompanyCompareModal } from './CompanyCompareModal';
+import { EventDetailDrawer } from './channels/EventDetailDrawer';
+import { ChannelDetailDrawer } from './channels/ChannelDetailDrawer';
 
 const NAV_ITEMS = [
   { to: '/', label: '综合驾驶舱', icon: LayoutDashboard, end: true },
@@ -33,12 +36,13 @@ const NAV_ITEMS = [
   { to: '/chain-leaders', label: '链主企业库', icon: Building2 },
   { to: '/supporting', label: '配套企业库', icon: Factory },
   { to: '/market', label: '市场与资本动态', icon: TrendingUp },
+  { to: '/channels', label: '招商渠道', icon: CalendarRange },
   { to: '/opportunities', label: 'AI 招商机会中心', icon: Target },
   { to: '/system', label: '历史情报与系统', icon: Server },
 ];
 
 interface SearchHit {
-  type: 'policy' | 'tech' | 'company' | 'funding' | 'opportunity';
+  type: 'policy' | 'tech' | 'company' | 'funding' | 'opportunity' | 'event' | 'channel';
   typeLabel: string;
   id: string;
   title: string;
@@ -47,7 +51,16 @@ interface SearchHit {
 }
 
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const { data, loading, reload, openCompanyDetail, compareIds, setCompareOpen } = useRadarData();
+  const {
+    data,
+    loading,
+    reload,
+    openCompanyDetail,
+    openEventDetail,
+    openChannelDetail,
+    compareIds,
+    setCompareOpen,
+  } = useRadarData();
   const { theme, toggleTheme } = useTheme();
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [query, setQuery] = useState('');
@@ -145,7 +158,43 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
       }
     }
 
-    return hits.slice(0, 12);
+    for (const ev of data.events) {
+      if (
+        ev.name.toLowerCase().includes(q) ||
+        (ev.english_name || '').toLowerCase().includes(q) ||
+        ev.city.toLowerCase().includes(q) ||
+        ev.event_type.toLowerCase().includes(q)
+      ) {
+        hits.push({
+          type: 'event',
+          typeLabel: `产业活动 (${ev.ai_analysis?.grade || '-'})`,
+          id: ev.id,
+          title: ev.name,
+          subtitle: `${ev.date_display} · ${ev.city}`,
+          route: '/channels?tab=events',
+        });
+      }
+    }
+
+    for (const ch of data.channels) {
+      if (
+        ch.name.toLowerCase().includes(q) ||
+        ch.category.toLowerCase().includes(q) ||
+        ch.region.toLowerCase().includes(q) ||
+        ch.business_focus.toLowerCase().includes(q)
+      ) {
+        hits.push({
+          type: 'channel',
+          typeLabel: `渠道机构 · ${ch.category}`,
+          id: ch.id,
+          title: ch.name,
+          subtitle: `${ch.region} · ${ch.business_focus.slice(0, 32)}`,
+          route: '/channels?tab=channels',
+        });
+      }
+    }
+
+    return hits.slice(0, 14);
   }, [query, data]);
 
   const handleSelectHit = (hit: SearchHit) => {
@@ -154,6 +203,12 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
     if (hit.type === 'company') {
       navigate(hit.route);
       openCompanyDetail(hit.id);
+    } else if (hit.type === 'event') {
+      navigate(hit.route);
+      openEventDetail(hit.id);
+    } else if (hit.type === 'channel') {
+      navigate(hit.route);
+      openChannelDetail(hit.id);
     } else {
       navigate(hit.route);
     }
@@ -255,7 +310,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               onChange={(e) => setQuery(e.target.value)}
               onFocus={() => setSearchFocused(true)}
               onBlur={() => setTimeout(() => setSearchFocused(false), 180)}
-              placeholder="全局检索：企业、政策、技术路线、投融资、招商机会..."
+              placeholder="全局检索：企业、政策、技术、投融资、展会活动、招商渠道、机会..."
               className="terminal-input w-full pl-9 pr-4 py-2 text-xs"
             />
             {searchFocused && query.trim() && (
@@ -329,6 +384,8 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
       {/* Global Drawers & Modals */}
       <CompanyDetailDrawer />
       <CompanyCompareModal />
+      <EventDetailDrawer />
+      <ChannelDetailDrawer />
     </div>
   );
 };

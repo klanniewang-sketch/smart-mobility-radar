@@ -1,0 +1,30 @@
+# Smart Mobility Investment Radar - Event & Channel 100-Point Scoring Config
+# Credibility (high/medium/pending) is tracked independently from total_score.
+
+scoring_weights:
+  tianjin_match: 25
+  target_companies: 25
+  executive_access: 20
+  matchmaking_value: 15
+  industry_influence: 10
+  cost_convenience: 5
+
+grade_thresholds:
+  S: 85
+  A: 75
+  B: 60
+  C: 0
+
+provisional_rules:
+  # Minimum non-null dimensions required to assign an S/A/B/C grade instead of "pending"
+  min_known_dimensions: 4
+  # Core dimensions that cannot both be unknown
+  required_any_of:
+    - tianjin_match
+    - target_companies
+  # Mark is_provisional=true whenever event status is unconfirmed or exhibitor/speaker list is incomplete
+  provisional_statuses:
+    - to_be_announced
+    - recurring_watch
+  # Cap score or flag provisional when official agenda/exhibitors are not yet announced
+  flag_provisional_if_missing_evidence: true

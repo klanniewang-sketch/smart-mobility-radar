@@ -101,8 +101,101 @@ export function exportToCsv(filename: string, headers: string[], rows: (string |
   URL.revokeObjectURL(url);
 }
 
+export const EVENT_STATUS_LABELS: Record<string, string> = {
+  confirmed: '已确认日期',
+  registration_open: '报名开放中',
+  upcoming: '即将举办',
+  to_be_announced: '日期待官宣',
+  recurring_watch: '年度例行跟踪',
+  registration_closed: '报名已截止',
+  postponed: '已延期',
+  cancelled: '已取消',
+  ended: '已结束归档',
+};
+
+export const TIANJIN_MATCH_LEVEL_LABELS: Record<string, string> = {
+  high: '高契合度',
+  medium: '中契合度',
+  low: '低契合度',
+};
+
 export function exportToMarkdown(filename: string, content: string) {
   const blob = new Blob([content], { type: 'text/markdown;charset=utf-8;' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+function escapeIcsText(text: string): string {
+  return text.replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
+}
+
+function toIcsDate(isoDate: string): string {
+  return isoDate.replace(/-/g, '').slice(0, 8);
+}
+
+function addOneDayIcs(isoDate: string): string {
+  const d = new Date(`${isoDate.slice(0, 10)}T00:00:00Z`);
+  if (Number.isNaN(d.getTime())) return toIcsDate(isoDate);
+  d.setUTCDate(d.getUTCDate() + 1);
+  return d.toISOString().slice(0, 10).replace(/-/g, '');
+}
+
+export function exportEventsToIcs(
+  filename: string,
+  events: Array<{
+    id: string;
+    name: string;
+    start_date: string | null;
+    end_date: string | null;
+    date_display: string;
+    city: string;
+    venue: string;
+    website?: string;
+    ai_analysis?: { grade?: string; total_score?: number | null; attendance_mode?: string };
+  }>
+) {
+  const dated = events.filter((e) => e.start_date);
+  if (dated.length === 0) {
+    alert('当前所选活动均未官宣确切日期，暂无法生成日历 (.ics) 文件。');
+    return;
+  }
+  const nowStamp = new Date().toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
+  const lines = [
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'PRODID:-//Tianjin Binhai High-Tech Zone//Smart Mobility Radar//ZH',
+    'CALSCALE:GREGORIAN',
+    'METHOD:PUBLISH',
+  ];
+  for (const ev of dated) {
+    const start = toIcsDate(ev.start_date!);
+    const end = addOneDayIcs(ev.end_date || ev.start_date!);
+    const descParts = [
+      `时间：${ev.date_display}`,
+      `地点：${ev.city} ${ev.venue}`,
+      ev.ai_analysis?.grade ? `招商评级：${ev.ai_analysis.grade} (${ev.ai_analysis.total_score ?? '待评估'}分)` : '',
+      ev.ai_analysis?.attendance_mode ? `建议参会方式：${ev.ai_analysis.attendance_mode}` : '',
+      ev.website ? `官网：${ev.website}` : '',
+    ].filter(Boolean);
+    lines.push(
+      'BEGIN:VEVENT',
+      `UID:${ev.id}@smart-mobility-radar`,
+      `DTSTAMP:${nowStamp}`,
+      `DTSTART;VALUE=DATE:${start}`,
+      `DTEND;VALUE=DATE:${end}`,
+      `SUMMARY:${escapeIcsText(ev.name)}`,
+      `LOCATION:${escapeIcsText(`${ev.city} ${ev.venue}`)}`,
+      `DESCRIPTION:${escapeIcsText(descParts.join('\n'))}`,
+      ev.website ? `URL:${ev.website}` : '',
+      'END:VEVENT'
+    );
+  }
+  lines.push('END:VCALENDAR');
+  const blob = new Blob([lines.filter(Boolean).join('\r\n')], { type: 'text/calendar;charset=utf-8;' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
