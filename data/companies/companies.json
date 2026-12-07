@@ -1,0 +1,4847 @@
+[
+  {
+    "id": "cmp-apollo",
+    "name": "百度萝卜快跑（百度智能驾驶事业群组 IDG）",
+    "short_name": "百度萝卜快跑",
+    "former_names": [
+      "百度Apollo出行服务"
+    ],
+    "role": "chain_leader",
+    "website": "https://www.apollo.auto/",
+    "founded_year": 2017,
+    "headquarters": "北京市海淀区",
+    "registration_place": "北京市（母公司百度集团）",
+    "leadership": "王云鹏（百度集团副总裁、智能驾驶事业群组总裁）",
+    "ownership_type": "民营上市公司业务板块",
+    "listing_status": "母公司上市",
+    "stock_code": "NASDAQ: BIDU / 09888.HK（母公司）",
+    "track": "Robotaxi / 自动驾驶全栈",
+    "chain_layer": "downstream",
+    "chain_nodes": [
+      "node-robotaxi",
+      "node-ad-algo",
+      "node-v2x"
+    ],
+    "tech_profile": {
+      "core_tech": "Apollo ADFM自动驾驶大模型、第六代无人车颐驰06（RT6）前装冗余架构、城市级云端调度与远程安全员体系",
+      "products": [
+        "萝卜快跑Robotaxi出行服务",
+        "第六代无人车颐驰06（RT6）",
+        "Apollo城市智驾与车路协同平台"
+      ],
+      "tech_route": "激光雷达+视觉多传感器融合+自动驾驶大模型（L4全无人）",
+      "ip_barriers": "国内自动驾驶公开专利族数量位居行业前列，累计安全测试与运营里程超亿公里级别",
+      "competitiveness": "国内全无人Robotaxi商业化订单规模最大的平台，单车成本已下探至20万元级别",
+      "mass_production_status": "第六代无人车已批量投放武汉等核心城市商业化运营",
+      "competitors": [
+        "小马智行",
+        "文远知行",
+        "Waymo"
+      ]
+    },
+    "financials": {
+      "revenue": "未知（母公司财报未单独披露萝卜快跑独立营收）",
+      "growth": "订单量保持高速增长（武汉等核心区单车UE持续改善）",
+      "profitability": "尚未整体盈利，正推进重点城市UE盈亏平衡",
+      "employees": "未知（隶属百度IDG事业群）",
+      "capex": "持续投入前装量产车队采购与城市运营中心建设",
+      "capacity": "与江铃等整车厂合作量产第六代无人车",
+      "customers_orders": "面向C端乘客提供商业化出行服务，累计服务订单超千万单级别",
+      "manufacturing_bases": "合作代工模式（江铃新能源等）",
+      "rd_centers": "北京、上海、深圳、武汉",
+      "business_model": "Robotaxi出行运营收费 + 轻资产平台合作出海",
+      "commercial_stage": "规模化商业验证期",
+      "data_notes": "财务数据以百度集团公开季报/年报披露口径为准，独立业务线未拆分营收均标为未知。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "母公司内部战略投入",
+          "date": "2024-05-15",
+          "amount": "未知",
+          "investors": [
+            "百度集团"
+          ],
+          "source_url": "https://ir.baidu.com/"
+        }
+      ],
+      "valuation": "未知（未独立拆分融资）",
+      "industrial_capital": "百度集团全资控股",
+      "gov_fund_participation": "无直接股权参与（多地存在示范区运营合作）",
+      "ipo_progress": "母公司已于纳斯达克及港交所双重上市",
+      "recent_moves": "加速推进武汉、北京等地全无人商业化，并拓展香港、中东等境外测试运营。"
+    },
+    "expansion": {
+      "hq": "北京",
+      "rd_bases": "北京亦庄/海淀、上海、武汉",
+      "prod_bases": "整车合作制造（南昌等）",
+      "landed_projects": "武汉全域全无人运营基地、北京亦庄示范运营、重庆/深圳/长沙示范运营",
+      "recent_expansion": "推进香港及中东地区国际化试点，探索轻资产车队运营合作模式",
+      "capacity_plans": "持续投放第六代低成本无人车",
+      "new_subsidiaries": "在多地设立萝卜运力科技区域运营子公司",
+      "hiring_signals": "持续招聘自动驾驶大模型算法、城市运营调度与合规拓展岗位",
+      "project_announcements": "公开宣布在武汉等城市推进千台级全无人车队规模化运营"
+    },
+    "investment_research": {
+      "stage": "商业化放量扩张期",
+      "key_resource_needs": "全无人商业化牌照、低成本停车维保场站、京津冀跨城机场/高铁接驳场景、算力资源",
+      "expansion_demand": "中高：伴随《天津市促进智能网联汽车发展条例》2026年生效，存在向环京重点城市扩展运营网络的潜在需求",
+      "tianjin_match_score": 82,
+      "tianjin_match_reason": "天津立法已生效且毗邻北京亦庄总部，滨海高新区具备信创算力与园区接驳/运维基地承载条件",
+      "target_project_types": [
+        "北方区域运营与远程监控中心",
+        "车队维保与数据合规分中心"
+      ],
+      "entry_points": [
+        "依托2026年天津新条例提供滨海新区+高新区全无人示范运营绿色通道",
+        "对接国家超算天津中心算力资源"
+      ],
+      "obstacles": [
+        "武汉、北京已形成强主战场，天津C端网约车密度相对温和",
+        "需市级交管与交通部门联合审批跨区路权"
+      ],
+      "verify_questions": [
+        "2026年在京津冀除北京亦庄外是否有天津滨海区域运营拓展计划？",
+        "是否需要异地建设北方远程安全员集中调度中心？"
+      ],
+      "strategy": "以“京津冀一体示范+低成本远程监控中心载体”切入，先落地区域运营子公司和示范车队，再延伸车路云合作。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-hesai",
+        "target_name": "禾赛科技",
+        "type": "激光雷达核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.hesaitech.com/"
+      },
+      {
+        "target_company_id": "cmp-catarc",
+        "target_name": "中汽中心",
+        "type": "测试标准与检测合作",
+        "confirmed": true,
+        "source_url": "https://www.catarc.ac.cn/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-05-15",
+        "event": "发布第六代无人车颐驰06（RT6），整车价格下探至20万元级",
+        "category": "产品发布",
+        "source_url": "https://www.apollo.auto/"
+      },
+      {
+        "date": "2024-11-29",
+        "event": "获香港运输署颁发首张自动驾驶车辆先导牌照",
+        "category": "商业扩张",
+        "source_url": "https://www.apollo.auto/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "百度Apollo官网",
+        "url": "https://www.apollo.auto/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "百度投资者关系网站",
+        "url": "https://ir.baidu.com/",
+        "date": "2026-03-01"
+      }
+    ]
+  },
+  {
+    "id": "cmp-pony",
+    "name": "小马智行（Pony AI Inc.）",
+    "short_name": "小马智行",
+    "former_names": [
+      "广州小马智行科技有限公司"
+    ],
+    "role": "chain_leader",
+    "website": "https://www.pony.ai/",
+    "founded_year": 2016,
+    "headquarters": "广州市南沙区 / 北京市亦庄",
+    "registration_place": "开曼群岛（中国运营主体位于广州、北京等）",
+    "leadership": "彭军（联合创始人、CEO）、楼天城（联合创始人、CTO）",
+    "ownership_type": "外商投资/境外上市民营科技企业",
+    "listing_status": "美股+港股双重主要上市",
+    "stock_code": "NASDAQ: PONY / 02026.HK",
+    "track": "Robotaxi / 自动驾驶重卡",
+    "chain_layer": "downstream",
+    "chain_nodes": [
+      "node-robotaxi",
+      "node-robotruck",
+      "node-ad-algo"
+    ],
+    "tech_profile": {
+      "core_tech": "L4级“虚拟司机”全栈自动驾驶技术、第七代车规级Robotaxi套件、自动驾驶重卡编队行驶技术",
+      "products": [
+        "Robotaxi自动驾驶出行服务",
+        "Robotruck智慧物流重卡",
+        "乘用车智驾方案POV"
+      ],
+      "tech_route": "多传感器融合（激光雷达+毫米波+视觉）全栈L4路线",
+      "ip_barriers": "同时在北上广深四大一线城市获得全无人驾驶测试/运营许可，具备跨城高复杂度泛化能力",
+      "competitiveness": "全球首批实现“美股+港股”双重主要上市的L4自动驾驶龙头，深度绑定丰田、广汽、北汽等整车巨头",
+      "mass_production_status": "正与丰田、广汽埃安、北汽极狐推进第七代千台级Robotaxi量产下线",
+      "competitors": [
+        "百度萝卜快跑",
+        "文远知行",
+        "主线科技（货运板块）"
+      ]
+    },
+    "financials": {
+      "revenue": "公开招股书及年报口径持续增长，具体最新财年数字以SEC/港交所公告为准",
+      "growth": "Robotaxi与Robotruck商业化收入保持扩张态势",
+      "profitability": "处于研发高投入与车队扩张期，尚未实现整体盈利",
+      "employees": "约1300-1500人（公开招股书口径）",
+      "capex": "2025年港股募资重点投向第七代车队规模化量产与研发",
+      "capacity": "与丰田合资公司（骓丰智能）及北汽、广汽推进千台级产线",
+      "customers_orders": "出行乘客、中外运（青骓物流合资）等干线物流客户",
+      "manufacturing_bases": "与整车厂联合前装量产（广州、北京等）",
+      "rd_centers": "北京、广州、上海、深圳",
+      "business_model": "Robotaxi出行运营 + Robotruck货运服务 + 技术授权",
+      "commercial_stage": "商业化规模爬坡期",
+      "data_notes": "财务数据口径遵循美股/港股上市披露，未核实最新季度细分数据均不作推测。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "港股双重主要上市IPO",
+          "date": "2025-11-06",
+          "amount": "约67亿-77亿港元",
+          "investors": [
+            "港股公众及机构投资者"
+          ],
+          "source_url": "https://www.hkexnews.hk/"
+        },
+        {
+          "round": "纳斯达克IPO",
+          "date": "2024-11-27",
+          "amount": "约2.6亿美元（含同步私募配售总额超4亿美元）",
+          "investors": [
+            "北汽、广汽、纳斯达克机构投资者"
+          ],
+          "source_url": "https://www.sec.gov/"
+        }
+      ],
+      "valuation": "公开二级市场实时市值（美股NASDAQ: PONY / 港股02026.HK）",
+      "industrial_capital": "丰田汽车（最大战略股东之一）、广汽资本、北汽产投、中外运",
+      "gov_fund_participation": "广州南沙、北京亦庄等地方产业资本参与",
+      "ipo_progress": "已完成美股纳斯达克与香港联交所双重主要上市",
+      "recent_moves": "2025年11月完成港股大额募资后，现金储备充裕，加速京津冀干线物流与千台级Robotaxi落地。"
+    },
+    "expansion": {
+      "hq": "广州/北京",
+      "rd_bases": "北京亦庄、广州南沙、上海嘉定、深圳前海",
+      "prod_bases": "合作整车厂产线（广州、北京）",
+      "landed_projects": "京津塘高速（北京马驹桥—天津港）自动驾驶重卡示范运营、北上广深Robotaxi示范",
+      "recent_expansion": "推进京津冀跨省高速干线自动驾驶重卡编队与商业化运营，并拓展中东、韩国、欧洲市场",
+      "capacity_plans": "推进第七代车规级Robotaxi千台级规模部署",
+      "new_subsidiaries": "与丰田合资设立骓丰智能科技，与中外运合资设立青骓物流",
+      "hiring_signals": "招聘世界模型算法、车规硬件量产工程及北方物流运营人员",
+      "project_announcements": "已获批京津塘高速自动驾驶重卡跨省市测试与示范应用"
+    },
+    "investment_research": {
+      "stage": "上市后现金充裕、干线与车队双扩张期",
+      "key_resource_needs": "京津塘高速干线物流货源与港口接驳、丰田体系（天津一汽丰田）产业链协同、低成本北方研发与测试载体",
+      "expansion_demand": "高：已在天津开展测试及京津塘高速货运，且2025年底港股募资后具备强劲扩张能力",
+      "tianjin_match_score": 91,
+      "tianjin_match_reason": "兼具“丰田大股东+一汽丰田天津基地+京津塘高速货运通道+天津2026新条例”四重天然纽带",
+      "target_project_types": [
+        "北方智慧物流（Robotruck）区域总部",
+        "京津冀车队运维与数据测试中心"
+      ],
+      "entry_points": [
+        "依托一汽丰田在滨海新区的整车产能与京津塘高速干线场景切入",
+        "提供高新区办公与算力补贴吸引其北方物流结算主体"
+      ],
+      "obstacles": [
+        "总部与核心研发已锚定北京亦庄与广州南沙",
+        "需明确区域子公司营收归属与地方政策匹配度"
+      ],
+      "verify_questions": [
+        "青骓物流/小马智卡2026年在京津塘高速的商业化运力投放规模计划？",
+        "是否考虑在天津滨海设立华北干线运营结算与测试运维主体？"
+      ],
+      "strategy": "联合天津港、一汽丰田及滨海高新区形成“场景+大股东协同+高新区软件载体”组合拳，主攻其华北干线物流运营总部落地。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-hesai",
+        "target_name": "禾赛科技",
+        "type": "车载激光雷达供应商",
+        "confirmed": true,
+        "source_url": "https://www.pony.ai/"
+      },
+      {
+        "target_company_id": "cmp-catarc",
+        "target_name": "中汽中心",
+        "type": "自动驾驶测试验证合作",
+        "confirmed": true,
+        "source_url": "https://www.catarc.ac.cn/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-11-27",
+        "event": "正式在纳斯达克挂牌上市（NASDAQ: PONY）",
+        "category": "资本上市",
+        "source_url": "https://www.pony.ai/"
+      },
+      {
+        "date": "2025-11-06",
+        "event": "在香港联交所主板完成双重主要上市（02026.HK），募资约67-77亿港元",
+        "category": "资本上市",
+        "source_url": "https://www.hkexnews.hk/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "小马智行官网",
+        "url": "https://www.pony.ai/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "香港交易所披露易",
+        "url": "https://www.hkexnews.hk/",
+        "date": "2025-11-06"
+      }
+    ]
+  },
+  {
+    "id": "cmp-weride",
+    "name": "文远知行（WeRide Inc.）",
+    "short_name": "文远知行",
+    "former_names": [
+      "景驰科技"
+    ],
+    "role": "chain_leader",
+    "website": "https://www.weride.ai/",
+    "founded_year": 2017,
+    "headquarters": "广州市黄埔区",
+    "registration_place": "开曼群岛（中国总部位于广州）",
+    "leadership": "韩旭（创始人兼CEO）、李岩（联合创始人兼CTO）",
+    "ownership_type": "境外上市民营科技企业",
+    "listing_status": "美股+港股双重主要上市",
+    "stock_code": "NASDAQ: WRD / 00800.HK",
+    "track": "通用自动驾驶（Robotaxi/Robobus/Robosweeper）",
+    "chain_layer": "downstream",
+    "chain_nodes": [
+      "node-robotaxi",
+      "node-robobus",
+      "node-ad-algo"
+    ],
+    "tech_profile": {
+      "core_tech": "WeRide One通用自动驾驶技术平台，覆盖Robotaxi、Robobus、Robovan、无人环卫车及高阶辅助驾驶五大产品矩阵",
+      "products": [
+        "WeRide GXR新一代Robotaxi",
+        "自动驾驶小巴Robobus",
+        "无人驾驶环卫车Robosweeper",
+        "高阶智驾方案（与博世合作）"
+      ],
+      "tech_route": "通用L4平台一核多场景复用 + 端到端感知规控",
+      "ip_barriers": "全球唯一同时拥有中、美、阿联酋、新加坡等多国自动驾驶牌照的企业",
+      "competitiveness": "“一平台多场景+全球化出海”特征鲜明，海外（中东、欧洲、新加坡）商业化先发优势显著",
+      "mass_production_status": "Robobus与Robosweeper已实现批量商业交付，GXR量产Robotaxi进入规模投放",
+      "competitors": [
+        "小马智行",
+        "百度萝卜快跑",
+        "轻舟智航（小巴及ADAS板块）"
+      ]
+    },
+    "financials": {
+      "revenue": "公开财报披露持续多元化，含L4车队销售、技术服务及运营收入（具体最新年报数字以SEC/港交所公告为准）",
+      "growth": "海外市场及无人小巴/环卫车交付贡献显著增量",
+      "profitability": "尚未盈利，研发投入占比高",
+      "employees": "约2000人级（公开招股书口径）",
+      "capex": "重点投入通用算法研发与全球商业化车队部署",
+      "capacity": "与宇通、吉利远程等整车厂合作量产",
+      "customers_orders": "Uber（阿布扎比等海外合作）、各地城投/公交/环卫集团、博世（ADAS合作）",
+      "manufacturing_bases": "整车合作制造（郑州宇通、广州等）",
+      "rd_centers": "广州、北京、上海、深圳、硅谷",
+      "business_model": "L4车辆销售 + 自动驾驶技术服务（MaaS/TaaS） + ADAS软件合作",
+      "commercial_stage": "多场景商业化与全球化扩张期",
+      "data_notes": "财务数据以SEC/HKEX官方披露为准，未公开细分区域营收均标为未知。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "港股双重主要上市IPO",
+          "date": "2025-11-06",
+          "amount": "约23.9亿港元",
+          "investors": [
+            "港股机构与公众投资者"
+          ],
+          "source_url": "https://www.hkexnews.hk/"
+        },
+        {
+          "round": "纳斯达克IPO",
+          "date": "2024-10-25",
+          "amount": "约1.2亿美元（含同步私募总计超4亿美元）",
+          "investors": [
+            "雷诺日产三菱联盟、博世、广汽等长期股东及美股投资者"
+          ],
+          "source_url": "https://www.weride.ai/"
+        }
+      ],
+      "valuation": "公开二级市场实时市值（NASDAQ: WRD / 00800.HK）",
+      "industrial_capital": "雷诺-日产-三菱联盟、博世、宇通集团、广汽集团、Uber、Grab",
+      "gov_fund_participation": "广州黄埔区/开发区国资等",
+      "ipo_progress": "已完成纳斯达克与港交所双重主要上市",
+      "recent_moves": "2025年11月完成港股上市募资约23.9亿港元，加速欧洲、中东及国内重点城市多场景落地。"
+    },
+    "expansion": {
+      "hq": "广州",
+      "rd_bases": "广州、北京、上海、深圳",
+      "prod_bases": "合作制造（宇通、吉利等）",
+      "landed_projects": "广州、北京、无锡、南京、阿布扎比、新加坡、瑞士等30余城开展测试运营",
+      "recent_expansion": "与Uber深化中东商业化，同步推进国内环卫车与微循环小巴政府采购项目",
+      "capacity_plans": "扩大GXR及无人环卫/小巴交付规模",
+      "new_subsidiaries": "在多地设立区域运营与环卫项目子公司",
+      "hiring_signals": "招聘海外合规、城市环卫/公交商务拓展及大模型工程师",
+      "project_announcements": "公开披露多起海外Robotaxi与无人小巴商业运营合同"
+    },
+    "investment_research": {
+      "stage": "双市场上市后全球化与多场景放量期",
+      "key_resource_needs": "城市级无人环卫与园区无人接驳政府采购订单、北方寒区测试场景、区域运维中心",
+      "expansion_demand": "中：核心战略重心偏向华南与海外，但在北方具备环卫/园区小巴2G场景切入机会",
+      "tianjin_match_score": 76,
+      "tianjin_match_reason": "滨海高新区华苑/海洋科技园及中新生态城可提供成规模无人环卫+无人小巴示范采购包",
+      "target_project_types": [
+        "北方无人环卫与接驳运营中心",
+        "区域示范项目子公司"
+      ],
+      "entry_points": [
+        "以高新区及滨海新区环卫与园区通勤接驳采购场景换区域运营主体落地"
+      ],
+      "obstacles": [
+        "总部深扎广州且当前资本与精力向海外倾斜明显"
+      ],
+      "verify_questions": [
+        "2026年北方城市无人环卫（Robosweeper）市场拓展优先级如何？",
+        "是否愿意以滨海高新区园区采购为抓手设立天津运营公司？"
+      ],
+      "strategy": "采取“场景订单牵引”务实切入，先通过园区无人环卫/接驳标杆项目建立合作，再评估北方交付中心落地。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-hesai",
+        "target_name": "禾赛科技",
+        "type": "激光雷达供应商",
+        "confirmed": true,
+        "source_url": "https://www.hesaitech.com/"
+      },
+      {
+        "target_company_id": "cmp-robosense",
+        "target_name": "速腾聚创",
+        "type": "激光雷达供应商",
+        "confirmed": true,
+        "source_url": "https://www.robosense.ai/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-10-25",
+        "event": "在纳斯达克挂牌上市（NASDAQ: WRD），成为全球通用自动驾驶第一股",
+        "category": "资本上市",
+        "source_url": "https://www.weride.ai/"
+      },
+      {
+        "date": "2025-11-06",
+        "event": "在港交所完成双重主要上市（00800.HK），募资约23.9亿港元",
+        "category": "资本上市",
+        "source_url": "https://www.hkexnews.hk/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "文远知行官网",
+        "url": "https://www.weride.ai/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "港交所披露易",
+        "url": "https://www.hkexnews.hk/",
+        "date": "2025-11-06"
+      }
+    ]
+  },
+  {
+    "id": "cmp-huawei-yinwang",
+    "name": "深圳引望智能技术有限公司（华为智能汽车解决方案）",
+    "short_name": "华为引望",
+    "former_names": [
+      "华为智能汽车解决方案BU（车BU）"
+    ],
+    "role": "chain_leader",
+    "website": "https://auto.huawei.com/",
+    "founded_year": 2024,
+    "headquarters": "深圳市龙岗区",
+    "registration_place": "广东省深圳市",
+    "leadership": "徐直军（董事长）、余承东（副董事长）、靳玉志（CEO）",
+    "ownership_type": "民营及国有车企合资平台公司",
+    "listing_status": "未上市（开放股权平台）",
+    "stock_code": "无",
+    "track": "智能汽车全栈增量部件 Tier1",
+    "chain_layer": "midstream",
+    "chain_nodes": [
+      "node-ad-algo",
+      "node-domain-ctrl",
+      "node-cockpit",
+      "node-auto-os",
+      "node-chip"
+    ],
+    "tech_profile": {
+      "core_tech": "华为乾崑智驾ADS（端到端/WEWA架构）、鸿蒙座舱HarmonySpace、乾崑车控与数字底盘、自研MDC算力平台及192线激光雷达",
+      "products": [
+        "乾崑ADS高阶智驾系统",
+        "鸿蒙座舱",
+        "乾崑车云与车控",
+        "AR-HUD与智能车灯模组"
+      ],
+      "tech_route": "自研芯片+操作系统+传感器+大模型全栈闭环",
+      "ip_barriers": "国内汽车智能化领域研发投入规模与专利壁垒最高的平台级Tier1",
+      "competitiveness": "已在问界、智界、享界、尊界、阿维塔、岚图、猛士、深蓝、方程豹等主流品牌大规模装车，品牌溢价与技术代差显著",
+      "mass_production_status": "已实现百万量级前装规模交付并率先实现盈利",
+      "competitors": [
+        "博世",
+        "Momenta",
+        "地平线（部分环节）",
+        "德赛西威（部分环节）"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年华为智能汽车解决方案业务营收超260亿元人民币（华为2024年报公开口径），并首次实现年度盈利",
+      "growth": "同比实现数倍高速增长",
+      "profitability": "已实现年度盈利",
+      "employees": "超7000人级研发与交付团队（公开报道口径）",
+      "capex": "累计研发投入超400亿元级别",
+      "capacity": "依托华为精密制造与多地生态合作工厂规模交付",
+      "customers_orders": "赛力斯、长安阿维塔/深蓝、奇瑞、北汽、江淮、东风岚图/猛士、比亚迪方程豹、广汽、奥迪（中国）等",
+      "manufacturing_bases": "深圳、东莞、苏州等",
+      "rd_centers": "深圳、上海、北京、苏州、南京、西安等",
+      "business_model": "全栈智能增量部件销售 + 软件授权与OTA订阅 + 生态股权开放",
+      "commercial_stage": "大规模盈利与高速扩张期",
+      "data_notes": "营收引自华为投资控股有限公司2024年年度报告公开口径；2025年最新审计数字待官方年报发布。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "战略入股（阿维塔+赛力斯）",
+          "date": "2024-08-25",
+          "amount": "230亿元人民币（各115亿元持股10%）",
+          "investors": [
+            "阿维塔科技（长安系）",
+            "赛力斯集团"
+          ],
+          "source_url": "https://www.szse.cn/"
+        }
+      ],
+      "valuation": "1150亿元人民币（2024年8月赛力斯/阿维塔交易公开估值）",
+      "industrial_capital": "华为持股80%、阿维塔持股10%、赛力斯持股10%（开放更多车企入股）",
+      "gov_fund_participation": "通过长安等央国企间接参股",
+      "ipo_progress": "暂无公开IPO时间表，定位车企共同参与的开放平台",
+      "recent_moves": "2025年初在北京设立全资子公司“北京引望”，并在多地推进研发与交付实体布局。"
+    },
+    "expansion": {
+      "hq": "深圳",
+      "rd_bases": "深圳、北京（北京引望）、上海、苏州、南京",
+      "prod_bases": "东莞松山湖、苏州等",
+      "landed_projects": "北京引望子公司、苏州研发制造基地、多地鸿蒙智行生态项目",
+      "recent_expansion": "随着合作车企扩容至十余家主流品牌，正快速扩充区域软件适配、测试验证与生态合作伙伴体系",
+      "capacity_plans": "持续扩大激光雷达、MDC域控及AR-HUD交付能力",
+      "new_subsidiaries": "北京引望智能技术有限公司等",
+      "hiring_signals": "大规模招聘智驾算法、车控嵌入式软件、功能安全及交付工程师",
+      "project_announcements": "2024年8月赛力斯与长安汽车公告入股引望；2025年初注册成立北京引望"
+    },
+    "investment_research": {
+      "stage": "平台独立后的高速扩张与生态溢出期",
+      "key_resource_needs": "国家级L3标准测试认证协同（中汽中心）、北方车企（北汽、一汽等）近地软件适配、算力与生态伙伴集聚",
+      "expansion_demand": "高：主体已落子北京引望，其庞大的二级软硬件生态伙伴与测试认证需求正沿京津走廊扩散",
+      "tianjin_match_score": 88,
+      "tianjin_match_reason": "滨海高新区拥有华为鲲鹏/昇腾信创合作基础及中汽中心检测资源，适合承接引望北方测试/数据合规中心及鸿蒙车机生态伙伴",
+      "target_project_types": [
+        "引望生态软件适配与创新中心",
+        "中汽中心联合L3测试实验室",
+        "华为系二级核心供应商北方基地"
+      ],
+      "entry_points": [
+        "依托高新区现有华为信创生态合作基础高层对接",
+        "联合中汽中心提供L3准入与SAFER AI测评专属资源"
+      ],
+      "obstacles": [
+        "引望核心研发总部已布局深圳与北京，直接引入一级核心研发中心竞争极激烈"
+      ],
+      "verify_questions": [
+        "北京引望是否需要向天津外溢低成本软件测试、仿真或交付外包团队？",
+        "是否可围绕鸿蒙座舱与乾崑智驾共建滨海高新区生态创新中心？"
+      ],
+      "strategy": "“抓生态、抓测试、抓外溢”——一方面争取引望与中汽中心共建联合验证载体，另一方面重点招引其上游核心硬件/软件生态伙伴落户高新区。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-catarc",
+        "target_name": "中汽中心",
+        "type": "智能网联标准与检测合作",
+        "confirmed": true,
+        "source_url": "https://www.catarc.ac.cn/"
+      },
+      {
+        "target_company_id": "cmp-byd",
+        "target_name": "比亚迪",
+        "type": "方程豹品牌智驾合作",
+        "confirmed": true,
+        "source_url": "https://auto.huawei.com/"
+      },
+      {
+        "target_company_id": "cmp-foryou",
+        "target_name": "华阳集团",
+        "type": "鸿蒙座舱/HUD生态合作",
+        "confirmed": true,
+        "source_url": "https://www.foryougroup.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-01-16",
+        "event": "华为正式注册成立深圳引望智能技术有限公司",
+        "category": "公司设立",
+        "source_url": "https://auto.huawei.com/"
+      },
+      {
+        "date": "2024-08-25",
+        "event": "赛力斯与阿维塔分别以115亿元入股引望10%股权，引望估值达1150亿元",
+        "category": "战略融资",
+        "source_url": "https://www.szse.cn/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "华为智能汽车解决方案官网",
+        "url": "https://auto.huawei.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "深交所上市公司公告",
+        "url": "https://www.szse.cn/",
+        "date": "2024-08-25"
+      }
+    ]
+  },
+  {
+    "id": "cmp-horizon",
+    "name": "地平线机器人（Horizon Robotics）",
+    "short_name": "地平线",
+    "former_names": [
+      "北京地平线机器人技术研发有限公司"
+    ],
+    "role": "chain_leader",
+    "website": "https://www.horizon.auto/",
+    "founded_year": 2015,
+    "headquarters": "北京市海淀区",
+    "registration_place": "开曼群岛（中国总部位于北京）",
+    "leadership": "余凯（创始人、董事会主席兼CEO）、黄畅（联合创始人兼CTO）",
+    "ownership_type": "境外上市民营科技企业",
+    "listing_status": "港股上市",
+    "stock_code": "09660.HK",
+    "track": "车规级智驾芯片与计算方案",
+    "chain_layer": "upstream",
+    "chain_nodes": [
+      "node-chip",
+      "node-ad-algo"
+    ],
+    "tech_profile": {
+      "core_tech": "自研纳什架构BPU智能计算引擎、征程6（J6）全阶系列车规芯片、HSD高阶城区智驾系统与天工开物工具链",
+      "products": [
+        "征程6B/6E/6M/6H/6P系列车规SoC",
+        "征程5/征程3芯片",
+        "Horizon SuperDrive（HSD）全场景智驾方案"
+      ],
+      "tech_route": "软硬结合（芯片+编译器工具链+算法生态开放）",
+      "ip_barriers": "国内前装量产出货量最大的国产智驾计算方案商，累计出货量超数百万套，工具链成熟度领先",
+      "competitiveness": "深度绑定比亚迪、理想、大众（酷睿程合资）、奇瑞、吉利、上汽、广汽等国内外主流车企，国产智驾芯片份额稳居第一梯队",
+      "mass_production_status": "征程6系列已在比亚迪“天神之眼”及多家自主/合资车企大规模前装量产",
+      "competitors": [
+        "英伟达",
+        "Mobileye",
+        "黑芝麻智能",
+        "华为海思/引望"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年及2025年营收保持高速增长（港股年报公开披露口径，具体审计数字以港交所公告为准）",
+      "growth": "受益于征程6放量与“智驾平权”，出货与授权收入同比大幅攀升",
+      "profitability": "处于规模爬坡与研发投入期（具体经调整净利以港交所财报为准）",
+      "employees": "超2000人（公开招股书口径）",
+      "capex": "持续投入先进制程车规芯片流片与HSD端到端算法研发",
+      "capacity": "Fabless无晶圆厂模式（委外先进制程代工与封测）",
+      "customers_orders": "覆盖超40家车企及品牌、数百款定点车型（含大众集团、比亚迪、理想等）",
+      "manufacturing_bases": "Fabless委外代工封测",
+      "rd_centers": "北京、上海、南京、深圳、杭州",
+      "business_model": "车规级芯片硬件销售 + 算法与工具链软件授权（License）",
+      "commercial_stage": "大规模量产放量期",
+      "data_notes": "财务数据以港交所09660.HK官方公告为准。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "港股主板IPO",
+          "date": "2024-10-24",
+          "amount": "约54亿港元（2024年港股最大科技IPO之一）",
+          "investors": [
+            "阿里巴巴、百度、达飞集团、宁波市政基金等基石及公众投资者"
+          ],
+          "source_url": "https://www.hkexnews.hk/"
+        }
+      ],
+      "valuation": "公开二级市场实时市值（09660.HK）",
+      "industrial_capital": "大众汽车集团（CARIAD）、上汽集团、比亚迪、宁德时代、一汽、广汽、长安、长城等",
+      "gov_fund_participation": "北京市及相关地方引导基金曾参与早期及基石投资",
+      "ipo_progress": "已于2024年10月24日在港交所主板上市",
+      "recent_moves": "上市后加速征程6全系列交付，并通过合资公司“智驾大陆”与轻舟智航、鉴智等伙伴扩大生态。"
+    },
+    "expansion": {
+      "hq": "北京",
+      "rd_bases": "北京、上海、南京、深圳",
+      "prod_bases": "Fabless模式",
+      "landed_projects": "北京总部研发中心、上海/南京研发中心、与大众合资设立酷睿程（北京/合肥）",
+      "recent_expansion": "伴随百万级量产交付，亟需扩大面向北方主机厂（长城、一汽丰田、一汽大众、北汽）的软件适配与客户支持团队",
+      "capacity_plans": "保障征程6系列千万级长远产能供应链",
+      "new_subsidiaries": "酷睿程（合资）、智驾大陆（合资）等",
+      "hiring_signals": "持续招聘芯片验证、车规功能安全、端到端算法及Tier1生态技术支持工程师",
+      "project_announcements": "公开宣布征程6系列获比亚迪、奇瑞、理想、大众等规模化定点"
+    },
+    "investment_research": {
+      "stage": "上市后芯片大放量与生态扩张期",
+      "key_resource_needs": "车规芯片测试验证与中汽中心认证、低成本高质量软件工程团队、华北主机厂近地交付支持",
+      "expansion_demand": "高：北京总部研发成本高企，适合向仅半小时高铁车程的天津滨海高新区疏解芯片测试、工具链开发或生态伙伴落地",
+      "tianjin_match_score": 90,
+      "tianjin_match_reason": "滨海高新区集成电路与信创人才密集、距北京高铁30分钟、叠加中汽中心芯片测评实验室，天然契合地平线研发外溢与生态集聚",
+      "target_project_types": [
+        "地平线北方芯片测试与生态适配中心",
+        "地平线生态Tier1/算法伙伴集聚基地"
+      ],
+      "entry_points": [
+        "联合中汽中心汽车芯片测评中心共建征程系列国产车规验证通道",
+        "定向招引基于征程6开发的域控与算法生态企业"
+      ],
+      "obstacles": [
+        "核心芯片前端设计团队高度依赖北京海淀/上海张江高端IC人才"
+      ],
+      "verify_questions": [
+        "上市后2026年是否规划在环京地区设立芯片应用工程/软件测试分中心？",
+        "是否愿意在滨海高新区共建地平线智驾生态开发者创新中心？"
+      ],
+      "strategy": "主打“京津半小时研发圈+中汽中心车规芯片测评+高新区IC流片/办公补贴”，争取落地地平线生态创新中心并带动一批征程6配套商集聚。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-byd",
+        "target_name": "比亚迪",
+        "type": "核心智驾芯片供应商及股东",
+        "confirmed": true,
+        "source_url": "https://www.horizon.auto/"
+      },
+      {
+        "target_company_id": "cmp-lixiang",
+        "target_name": "理想汽车",
+        "type": "核心智驾芯片供应商",
+        "confirmed": true,
+        "source_url": "https://www.horizon.auto/"
+      },
+      {
+        "target_company_id": "cmp-qcraft",
+        "target_name": "轻舟智航",
+        "type": "征程芯片核心算法生态伙伴",
+        "confirmed": true,
+        "source_url": "https://www.horizon.auto/"
+      },
+      {
+        "target_company_id": "cmp-hirain",
+        "target_name": "经纬恒润",
+        "type": "域控制器核心合作伙伴",
+        "confirmed": true,
+        "source_url": "https://www.hirain.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-04-24",
+        "event": "正式发布征程6系列全阶智驾计算方案及HSD高阶智驾系统",
+        "category": "产品发布",
+        "source_url": "https://www.horizon.auto/"
+      },
+      {
+        "date": "2024-10-24",
+        "event": "在港交所主板挂牌上市（09660.HK）",
+        "category": "资本上市",
+        "source_url": "https://www.hkexnews.hk/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "地平线官网",
+        "url": "https://www.horizon.auto/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "港交所披露易",
+        "url": "https://www.hkexnews.hk/",
+        "date": "2024-10-24"
+      }
+    ]
+  },
+  {
+    "id": "cmp-blacksesame",
+    "name": "黑芝麻智能科技有限公司",
+    "short_name": "黑芝麻智能",
+    "former_names": [
+      "武汉黑芝麻智能科技有限公司"
+    ],
+    "role": "chain_leader",
+    "website": "https://www.bst.ai/",
+    "founded_year": 2016,
+    "headquarters": "湖北省武汉市 / 上海市",
+    "registration_place": "开曼群岛（境内总部位于武汉）",
+    "leadership": "单记章（创始人兼CEO）、刘卫红（联合创始人兼总裁）",
+    "ownership_type": "境外上市民营科技企业",
+    "listing_status": "港股上市（18C特专科技第一股）",
+    "stock_code": "02533.HK",
+    "track": "车规级自动驾驶与跨域计算芯片",
+    "chain_layer": "upstream",
+    "chain_nodes": [
+      "node-chip",
+      "node-domain-ctrl"
+    ],
+    "tech_profile": {
+      "core_tech": "自研车规级ISP图像处理器与DynamAI NN神经网络加速器，布局华山系列高算力智驾芯片及武当系列单芯片舱驾一体跨域芯片",
+      "products": [
+        "华山A1000/A2000自动驾驶芯片",
+        "武当C1200家族智能汽车跨域计算芯片",
+        "山海AI开发工具链"
+      ],
+      "tech_route": "大算力智驾SoC + 单芯片舱驾一体跨域融合双轮驱动",
+      "ip_barriers": "国内率先推出单芯片支持舱驾融合的武当C1200系列，具备全套车规安全认证",
+      "competitiveness": "港股18C特专科技第一股，在吉利、东风、一汽、江汽、均胜电子、保隆科技等车企与Tier1获得多款量产定点",
+      "mass_production_status": "华山A1000已大规模前装量产，武当C1200家族与华山A2000推进定点量产",
+      "competitors": [
+        "地平线",
+        "英伟达",
+        "高通（舱驾一体板块）",
+        "芯擎科技"
+      ]
+    },
+    "financials": {
+      "revenue": "公开年报口径持续增长（具体最新年度审计数字以02533.HK港交所公告为准）",
+      "growth": "伴随A1000放量及跨域芯片导入保持营收增长",
+      "profitability": "仍处于研发高投入期，尚未实现盈利",
+      "employees": "约1000-1200人（公开招股书口径）",
+      "capex": "重点投入华山A2000等先进制程流片及具身智能端侧芯片研发",
+      "capacity": "Fabless委外代工封测模式",
+      "customers_orders": "覆盖一汽、东风、吉利、江汽、亿咖通、均胜电子等数十家车企及Tier1",
+      "manufacturing_bases": "Fabless委外制造",
+      "rd_centers": "上海、武汉、成都、重庆、深圳、硅谷",
+      "business_model": "车规级SoC芯片销售 + 软硬件解决方案与算法授权",
+      "commercial_stage": "前装量产扩张期",
+      "data_notes": "财务数据遵循港交所02533.HK公开披露口径。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "上市后战略增发/再融资",
+          "date": "2026-01-20",
+          "amount": "详见港交所公告（引入武岳峰科创等机构）",
+          "investors": [
+            "武岳峰科创等战略投资机构"
+          ],
+          "source_url": "https://www.hkexnews.hk/"
+        },
+        {
+          "round": "港股主板18C IPO",
+          "date": "2024-08-08",
+          "amount": "约10.36亿港元",
+          "investors": [
+            "广汽、均胜电子等基石及港股投资者"
+          ],
+          "source_url": "https://www.hkexnews.hk/"
+        }
+      ],
+      "valuation": "公开二级市场实时市值（02533.HK）",
+      "industrial_capital": "小米长江产业基金、腾讯、上汽、东风、吉利、博原资本、均胜电子、武岳峰科创",
+      "gov_fund_participation": "武汉光谷/经开区国资、上海临港等地方基金",
+      "ipo_progress": "已于2024年8月8日在港交所主板上市",
+      "recent_moves": "2026年初引入武岳峰科创等战略资本，加速华山A2000落地并拓展具身智能机器人芯片新曲线。"
+    },
+    "expansion": {
+      "hq": "武汉/上海",
+      "rd_bases": "上海、武汉、成都、重庆、深圳",
+      "prod_bases": "Fabless模式",
+      "landed_projects": "武汉全球总部、上海研发中心、成都/重庆研发分支",
+      "recent_expansion": "积极拓展一汽、长城、北汽等北方车企定点，并布局具身智能芯片与端侧AI生态",
+      "capacity_plans": "推进武当C1200与华山A2000规模化量产交付",
+      "new_subsidiaries": "在全国重点汽车集群设立技术支持与生态公司",
+      "hiring_signals": "招聘芯片验证、车用虚拟化软件、跨域融合及北方大客户FAE工程师",
+      "project_announcements": "公开披露获一汽、东风、均胜电子等跨域融合及智驾定点"
+    },
+    "investment_research": {
+      "stage": "上市后多赛道（汽车+机器人芯片）拓展期",
+      "key_resource_needs": "北方车企大客户近地支持、车规芯片检测认证、产业基金协同与流片补贴",
+      "expansion_demand": "中高：研发中心目前集中于华中、华东、西南，华北/京津区域尚缺独立研发与客户支持节点",
+      "tianjin_match_score": 86,
+      "tianjin_match_reason": "填补黑芝麻华北研发空白，且高度匹配滨海高新区集成电路与信创芯片产业方向",
+      "target_project_types": [
+        "黑芝麻智能北方研发与芯片适配中心",
+        "华北汽车电子客户支持与联合实验室"
+      ],
+      "entry_points": [
+        "通过武岳峰科创等半导体产业资本牵线高层对接",
+        "结合一汽丰田、一汽大众华北基地及中汽中心测评资源提供落地礼包"
+      ],
+      "obstacles": [
+        "武汉与上海已承担主要研发职能，北方设点需明确业务增量与人才引进支持"
+      ],
+      "verify_questions": [
+        "2026年服务一汽/长城/北汽等北方客户是否计划在京津设立独立FAE或软件适配中心？",
+        "高新区信创/IC流片补贴与引导基金能否成为其具身智能芯片新业务落地切入点？"
+      ],
+      "strategy": "以“华北汽车客户近地服务+具身智能端侧芯片新业务孵化+IC政策扶持”切入，争取落地北方研发中心。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-joyson",
+        "target_name": "均胜电子",
+        "type": "跨域计算域控战略合作与基石投资",
+        "confirmed": true,
+        "source_url": "https://www.bst.ai/"
+      },
+      {
+        "target_company_id": "cmp-baolong",
+        "target_name": "保隆科技",
+        "type": "智驾域控生态合作伙伴",
+        "confirmed": true,
+        "source_url": "https://www.bst.ai/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-08-08",
+        "event": "正式在港交所主板挂牌上市（02533.HK），成为国产车规自动驾驶芯片第一股",
+        "category": "资本上市",
+        "source_url": "https://www.hkexnews.hk/"
+      },
+      {
+        "date": "2024-12-26",
+        "event": "正式发布面向下一代AI模型的高算力华山A2000芯片家族",
+        "category": "产品发布",
+        "source_url": "https://www.bst.ai/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "黑芝麻智能官网",
+        "url": "https://www.bst.ai/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "港交所披露易",
+        "url": "https://www.hkexnews.hk/",
+        "date": "2024-08-08"
+      }
+    ]
+  },
+  {
+    "id": "cmp-byd",
+    "name": "比亚迪股份有限公司",
+    "short_name": "比亚迪",
+    "former_names": [],
+    "role": "chain_leader",
+    "website": "https://www.bydglobal.com/",
+    "founded_year": 1995,
+    "headquarters": "广东省深圳市坪山区",
+    "registration_place": "广东省深圳市",
+    "leadership": "王传福（董事长兼总裁）",
+    "ownership_type": "民营上市公司",
+    "listing_status": "A+H股上市",
+    "stock_code": "002594.SZ / 01211.HK",
+    "track": "新能源汽车整车与全栈智驾链主",
+    "chain_layer": "downstream",
+    "chain_nodes": [
+      "node-oem",
+      "node-battery",
+      "node-power-semi"
+    ],
+    "tech_profile": {
+      "core_tech": "“天神之眼”全系高阶智驾系统（A/B/C三阶）、璇玑智能化架构、刀片电池、DM-i混动、易四方/云辇智能底盘",
+      "products": [
+        "王朝/海洋/腾势/方程豹/仰望全系列智能电动汽车",
+        "弗迪电池与弗迪半导体器件"
+      ],
+      "tech_route": "全栈垂直整合 + 多平台开放合作（地平线、英伟达、华为乾崑、Momenta、速腾、禾赛等）",
+      "ip_barriers": "全球最大新能源汽车制造商，拥有极致的规模制造降本与三电+车规半导体垂直整合壁垒",
+      "competitiveness": "2024年新能源汽车年销量超427万辆位居全球第一，2025年全面推进“全民智驾”引爆全产业链放量",
+      "mass_production_status": "全球超大规模量产，智驾装车量居行业前列",
+      "competitors": [
+        "特斯拉",
+        "吉利汽车",
+        "长安汽车",
+        "奇瑞汽车"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年营收超7700亿元人民币（公开年报口径）；2025年营收继续保持行业领跑",
+      "growth": "新能源汽车销量与海外出口持续高增长",
+      "profitability": "盈利能力位居全球新能源车企前列",
+      "employees": "超90万人（含全球制造与超10万名研发工程师，公开披露口径）",
+      "capex": "持续投入智能化研发、海外建厂与核心零部件扩产",
+      "capacity": "全国布局深圳、西安、长沙、合肥、郑州、济南、常州、抚州、深汕等超大型基地",
+      "customers_orders": "全球C端乘用车消费者及公共交通/商用车客户",
+      "manufacturing_bases": "西安、合肥、郑州、济南、深圳、长沙、常州及海外泰国/巴西/匈牙利等",
+      "rd_centers": "深圳、上海、西安、合肥、北京等",
+      "business_model": "整车销售 + 动力电池/电子部件外供 + 智能化软件生态",
+      "commercial_stage": "全球龙头成熟扩张期",
+      "data_notes": "核心经营数据引自比亚迪2024年年度报告公开披露口径。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "港股H股配售融资",
+          "date": "2025-03-04",
+          "amount": "约435亿港元",
+          "investors": [
+            "国际主权基金、中东及全球长线机构投资者"
+          ],
+          "source_url": "https://www.hkexnews.hk/"
+        }
+      ],
+      "valuation": "公开A+H股实时市值（002594.SZ / 01211.HK）",
+      "industrial_capital": "民营控股上市公司",
+      "gov_fund_participation": "多地基地获地方产业基金与国资平台配套合作",
+      "ipo_progress": "A+H股成熟上市公司",
+      "recent_moves": "2025年全面发布“全民智驾”战略，并完成港股435亿港元大额配售用于智能化研发与海外扩张。"
+    },
+    "expansion": {
+      "hq": "深圳",
+      "rd_bases": "深圳全球总部、上海/西安/合肥智驾研发中心",
+      "prod_bases": "全国九大核心基地及海外工厂（注：北方主要布局在济南、郑州、西安）",
+      "landed_projects": "比亚迪全球研发中心建设、济南与郑州基地产能爬坡",
+      "recent_expansion": "围绕“天神之眼”大举扩招智驾软件工程师并大幅拉动上游传感器、域控、芯片供应商扩产",
+      "capacity_plans": "海外产能加速落地，国内侧重智能化零部件提质增效",
+      "new_subsidiaries": "各地销售与智驾软件研发分支",
+      "hiring_signals": "持续招聘端到端智驾算法、大模型及汽车软件测试人才",
+      "project_announcements": "2025年2月发布“天神之眼”全民智驾战略"
+    },
+    "investment_research": {
+      "stage": "全球链主智能化全面提速期",
+      "key_resource_needs": "高性价比智驾软件研发人才、北方港口滚装出海物流通道、庞大的二级智驾配套供应链",
+      "expansion_demand": "中：整车基地已在济南/郑州成型，直接招引整车厂概率低，但出海物流（天津港）与智驾生态配套商外溢机会极大",
+      "tianjin_match_score": 79,
+      "tianjin_match_reason": "不盲目争抢整车厂，而是紧盯比亚迪“全民智驾”带火的供应链扩产商（地平线、速腾、禾赛、承泰、伯特利等）及天津港滚装出海业务",
+      "target_project_types": [
+        "比亚迪北方智驾软件测试分中心",
+        "比亚迪智驾供应链核心配套商北方工厂",
+        "天津港新能源整车出海物流协作"
+      ],
+      "entry_points": [
+        "围绕比亚迪“天神之眼”核心供应商清单开展定向“顺藤摸瓜”招商",
+        "联动天津港滚装码头对接华北出海物流"
+      ],
+      "obstacles": [
+        "整车制造重资产已在济南、郑州布局完毕，短期无在津新建整车厂公开计划"
+      ],
+      "verify_questions": [
+        "比亚迪智驾研究院是否考虑依托天津高校资源设立软件测试/数据标注基地？",
+        "其核心智驾供应商（如承泰科技、速腾等）在华北的配套扩产选址进展？"
+      ],
+      "strategy": "定位“围绕比亚迪智驾供应链招商”，重点截留因比亚迪放量而急需扩产的传感器、域控与底盘配套企业落户滨海高新区。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-horizon",
+        "target_name": "地平线",
+        "type": "征程6芯片核心采购方与战略股东",
+        "confirmed": true,
+        "source_url": "https://www.horizon.auto/"
+      },
+      {
+        "target_company_id": "cmp-robosense",
+        "target_name": "速腾聚创",
+        "type": "激光雷达核心客户",
+        "confirmed": true,
+        "source_url": "https://www.robosense.ai/"
+      },
+      {
+        "target_company_id": "cmp-hesai",
+        "target_name": "禾赛科技",
+        "type": "激光雷达量产定点客户",
+        "confirmed": true,
+        "source_url": "https://www.hesaitech.com/"
+      },
+      {
+        "target_company_id": "cmp-chengtech",
+        "target_name": "承泰科技",
+        "type": "毫米波雷达第一大客户（招股书披露）",
+        "confirmed": true,
+        "source_url": "https://www.hkexnews.hk/"
+      },
+      {
+        "target_company_id": "cmp-momenta",
+        "target_name": "Momenta",
+        "type": "合资成立迪派智行合作智驾",
+        "confirmed": true,
+        "source_url": "https://www.bydglobal.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-02-10",
+        "event": "发布“天神之眼”全民智驾战略，推动高阶智驾向10万元级车型普及",
+        "category": "战略发布",
+        "source_url": "https://www.bydglobal.com/"
+      },
+      {
+        "date": "2025-03-04",
+        "event": "完成约435亿港元H股闪电配售，投入研发与海外业务",
+        "category": "资本动作",
+        "source_url": "https://www.hkexnews.hk/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "比亚迪官网",
+        "url": "https://www.bydglobal.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "港交所披露易",
+        "url": "https://www.hkexnews.hk/",
+        "date": "2025-03-04"
+      }
+    ]
+  },
+  {
+    "id": "cmp-xpeng",
+    "name": "小鹏汽车（XPeng Inc.）",
+    "short_name": "小鹏汽车",
+    "former_names": [
+      "广州橙行智动汽车科技有限公司"
+    ],
+    "role": "chain_leader",
+    "website": "https://www.xiaopeng.com/",
+    "founded_year": 2014,
+    "headquarters": "广东省广州市天河区",
+    "registration_place": "开曼群岛（中国总部位于广州）",
+    "leadership": "何小鹏（董事长兼CEO）",
+    "ownership_type": "境外上市民营科技企业",
+    "listing_status": "美股+港股双重主要上市",
+    "stock_code": "NYSE: XPEV / 09868.HK",
+    "track": "AI智能电动汽车 / 端到端智驾 / 飞行汽车",
+    "chain_layer": "downstream",
+    "chain_nodes": [
+      "node-oem",
+      "node-ad-algo"
+    ],
+    "tech_profile": {
+      "core_tech": "XNGP全场景智能辅助驾驶、端到端大模型+鹰眼纯视觉方案、自研图灵AI车规芯片、小鹏汇天分体式飞行汽车",
+      "products": [
+        "小鹏MONA M03/P7+/G6/G9/X9等AI汽车",
+        "图灵AI芯片",
+        "汇天“陆地航母”飞行汽车"
+      ],
+      "tech_route": "端到端AI大模型 + 纯视觉去激光雷达降本 + 自研图灵芯片",
+      "ip_barriers": "国内最早量产上车端到端大模型的车企之一，并向大众汽车集团反向输出电子电气架构（EEA）技术",
+      "competitiveness": "智驾标签鲜明，MONA M03与P7+等爆款推动交付量与毛利率显著回升，且与大众集团深度绑定",
+      "mass_production_status": "多款爆款车型月销持续攀升，AI鹰眼纯视觉智驾全系标配",
+      "competitors": [
+        "特斯拉",
+        "理想汽车",
+        "蔚来",
+        "华为鸿蒙智行"
+      ]
+    },
+    "financials": {
+      "revenue": "公开财报口径随MONA M03/P7+热销大幅回暖（具体最新年报数字以NYSE/HKEX公告为准）",
+      "growth": "2024年底至2025年交付量与技术服务收入（大众合作）显著增长",
+      "profitability": "汽车毛利率持续改善，正加速逼近单季盈利目标",
+      "employees": "约1.4万-1.5万人级（公开年报口径）",
+      "capex": "重点投入AI大模型云端算力、自研图灵芯片与飞行汽车量产工厂",
+      "capacity": "肇庆、广州、武汉三大自建整车生产基地",
+      "customers_orders": "C端个人消费者及大众汽车集团技术授权合作",
+      "manufacturing_bases": "广东肇庆、广州黄埔、湖北武汉",
+      "rd_centers": "广州、上海、北京、深圳、圣地亚哥",
+      "business_model": "智能电动汽车销售 + 向大众等车企输出电子电气架构技术服务",
+      "commercial_stage": "销量回升与AI化转型期",
+      "data_notes": "财务口径以美股/港股上市公司定期报告为准。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "大众汽车集团战略投资",
+          "date": "2023-07-26",
+          "amount": "约7亿美元",
+          "investors": [
+            "大众汽车集团"
+          ],
+          "source_url": "https://ir.xiaopeng.com/"
+        }
+      ],
+      "valuation": "公开美股/港股实时市值（NYSE: XPEV / 09868.HK）",
+      "industrial_capital": "大众汽车集团、阿里巴巴、滴滴等",
+      "gov_fund_participation": "广州开发区国资、武汉经开区国资等",
+      "ipo_progress": "美股与港股双重主要上市公司",
+      "recent_moves": "自研图灵AI芯片流片成功并推进上车，同步布局具身智能人形机器人（Iron）与低空飞行汽车。"
+    },
+    "expansion": {
+      "hq": "广州",
+      "rd_bases": "广州、北京、上海、深圳",
+      "prod_bases": "肇庆、广州、武汉（另有广州飞行汽车智造基地）",
+      "landed_projects": "广州小鹏汇天飞行汽车智造基地、与大众联合开发EEA项目",
+      "recent_expansion": "全面押注AI汽车、人形机器人与低空经济三大物理AI赛道",
+      "capacity_plans": "现有三大整车工厂产能充足，增量资本开支向AI算力与飞行汽车倾斜",
+      "new_subsidiaries": "小鹏汇天、鹏行智能等生态公司",
+      "hiring_signals": "大力招聘端到端大模型、芯片软件、人形机器人与低空适航人才",
+      "project_announcements": "公开宣布与大众汽车扩大电子电气架构合作至燃油及插混平台"
+    },
+    "investment_research": {
+      "stage": "AI生态多元化与销量恢复期",
+      "key_resource_needs": "大规模AI训练算力、低空飞行汽车北方示范应用场景、中汽中心法规标准验证",
+      "expansion_demand": "中：整车产能集中在华南华中，但在低空经济示范（小鹏汇天）与北方算力/检测协同存在切入点",
+      "tianjin_match_score": 73,
+      "tianjin_match_reason": "可围绕天津低空经济应用场景（滨海新区/高新区低空试飞）及国家超算天津中心算力资源开展差异化对接",
+      "target_project_types": [
+        "小鹏汇天北方低空示范运营合作",
+        "AI汽车北方数据/仿真协同项目"
+      ],
+      "entry_points": [
+        "联合天津民航大学及滨海低空经济政策对接小鹏汇天北方示范",
+        "对接其上游德赛西威、保隆科技等核心供应商"
+      ],
+      "obstacles": [
+        "总部与核心整车制造高度集中于广州、武汉"
+      ],
+      "verify_questions": [
+        "小鹏汇天“陆地航母”2026年北方交付及试飞体验基地选址计划？",
+        "云端智驾训练算力是否考虑多元采购京津冀算力集群？"
+      ],
+      "strategy": "以“低空经济+超算算力”差异化主题对接，避免传统整车产能招商内卷。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-desaysv",
+        "target_name": "德赛西威",
+        "type": "智驾域控制器核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.desaysv.com/"
+      },
+      {
+        "target_company_id": "cmp-catl",
+        "target_name": "宁德时代",
+        "type": "动力电池供应商",
+        "confirmed": true,
+        "source_url": "https://www.catl.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-08-27",
+        "event": "宣布自研图灵AI芯片流片成功，面向AI汽车、机器人与飞行汽车",
+        "category": "技术突破",
+        "source_url": "https://www.xiaopeng.com/"
+      },
+      {
+        "date": "2024-11-07",
+        "event": "发布全球首款AI鹰眼纯视觉端到端车型小鹏P7+",
+        "category": "产品发布",
+        "source_url": "https://www.xiaopeng.com/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "小鹏汽车官网",
+        "url": "https://www.xiaopeng.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "小鹏汽车投资者关系",
+        "url": "https://ir.xiaopeng.com/",
+        "date": "2026-03-01"
+      }
+    ]
+  },
+  {
+    "id": "cmp-lixiang",
+    "name": "理想汽车（Li Auto Inc.）",
+    "short_name": "理想汽车",
+    "former_names": [
+      "车和家"
+    ],
+    "role": "chain_leader",
+    "website": "https://www.lixiang.com/",
+    "founded_year": 2015,
+    "headquarters": "北京市顺义区",
+    "registration_place": "开曼群岛（中国总部位于北京）",
+    "leadership": "李想（董事长兼CEO）",
+    "ownership_type": "境外上市民营科技企业",
+    "listing_status": "美股+港股双重主要上市",
+    "stock_code": "NASDAQ: LI / 02015.HK",
+    "track": "智能电动整车 / 端到端+VLM/VLA智驾",
+    "chain_layer": "downstream",
+    "chain_nodes": [
+      "node-oem",
+      "node-ad-algo"
+    ],
+    "tech_profile": {
+      "core_tech": "端到端（E2E）+ VLM视觉语言模型双系统智驾并向VLA演进、自研星环车用操作系统（已开源）、Mind GPT多模态座舱大模型",
+      "products": [
+        "理想L6/L7/L8/L9增程SUV",
+        "理想MEGA及纯电SUV系列",
+        "星环OS（Halo OS）"
+      ],
+      "tech_route": "激光雷达+视觉融合 + 端到端/VLA大模型 + 开源自研车用OS",
+      "ip_barriers": "国内率先实现连续年度盈利的新势力车企，自研星环OS打破车用基础软件国外垄断并实现开源",
+      "competitiveness": "2024年交付量突破50万辆，现金储备充裕（超千亿元级），AI研发投入坚定",
+      "mass_production_status": "全系AD Max车型已大规模推送“车位到车位”端到端智驾",
+      "competitors": [
+        "华为鸿蒙智行（问界）",
+        "特斯拉",
+        "小鹏汽车",
+        "蔚来"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年营收超1440亿元人民币（公开年报口径），连续实现年度盈利",
+      "growth": "2024年交付量突破50万辆，保持新势力领先地位",
+      "profitability": "已实现稳定年度盈利，现金储备超千亿元人民币级别",
+      "employees": "超3万人（公开年报口径）",
+      "capex": "重金投入纯电超充网络建设、AI大模型算力集群与自研芯片/OS",
+      "capacity": "常州制造基地与北京顺义绿色智能制造基地",
+      "customers_orders": "中高端家庭乘用车C端消费者",
+      "manufacturing_bases": "江苏常州、北京顺义",
+      "rd_centers": "北京、上海",
+      "business_model": "智能电动乘用车销售 + 金融/售后与能源补能服务",
+      "commercial_stage": "规模盈利与AI战略深化期",
+      "data_notes": "财务数据引自理想汽车2024年年度报告公开披露口径。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "港股双重主要上市",
+          "date": "2021-08-12",
+          "amount": "约118亿港元",
+          "investors": [
+            "港股机构与公众投资者"
+          ],
+          "source_url": "https://ir.lixiang.com/"
+        }
+      ],
+      "valuation": "公开美股/港股实时市值（NASDAQ: LI / 02015.HK）",
+      "industrial_capital": "美团（重要战略股东）",
+      "gov_fund_participation": "常州武进国资、北京顺义国资等早期/基地支持",
+      "ipo_progress": "美股与港股双重主要上市公司",
+      "recent_moves": "2025年宣布开源自研汽车操作系统“星环OS”，加速向AI科技企业转型并推进纯电车型矩阵。"
+    },
+    "expansion": {
+      "hq": "北京顺义",
+      "rd_bases": "北京、上海",
+      "prod_bases": "常州基地、北京顺义基地",
+      "landed_projects": "北京顺义纯电基地、全国超充站网络（已超2000座级别）",
+      "recent_expansion": "开源星环OS吸引产业链软件与芯片适配生态；北京顺义基地带动京津冀零部件近地配套需求",
+      "capacity_plans": "北京基地支撑纯电系列爬坡，同步扩建超充网络",
+      "new_subsidiaries": "多地销售服务与超充能源子公司",
+      "hiring_signals": "持续招聘VLA大模型、车用操作系统开源生态及车规半导体研发人员",
+      "project_announcements": "2025年正式宣布开源自研汽车操作系统星环OS"
+    },
+    "investment_research": {
+      "stage": "现金充裕的AI化转型与京津冀供应链外溢期",
+      "key_resource_needs": "京津冀（北京顺义基地周边）核心智能化零部件近地配套、车用开源OS生态合作、信创算力",
+      "expansion_demand": "中高：北京顺义工厂距天津滨海高新区约1.5小时车程，其一级/二级智能化供应商具备强北方就近建厂需求",
+      "tianjin_match_score": 84,
+      "tianjin_match_reason": "依托理想北京顺义工厂的京津冀区位辐射，及滨海高新区麒麟/信创OS生态与理想星环OS的技术共鸣",
+      "target_project_types": [
+        "理想星环OS生态合作伙伴（车规芯片/中间件）",
+        "服务北京顺义基地的传感器/域控/底盘配套分厂"
+      ],
+      "entry_points": [
+        "围绕理想星环OS开源生态举办高新区车用基础软件对接会",
+        "定向招引理想供应链核心配套商在滨海设厂服务北京基地"
+      ],
+      "obstacles": [
+        "整车研发与制造已锁定北京顺义与江苏常州"
+      ],
+      "verify_questions": [
+        "理想北京顺义基地纯电车型上量后，哪些智能化零部件存在京津冀本地化配套缺口？",
+        "星环OS生态是否愿与天津中汽中心及高新区信创软件企业共建适配中心？"
+      ],
+      "strategy": "紧扣“服务理想北京顺义基地配套圈+星环OS基础软件生态”两条线精准招商。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-hesai",
+        "target_name": "禾赛科技",
+        "type": "激光雷达独家/核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.hesaitech.com/"
+      },
+      {
+        "target_company_id": "cmp-horizon",
+        "target_name": "地平线",
+        "type": "AD Pro智驾芯片核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.horizon.auto/"
+      },
+      {
+        "target_company_id": "cmp-desaysv",
+        "target_name": "德赛西威",
+        "type": "智驾域控制器核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.desaysv.com/"
+      },
+      {
+        "target_company_id": "cmp-catl",
+        "target_name": "宁德时代",
+        "type": "5C超充电池核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.catl.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-10-23",
+        "event": "全量推送端到端+VLM双系统高阶智驾，开启车位到车位体验",
+        "category": "技术落地",
+        "source_url": "https://www.lixiang.com/"
+      },
+      {
+        "date": "2025-03-27",
+        "event": "宣布正式开源自研整车操作系统“星环OS”（Halo OS）",
+        "category": "生态开源",
+        "source_url": "https://www.lixiang.com/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "理想汽车官网",
+        "url": "https://www.lixiang.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "理想汽车投资者关系",
+        "url": "https://ir.lixiang.com/",
+        "date": "2026-03-01"
+      }
+    ]
+  },
+  {
+    "id": "cmp-catl",
+    "name": "宁德时代新能源科技股份有限公司",
+    "short_name": "宁德时代",
+    "former_names": [],
+    "role": "chain_leader",
+    "website": "https://www.catl.com/",
+    "founded_year": 2011,
+    "headquarters": "福建省宁德市",
+    "registration_place": "福建省宁德市",
+    "leadership": "曾毓群（董事长兼CEO）",
+    "ownership_type": "民营上市公司",
+    "listing_status": "A股上市（推进港股二次上市）",
+    "stock_code": "300750.SZ",
+    "track": "动力电池 / 滑板底盘（磐石底盘） / 换电生态",
+    "chain_layer": "upstream",
+    "chain_nodes": [
+      "node-battery",
+      "node-power-semi"
+    ],
+    "tech_profile": {
+      "core_tech": "神行超充电池、麒麟电池、骁遥超级增混电池、磐石一体化智能滑板底盘（CIIC）、巧克力换电生态",
+      "products": [
+        "动力电池系统",
+        "储能电池系统",
+        "磐石智能滑板底盘",
+        "巧克力换电块与换电站"
+      ],
+      "tech_route": "高安全超充电池 + 上下车体解耦智能滑板底盘 + 标准化换电网络",
+      "ip_barriers": "全球动力电池市占率连续多年稳居第一（超37%），研发投入与专利规模全球领先",
+      "competitiveness": "不仅掌控电池绝对话语权，更通过磐石滑板底盘切入智能电动汽车线控底盘架构，并投资布局地平线、嬴彻等智驾生态",
+      "mass_production_status": "全球超大规模量产，巧克力换电网络在全国加速铺开",
+      "competitors": [
+        "比亚迪弗迪电池",
+        "中创新航",
+        "亿纬锂能",
+        "国轩高科"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年营收超3600亿元人民币，归母净利润超500亿元人民币（公开年报口径）",
+      "growth": "盈利能力极强，储能与海外业务占比持续提升",
+      "profitability": "净利率与现金流表现位居全球新能源产业链顶端",
+      "employees": "超11万人（公开年报口径）",
+      "capex": "重点投向海外匈牙利/西班牙工厂、国内北京/洛阳等新基地及换电网络",
+      "capacity": "宁德、溧阳、宜宾、上海、北京（合资）、洛阳、济宁及海外德国/匈牙利等十余大基地",
+      "customers_orders": "覆盖特斯拉、宝马、奔驰、大众、理想、蔚来、小米、问界、一汽、吉利等全球主流车企",
+      "manufacturing_bases": "宁德、宜宾、溧阳、北京（与北汽/小米合资）、济宁、洛阳等",
+      "rd_centers": "宁德、上海、香港、厦门、德国慕尼黑",
+      "business_model": "电池制造销售 + 滑板底盘联合开发 + 换电网络运营 + 技术授权（LRS）",
+      "commercial_stage": "全球霸主与生态延伸期",
+      "data_notes": "财务数据引自宁德时代2024年年度报告公开披露口径。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "港股二次上市筹备",
+          "date": "2025-02-11",
+          "amount": "已向港交所递交H股上市申请（募资用于海外产能）",
+          "investors": [
+            "港股机构与公众投资者"
+          ],
+          "source_url": "https://www.hkexnews.hk/"
+        }
+      ],
+      "valuation": "公开A股实时市值（300750.SZ）",
+      "industrial_capital": "民营控股上市公司，旗下溥泉资本/晨道资本广泛投资智驾产业链",
+      "gov_fund_participation": "多地基地与地方国资平台合资共建",
+      "ipo_progress": "A股龙头上市公司，推进H股上市",
+      "recent_moves": "推出“磐石底盘”与“巧克力换电生态”，与北汽/小米合资北京时代电池基地并加快全国换电站铺设。"
+    },
+    "expansion": {
+      "hq": "宁德",
+      "rd_bases": "宁德、上海、香港",
+      "prod_bases": "北京时代（京津冀基地）、济宁、洛阳、宜宾、海外工厂等",
+      "landed_projects": "北京时代动力电池工厂（服务小米/北汽等）、全国巧克力换电城市网络",
+      "recent_expansion": "全国百城推进巧克力换电站布局及电动重卡底盘换电网络（骐骥换电），高度契合天津港及京津塘干线重卡场景",
+      "capacity_plans": "海外工厂扩产与国内换电基础设施大举建设",
+      "new_subsidiaries": "时代电服（换电）、时代智能（滑板底盘）等",
+      "hiring_signals": "招聘换电网络拓展、滑板底盘线控工程及重卡换电运营人员",
+      "project_announcements": "公开宣布2025—2026年大规模新建巧克力换电站及重卡换电干线"
+    },
+    "investment_research": {
+      "stage": "从电池制造向“换电网络+滑板底盘”生态扩张期",
+      "key_resource_needs": "港口与高速干线重卡换电站土地与电网指标、智能滑板底盘测试认证（中汽中心）、本地新能源车队场景",
+      "expansion_demand": "高：天津港是全国最大的电动/无人重卡集聚港口之一，时代电服/骐骥换电在京津塘干线落地需求明确",
+      "tianjin_match_score": 85,
+      "tianjin_match_reason": "天津港+京津塘高速重卡换电场景与中汽中心底盘/电池安全认证是切入宁德时代生态的最佳抓手",
+      "target_project_types": [
+        "骐骥重卡换电与巧克力换电京津区域运营中心",
+        "时代智能滑板底盘北方测试合作",
+        "宁德时代生态投资企业导入"
+      ],
+      "entry_points": [
+        "联合天津港与高新区电网资源对接时代电服/骐骥换电",
+        "对接宁德时代旗下产业基金（溥泉资本）导入被投智驾企业"
+      ],
+      "obstacles": [
+        "京津冀动力电池制造基地已落户北京亦庄（北京时代），电池电芯厂短期难再落天津"
+      ],
+      "verify_questions": [
+        "骐骥重卡换电在京津塘高速与天津港的站网加密计划及区域结算主体选址？",
+        "宁德时代旗下产业基金被投的智驾/底盘企业中，哪些有华北建厂需求？"
+      ],
+      "strategy": "放弃不切实际的电芯厂争夺，主攻“重卡/乘用车换电区域运营主体+溥泉资本被投项目协同导入”。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-inceptio",
+        "target_name": "嬴彻科技",
+        "type": "战略投资方与电动重卡电池合作",
+        "confirmed": true,
+        "source_url": "https://www.catl.com/"
+      },
+      {
+        "target_company_id": "cmp-horizon",
+        "target_name": "地平线",
+        "type": "早期产业投资方",
+        "confirmed": true,
+        "source_url": "https://www.horizon.auto/"
+      },
+      {
+        "target_company_id": "cmp-catarc",
+        "target_name": "中汽中心",
+        "type": "动力电池安全检测与标准合作",
+        "confirmed": true,
+        "source_url": "https://www.catarc.ac.cn/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-12-18",
+        "event": "发布巧克力换电生态战略，计划在全国加速建设换电站网络",
+        "category": "战略发布",
+        "source_url": "https://www.catl.com/"
+      },
+      {
+        "date": "2024-12-24",
+        "event": "时代智能发布宁德时代“磐石底盘”高安全一体化滑板底盘",
+        "category": "产品发布",
+        "source_url": "https://www.catl.com/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "宁德时代官网",
+        "url": "https://www.catl.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "深交所信息披露",
+        "url": "https://www.szse.cn/",
+        "date": "2025-03-15"
+      }
+    ]
+  },
+  {
+    "id": "cmp-neolix",
+    "name": "新石器慧通（北京）科技有限公司（新石器无人车）",
+    "short_name": "新石器无人车",
+    "former_names": [],
+    "role": "chain_leader",
+    "website": "https://www.neolix.cn/",
+    "founded_year": 2018,
+    "headquarters": "北京市经开区（亦庄）",
+    "registration_place": "北京市",
+    "leadership": "余恩源（创始人兼CEO）",
+    "ownership_type": "民营高成长独角兽企业",
+    "listing_status": "未上市（已完成多轮大额融资）",
+    "stock_code": "无",
+    "track": "L4级无人城配物流车（RoboVan）",
+    "chain_layer": "downstream",
+    "chain_nodes": [
+      "node-robovan",
+      "node-ad-algo"
+    ],
+    "tech_profile": {
+      "core_tech": "L4级公开道路无人物流车整车正向研发、4D One Model视觉融合算法、车规级滑板底盘与云端智能调度系统",
+      "products": [
+        "新石器X3/X6/X12系列L4级无人配送车"
+      ],
+      "tech_route": "低成本激光雷达+多目视觉融合 + 车规级无驾驶室整车制造",
+      "ip_barriers": "国内最早建立L4无人车专用智能制造工厂的企业之一，已在全国数百城市及海外多国获得路权",
+      "competitiveness": "在顺丰、京东、中通、圆通、申通、韵达、中国邮政等快递巨头中实现大规模复购，车队规模向数万台迈进",
+      "mass_production_status": "已实现万台级规模量产交付",
+      "competitors": [
+        "九识智能",
+        "白犀牛",
+        "菜鸟（已与九识合并）"
+      ]
+    },
+    "financials": {
+      "revenue": "公开报道称2025—2026年营收实现数倍增长（具体审计数字未公开，标为未知）",
+      "growth": "交付量与营收呈几何级爆发增长",
+      "profitability": "未知（单车毛利持续改善，处于高速扩张期）",
+      "employees": "未知（公开报道为数百至千人级）",
+      "capex": "重金投入新产线扩产、自动驾驶大模型研发及海外市场拓展",
+      "capacity": "盐城智造工厂具备万台级年产能，正持续扩充产能",
+      "customers_orders": "中国邮政、顺丰、三通一达、商超冷链及中东/日韩/欧洲海外客户",
+      "manufacturing_bases": "江苏盐城智造基地",
+      "rd_centers": "北京亦庄、上海等",
+      "business_model": "无人车整车销售 + 自动驾驶软件服务订阅（FSD） + 运力合作",
+      "commercial_stage": "规模量产与全国/全球高速扩张期",
+      "data_notes": "非上市公司，未公开审计财报数字均标为未知。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "D轮/E轮系列大额融资",
+          "date": "2025-12-01",
+          "amount": "累计融资金额突破百亿元人民币（含国家AI产业基金、博裕、阿里等）",
+          "investors": [
+            "国家人工智能产业投资基金",
+            "博裕投资",
+            "阿里巴巴",
+            "广汽资本"
+          ],
+          "source_url": "https://www.neolix.cn/"
+        },
+        {
+          "round": "C+轮融资",
+          "date": "2024-02-28",
+          "amount": "6亿元（后扩展至10亿元级）人民币",
+          "investors": [
+            "中金汇融",
+            "前海方舟",
+            "中金启阳",
+            "亦庄国投"
+          ],
+          "source_url": "https://www.neolix.cn/"
+        }
+      ],
+      "valuation": "百亿级人民币独角兽（具体最新投后估值未官方公告，标为未知）",
+      "industrial_capital": "阿里巴巴、广汽资本、理想汽车（早期投资方）",
+      "gov_fund_participation": "国家人工智能产业投资基金、亦庄国投、盐城地方国资等",
+      "ipo_progress": "未公开正式递表时间",
+      "recent_moves": "2025—2026年连续完成超大规模融资，加速全国快递网点铺货及阿联酋、韩国、欧洲出海。"
+    },
+    "expansion": {
+      "hq": "北京亦庄",
+      "rd_bases": "北京亦庄",
+      "prod_bases": "江苏盐城（华东基地）",
+      "landed_projects": "北京亦庄总部、盐城智造基地、全国超百城路权落地、阿联酋/韩国海外签约",
+      "recent_expansion": "产能与华北交付需求激增，华北地区尚无大型整车装配/维保交付中心（目前高度依赖江苏盐城发运）",
+      "capacity_plans": "向数万台级年交付能力快速爬坡",
+      "new_subsidiaries": "在全国多省市设立销售运营与维保服务子公司",
+      "hiring_signals": "大规模招聘区域市场开拓、车队运营交付、端到端算法及整车供应链工程师",
+      "project_announcements": "公开宣布获阿联酋中东首张RoboVan牌照及国内快递行业万台级订单"
+    },
+    "investment_research": {
+      "stage": "百亿融资后的产能与区域网络爆发扩张期（顶级招商窗口！）",
+      "key_resource_needs": "华北整车装配/改装与交付中心、京津冀路权批量开放、快递枢纽应用场景、港口出口物流",
+      "expansion_demand": "极高：总部在北京亦庄、工厂在江苏盐城，急需在京津走廊建立华北装配交付与天津港出海枢纽",
+      "tianjin_match_score": 96,
+      "tianjin_match_reason": "距北京亦庄总部仅1小时车程+天津港出海便利+天津2026年立法全面放开路权+高新区完善制造/软件载体，完美匹配其华北扩产与出海需求",
+      "target_project_types": [
+        "新石器华北总装/改装与交付中心",
+        "京津冀无人配送区域运营总部",
+        "天津港海外整车出口集散基地"
+      ],
+      "entry_points": [
+        "联合天津快递邮政体系与高新区提供首批数百台级示范路权与场景订单",
+        "提供海洋科技园标准厂房及滨海产业基金跟投对接"
+      ],
+      "obstacles": [
+        "盐城已有成熟工厂，需以物流运费节约+出海港口优势+京津路权订单打动管理层设北方分厂"
+      ],
+      "verify_questions": [
+        "2026年华北订单放量后，从盐城发运的物流成本与交付周期痛点有多大？",
+        "出口中东/日韩/欧洲的整车是否可依托天津港设立北方出海装配交付中心？"
+      ],
+      "strategy": "列为滨海高新区2026年S级头号靶向招商项目，由管委会领导带队赴北京亦庄精准拜访，端出“京津冀路权包+海洋园厂房+天津港出海通道”定制方案。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-hesai",
+        "target_name": "禾赛科技",
+        "type": "激光雷达核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.hesaitech.com/"
+      },
+      {
+        "target_company_id": "cmp-robosense",
+        "target_name": "速腾聚创",
+        "type": "激光雷达供应商",
+        "confirmed": true,
+        "source_url": "https://www.robosense.ai/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-02-28",
+        "event": "完成C+轮大额融资，加速L4无人车规模化商业落地",
+        "category": "融资事件",
+        "source_url": "https://www.neolix.cn/"
+      },
+      {
+        "date": "2025-12-01",
+        "event": "完成D/E轮系列超大规模融资，引入国家AI产业基金等重量级股东，车队冲刺数万台级",
+        "category": "融资事件",
+        "source_url": "https://www.neolix.cn/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "新石器无人车官网",
+        "url": "https://www.neolix.cn/",
+        "date": "2026-03-01"
+      }
+    ]
+  },
+  {
+    "id": "cmp-zelos",
+    "name": "九识（苏州）智能科技有限公司",
+    "short_name": "九识智能",
+    "former_names": [],
+    "role": "chain_leader",
+    "website": "https://www.zelostech.com.cn/",
+    "founded_year": 2021,
+    "headquarters": "江苏省苏州市工业园区",
+    "registration_place": "江苏省苏州市",
+    "leadership": "孔旗（创始人兼CEO）",
+    "ownership_type": "民营独角兽企业",
+    "listing_status": "未上市（百亿估值独角兽）",
+    "stock_code": "无",
+    "track": "L4级城配无人物流车（RoboVan）",
+    "chain_layer": "downstream",
+    "chain_nodes": [
+      "node-robovan",
+      "node-ad-algo"
+    ],
+    "tech_profile": {
+      "core_tech": "L4级全栈自研无人物流驾驶系统、全场景公开道路无图感知规控、多车型标准化货厢与车队云控",
+      "products": [
+        "Z5/Z8/Z10系列L4级智能城配车",
+        "菜鸟双品牌无人车产品线"
+      ],
+      "tech_route": "纯L4无驾驶室城配车 + FSD订阅模式极致降本",
+      "ip_barriers": "率先跑通“买车+FSD低月费”商业闭环，2026年初与菜鸟无人车战略合并后形成超2万台级行业第一大车队",
+      "competitiveness": "2025年中国邮政超7000台集采斩获最大份额，与菜鸟合并后资本与生态壁垒极大增强",
+      "mass_production_status": "超2万台级规模量产与全国百城交付",
+      "competitors": [
+        "新石器无人车",
+        "白犀牛"
+      ]
+    },
+    "financials": {
+      "revenue": "未知（非上市公司，未披露审计营收）",
+      "growth": "2025—2026年订单与车队规模爆发式增长",
+      "profitability": "未知",
+      "employees": "未知",
+      "capex": "投入产能扩张、全国服务网点建设及海外市场拓展",
+      "capacity": "具备万台级以上交付能力（含合并后供应链体系）",
+      "customers_orders": "中国邮政、通达系快递、菜鸟体系、生鲜商超、工业园区物流及新加坡/中东/日韩客户",
+      "manufacturing_bases": "长三角为主（苏州周边及合作制造基地）",
+      "rd_centers": "苏州、北京、上海、杭州",
+      "business_model": "整车销售 + FSD软件订阅费 + 运力解决方案",
+      "commercial_stage": "行业龙头整合与规模爆发期",
+      "data_notes": "非上市公司，未公开财务数据严格标注为未知。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "新一轮战略融资",
+          "date": "2026-01-15",
+          "amount": "超3亿美元",
+          "investors": [
+            "头部财务及产业投资机构"
+          ],
+          "source_url": "https://www.zelostech.com.cn/"
+        },
+        {
+          "round": "B4轮融资",
+          "date": "2025-10-15",
+          "amount": "1亿美元（B轮累计达4亿美元）",
+          "investors": [
+            "蚂蚁集团领投",
+            "蓝湖资本等老股东"
+          ],
+          "source_url": "https://www.zelostech.com.cn/"
+        }
+      ],
+      "valuation": "突破100亿元人民币（2026年初公开报道口径）",
+      "industrial_capital": "蚂蚁集团、阿里/菜鸟生态（2026年初与菜鸟无人车战略合并）",
+      "gov_fund_participation": "苏州工业园区等地方国资基金",
+      "ipo_progress": "未公开正式IPO时间表",
+      "recent_moves": "2026年初完成超3亿美元融资并官宣与菜鸟无人车战略合并，采用双品牌运营，估值破百亿。"
+    },
+    "expansion": {
+      "hq": "苏州",
+      "rd_bases": "苏州、杭州、北京",
+      "prod_bases": "长三角地区",
+      "landed_projects": "苏州总部、全国200余城运营落地、新加坡/阿联酋等海外10余国布局",
+      "recent_expansion": "合并菜鸟无人车并中标中国邮政大单后，正加速在全国各大区建立区域交付、售后维保与组装中心",
+      "capacity_plans": "支撑数万台车队持续扩张",
+      "new_subsidiaries": "在全国多地设立区域运营和交付子公司",
+      "hiring_signals": "大规模招聘华北大区政府事务（路权）、大客户交付与售后运维团队",
+      "project_announcements": "公开披露中标中国邮政大单及与菜鸟无人车战略合并"
+    },
+    "investment_research": {
+      "stage": "合并整合后的全国大区网络抢滩期（顶级招商窗口！）",
+      "key_resource_needs": "北方区域总部与装配交付中心、京津冀城市路权、电商保税仓与快递分拨中心场景",
+      "expansion_demand": "极高：总部与产线集中在长三角，面对京津冀及东北庞大邮政/快递/菜鸟仓配订单，急需华北区域基地",
+      "tianjin_match_score": 94,
+      "tianjin_match_reason": "天津武清/滨海是华北最大电商与菜鸟仓配枢纽之一，叠加2026年天津智能网联条例生效，对九识+菜鸟双品牌吸引力极强",
+      "target_project_types": [
+        "九识智能华北运营与结算总部",
+        "京津冀无人车交付维保与装配基地"
+      ],
+      "entry_points": [
+        "联合天津邮政、菜鸟天津保税仓及高新区路权政策切入",
+        "提供华苑研发办公+海洋园交付维保空间"
+      ],
+      "obstacles": [
+        "需与新石器在本地场景资源分配上做好差异化统筹，避免恶性内耗"
+      ],
+      "verify_questions": [
+        "与菜鸟无人车合并后，华北（京津冀）区域总部与交付中心是否已定址？",
+        "天津电商仓配与邮政网点集采能否作为落地前置条件？"
+      ],
+      "strategy": "与新石器同步对接、择优或错位落地，突出天津华北电商仓配枢纽+2026年地方立法优势，力争拿下华北区域总部。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-hesai",
+        "target_name": "禾赛科技",
+        "type": "激光雷达供应商",
+        "confirmed": true,
+        "source_url": "https://www.hesaitech.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-10-15",
+        "event": "完成由蚂蚁集团领投的1亿美元B4轮融资，B轮累计融资4亿美元",
+        "category": "融资事件",
+        "source_url": "https://www.zelostech.com.cn/"
+      },
+      {
+        "date": "2026-01-15",
+        "event": "完成超3亿美元新一轮融资估值破百亿，并与菜鸟无人车业务战略合并",
+        "category": "融资并购",
+        "source_url": "https://www.zelostech.com.cn/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "九识智能官网",
+        "url": "https://www.zelostech.com.cn/",
+        "date": "2026-03-01"
+      }
+    ]
+  },
+  {
+    "id": "cmp-trunk",
+    "name": "北京主线科技有限公司",
+    "short_name": "主线科技",
+    "former_names": [],
+    "role": "chain_leader",
+    "website": "https://www.trunk.tech/",
+    "founded_year": 2017,
+    "headquarters": "北京市顺义区 / 天津市深度布局",
+    "registration_place": "北京市",
+    "leadership": "张天雷（创始人兼CEO）",
+    "ownership_type": "民营科技企业（冲击港股18C）",
+    "listing_status": "IPO申报中（港交所18C章）",
+    "stock_code": "拟港股上市",
+    "track": "L4级自动驾驶重卡（智慧港口+高速干线）",
+    "chain_layer": "downstream",
+    "chain_nodes": [
+      "node-robotruck",
+      "node-ad-algo"
+    ],
+    "tech_profile": {
+      "core_tech": "AiTrucker全栈L4级商用车自动驾驶系统、Trunk Port智慧港口无人集卡集群调度、Trunk Pilot高速干线无人重卡编队",
+      "products": [
+        "ART人工/无人智能水平运输机器人（港口）",
+        "L4级自动驾驶干线重卡",
+        "Trunk GO智慧物流运力服务"
+      ],
+      "tech_route": "激光雷达+毫米波+视觉多传感器融合 + 车路云协同",
+      "ip_barriers": "国内首个在天津港C段实现全无人集卡（无安全员）24小时商业化常态运营的企业",
+      "competitiveness": "港口自动驾驶市占率领先，并率先跑通天津港至北京马驹桥（京津塘高速）跨省干线物流商业化",
+      "mass_production_status": "已交付数百台级智能重卡/无人集卡，覆盖天津港、宁波舟山港、合肥港及多条高速干线",
+      "competitors": [
+        "嬴彻科技",
+        "小马智卡",
+        "西井科技",
+        "经纬恒润（港口板块）"
+      ]
+    },
+    "financials": {
+      "revenue": "港股招股书披露营收持续增长且公路物流占比快速提升（具体审计数字以港交所招股书为准）",
+      "growth": "从封闭港口向开放高速干线扩张，营收结构加速优化",
+      "profitability": "尚未盈利，处于冲刺港股18C上市阶段",
+      "employees": "数百人级（招股书口径）",
+      "capex": "投入干线无人重卡算法研发、海外港口拓展与车队部署",
+      "capacity": "与一汽解放、中国重汽、徐工、三一等重卡主机厂深度联合制造",
+      "customers_orders": "天津港集团、宁波舟山港、招商港口、中储智运、德邦等",
+      "manufacturing_bases": "合作重卡主机厂前装制造（天津、徐州、长春等）",
+      "rd_centers": "北京、天津、上海",
+      "business_model": "自动驾驶重卡硬件与系统销售 + 干线运力运营服务（TaaS）",
+      "commercial_stage": "港口成熟商业化 + 干线放量期",
+      "data_notes": "经营与估值信息参考公开融资公告及港交所18C递表披露。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "战略融资",
+          "date": "2025-09-15",
+          "amount": "数亿元人民币",
+          "investors": [
+            "北京顺义高精尖产业基金",
+            "国投创益",
+            "徐州产发"
+          ],
+          "source_url": "https://www.trunk.tech/"
+        }
+      ],
+      "valuation": "约38.6亿元人民币（2025年9月公开报道投后估值）",
+      "industrial_capital": "博世、蔚来资本、讯飞创投、普洛斯隐山资本、越秀产业基金、钟鼎资本",
+      "gov_fund_participation": "北京顺义基金、国投创益、徐州产发等",
+      "ipo_progress": "已于2025年底至2026年中向港交所递交18C主板上市申请",
+      "recent_moves": "冲刺港股18C上市，同时加入阿联酋NextGen FDI拓展中东、东南亚与南美智慧港口市场。"
+    },
+    "expansion": {
+      "hq": "北京顺义",
+      "rd_bases": "北京、天津",
+      "prod_bases": "合作重卡厂制造",
+      "landed_projects": "天津港全球首个智慧零碳码头全无人集卡集群、京津塘高速自动驾驶货运示范",
+      "recent_expansion": "上市前夕及上市后将大幅扩充高速干线运力与海外港口交付团队",
+      "capacity_plans": "推进千台级智能重卡交付目标",
+      "new_subsidiaries": "在天津、徐州、上海、阿联酋等地设有分支机构",
+      "hiring_signals": "招聘干线重卡规控算法、车规硬件工程及海外交付项目经理",
+      "project_announcements": "公开递交港交所主板上市申请并披露天津港及京津塘高速示范成果"
+    },
+    "investment_research": {
+      "stage": "拟港股上市前夕的本土深耕与干线扩张期",
+      "key_resource_needs": "港股上市后募投项目落地载体、京津塘高速干线物流扩容支持、地方产业基金基石/战略协同",
+      "expansion_demand": "极高：天津是主线科技起家与最核心标杆市场，上市募资后极有动力在天津滨海升级区域研发与结算总部",
+      "tianjin_match_score": 95,
+      "tianjin_match_reason": "本土标杆基础最深厚（天津港+京津塘高速），抢在港股上市募投落地前锁定其在滨海高新区设立研发/干线运营总部胜算极大",
+      "target_project_types": [
+        "主线科技上市募投研发中心（高新区）",
+        "京津冀自动驾驶干线运力结算总部"
+      ],
+      "entry_points": [
+        "联合天津港集团与滨海高新区开展存量企业升级服务",
+        "探讨海河/滨海产业基金参与其港股基石或募投项目子基金合作"
+      ],
+      "obstacles": [
+        "北京顺义与江苏徐州均已给予基金投资支持，存在总部与募投项目归属竞争"
+      ],
+      "verify_questions": [
+        "港股IPO募投项目中，研发中心与干线运营总部计划落户哪个区域？",
+        "滨海高新区如何在办公研发载体、算力及基金端提供更具竞争力的升级方案？"
+      ],
+      "strategy": "作为“本土育强+总部回引”重点对象，抢抓港股IPO关键窗口，争取将主线科技软件研发与干线物流结算中心落地滨海高新区。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-iflytek",
+        "target_name": "科大讯飞",
+        "type": "早期生态投资方（讯飞创投）",
+        "confirmed": true,
+        "source_url": "https://www.trunk.tech/"
+      },
+      {
+        "target_company_id": "cmp-hesai",
+        "target_name": "禾赛科技",
+        "type": "激光雷达供应商",
+        "confirmed": true,
+        "source_url": "https://www.hesaitech.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-09-15",
+        "event": "完成数亿元战略融资，投后估值约38.6亿元人民币",
+        "category": "融资事件",
+        "source_url": "https://www.trunk.tech/"
+      },
+      {
+        "date": "2025-12-20",
+        "event": "向香港联交所递交18C章主板上市申请，冲击商用车智驾第一股",
+        "category": "资本上市",
+        "source_url": "https://www.hkexnews.hk/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "主线科技官网",
+        "url": "https://www.trunk.tech/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "港交所披露易",
+        "url": "https://www.hkexnews.hk/",
+        "date": "2026-03-01"
+      }
+    ]
+  },
+  {
+    "id": "cmp-inceptio",
+    "name": "嬴彻科技（Inceptio Technology）",
+    "short_name": "嬴彻科技",
+    "former_names": [
+      "上海嬴彻科技有限公司"
+    ],
+    "role": "chain_leader",
+    "website": "https://www.inceptio.ai/",
+    "founded_year": 2018,
+    "headquarters": "上海市杨浦区",
+    "registration_place": "开曼群岛（中国总部位于上海）",
+    "leadership": "马喆人（创始人兼CEO）",
+    "ownership_type": "外商投资民营独角兽企业",
+    "listing_status": "未上市（筹备赴美IPO传闻阶段）",
+    "stock_code": "无",
+    "track": "干线物流自动驾驶重卡（L3/L4）",
+    "chain_layer": "downstream",
+    "chain_nodes": [
+      "node-robotruck",
+      "node-ad-algo"
+    ],
+    "tech_profile": {
+      "core_tech": "“轩辕”自动驾驶系统（全栈自研感知/规划/控制算法+超长距感知+重卡节油控制）、车规级前装量产重卡NOA",
+      "products": [
+        "搭载轩辕系统的东风/中国重汽前装量产智能重卡"
+      ],
+      "tech_route": "量产驱动的渐进式L3->L4干线重卡路线",
+      "ip_barriers": "国内前装量产智能重卡商业运营里程遥遥领先（突破数亿公里级别），积累了海量真实干线货运长尾数据",
+      "competitiveness": "深度绑定东风商用车、中国重汽及申通、中通、韵达、百威等大型物流货主，商业化验证扎实",
+      "mass_production_status": "前装量产智能重卡已交付数千台规模并常态化跑干线",
+      "competitors": [
+        "主线科技",
+        "小马智卡",
+        "卡尔动力"
+      ]
+    },
+    "financials": {
+      "revenue": "未知（非上市公司，未公开审计财报）",
+      "growth": "智能重卡前装交付与软件订阅规模稳步扩大",
+      "profitability": "未知",
+      "employees": "未知",
+      "capex": "持续投入L4端到端重卡算法与海外市场探索",
+      "capacity": "与东风商用车、中国重汽联合前装量产",
+      "customers_orders": "申通、中通、韵达、德邦、百威、雀巢等大型快递与快消货主",
+      "manufacturing_bases": "合作主机厂（十堰东风、济南中国重汽）",
+      "rd_centers": "上海、北京、硅谷",
+      "business_model": "自动驾驶软硬件套件销售 + 按里程/周期订阅服务",
+      "commercial_stage": "前装规模商用与IPO筹备期",
+      "data_notes": "非上市公司，财务指标均标为未知。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "早期至B+轮累计融资",
+          "date": "2022-02-28",
+          "amount": "累计超6.8亿美元",
+          "investors": [
+            "宁德时代",
+            "美团战投",
+            "红杉中国",
+            "蔚来资本",
+            "京东物流",
+            "普洛斯"
+          ],
+          "source_url": "https://www.inceptio.ai/"
+        }
+      ],
+      "valuation": "未知（2025年市场传闻筹备赴美IPO募资1-2亿美元，尚未官宣定价）",
+      "industrial_capital": "宁德时代、美团、京东物流、普洛斯、东风、中国重汽",
+      "gov_fund_participation": "无公开大型地方国资主导披露",
+      "ipo_progress": "2025年初市场传出筹备赴美IPO消息，尚待官方招股书确认",
+      "recent_moves": "商业运营里程突破数亿公里，推进燃油/燃气/电动多能源智能重卡在华北与华东干线渗透。"
+    },
+    "expansion": {
+      "hq": "上海",
+      "rd_bases": "上海、北京",
+      "prod_bases": "合作重卡厂（湖北十堰、山东济南）",
+      "landed_projects": "全国干线快递快运商业网络（覆盖京沪、京广等核心高速走廊）",
+      "recent_expansion": "推进京津冀—长三角、京津冀—华中快递干线智能重卡普及",
+      "capacity_plans": "随快递与大宗物流渗透率提升稳步放量",
+      "new_subsidiaries": "多地销售与干线客户运维团队",
+      "hiring_signals": "招聘重卡端到端算法、功能安全与华北大客户销售",
+      "project_announcements": "公开宣布商业运营里程突破数亿公里并获多家快递龙头复购"
+    },
+    "investment_research": {
+      "stage": "商业化里程领先、IPO前夕扩圈期",
+      "key_resource_needs": "京津冀高速干线货源与路权政策、天津港集疏运大宗场景、中汽中心商用车L3/L4法规检测",
+      "expansion_demand": "中：核心研发在上海与北京，但京津冀是其北方核心货运干线枢纽",
+      "tianjin_match_score": 78,
+      "tianjin_match_reason": "京津塘高速跨省自动驾驶干线通道+天津港物流集散+中汽中心商用车检测，适合切入其华北干线运营结算主体",
+      "target_project_types": [
+        "嬴彻华北干线运力服务与数据中心",
+        "京津冀智能重卡交付运维站"
+      ],
+      "entry_points": [
+        "依托《天津市促进智能网联汽车发展条例》干线互认条款对接",
+        "联合中国重汽（济南邻近）及京东物流天津仓配体系"
+      ],
+      "obstacles": [
+        "总部深扎上海且与主线科技在天津港/京津塘场景存在同业竞争"
+      ],
+      "verify_questions": [
+        "2026年在京津冀干线物流的运力布局是否需要设立独立区域运营主体？",
+        "赴美IPO进展及国内研发扩张计划如何？"
+      ],
+      "strategy": "作为干线重卡赛道备选/补充标的，与主线科技错位对接（侧重快递干线而非港口集卡）。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-catl",
+        "target_name": "宁德时代",
+        "type": "战略投资方",
+        "confirmed": true,
+        "source_url": "https://www.inceptio.ai/"
+      },
+      {
+        "target_company_id": "cmp-hesai",
+        "target_name": "禾赛科技",
+        "type": "激光雷达供应商",
+        "confirmed": true,
+        "source_url": "https://www.hesaitech.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-01-15",
+        "event": "市场传出筹备赴美IPO计划，拟募资1亿至2亿美元（待官方确认）",
+        "category": "资本动态",
+        "source_url": "https://www.inceptio.ai/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "嬴彻科技官网",
+        "url": "https://www.inceptio.ai/",
+        "date": "2026-03-01"
+      }
+    ]
+  },
+  {
+    "id": "cmp-momenta",
+    "name": "北京初速度科技有限公司（Momenta）",
+    "short_name": "Momenta",
+    "former_names": [
+      "魔门塔"
+    ],
+    "role": "chain_leader",
+    "website": "https://www.momenta.cn/",
+    "founded_year": 2016,
+    "headquarters": "江苏省苏州市 / 北京市",
+    "registration_place": "北京市（运营总部位于苏州）",
+    "leadership": "曹旭东（创始人兼CEO）",
+    "ownership_type": "民营高成长独角兽企业",
+    "listing_status": "冲刺港股IPO阶段",
+    "stock_code": "拟港股上市",
+    "track": "高阶智能驾驶算法软件（城市NOA龙头）",
+    "chain_layer": "midstream",
+    "chain_nodes": [
+      "node-ad-algo"
+    ],
+    "tech_profile": {
+      "core_tech": "“飞轮大模型”（一段式端到端架构），“量产智驾（Mpilot）+完全无人驾驶（MSD）”两条腿战略",
+      "products": [
+        "Mpilot高阶城市NOA智驾方案",
+        "MSD L4级完全无人驾驶方案"
+      ],
+      "tech_route": "数据驱动飞轮大模型 + 跨芯片平台适配（英伟达、高通、地平线等）",
+      "ip_barriers": "国内第三方城市NOA独立供应商市占率第一（公开行业统计约占60%以上份额），全球前十车企绝大多数已达成合作",
+      "competitiveness": "中立第三方软件供应商定位极受传统与合资车企青睐，量产交付车队已突破百万辆级",
+      "mass_production_status": "已在智己、腾势、丰田、奔驰、通用别克、广汽铂智、奥迪等数十款量产车规模交付",
+      "competitors": [
+        "华为引望",
+        "轻舟智航",
+        "大疆卓驭",
+        "元戎启行"
+      ]
+    },
+    "financials": {
+      "revenue": "未知（非上市公司，2026年中冲刺港股上市披露前未公布审计财务）",
+      "growth": "伴随百万级量产车交付，软件授权（License）收入爆发增长",
+      "profitability": "正加速向规模化盈利迈进（具体审计利润待招股书公开）",
+      "employees": "超2000人级（公开报道口径）",
+      "capex": "重点投入云端大模型训练算力与全球车企量产交付工程",
+      "capacity": "轻资产软件算法授权模式（与德赛西威、博世等Tier1合作硬件）",
+      "customers_orders": "丰田、奔驰、上汽智己、比亚迪（迪派智行）、通用、广汽丰田、日产、本田等",
+      "manufacturing_bases": "纯软件研发模式，无重资产整车厂",
+      "rd_centers": "苏州、北京、上海、深圳、德国斯图加特",
+      "business_model": "量产智驾软件开发费（NRE） + 单车量产授权费（License） + Robotaxi合作",
+      "commercial_stage": "百万级前装量产与港股IPO冲刺期",
+      "data_notes": "非上市公司，财务指标待正式招股书公布，当前均标注为未知。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "C轮及Pre-IPO系列战略融资",
+          "date": "2025-06-01",
+          "amount": "累计融资超12亿美元（含近期引入Grab等战略方）",
+          "investors": [
+            "上汽集团",
+            "通用汽车",
+            "丰田汽车",
+            "梅赛德斯-奔驰",
+            "博世",
+            "淡马锡",
+            "腾讯",
+            "Grab"
+          ],
+          "source_url": "https://www.momenta.cn/"
+        }
+      ],
+      "valuation": "公开报道估值逼近百亿港元/数十亿美元级别（以正式IPO定价为准）",
+      "industrial_capital": "上汽、通用、丰田、奔驰、博世、比亚迪（合资）等全球豪华车企股东阵容",
+      "gov_fund_participation": "苏州相城区/高铁新城国资等",
+      "ipo_progress": "2024年通过中国证监会境外上市备案，2026年中冲刺港交所主板上市",
+      "recent_moves": "量产城市NOA交付破百万辆，与丰田、奔驰、奥迪等合资/外资巨头深化合作并冲刺港股IPO。"
+    },
+    "expansion": {
+      "hq": "苏州/北京",
+      "rd_bases": "苏州、北京、上海、深圳、德国",
+      "prod_bases": "软件研发型企业",
+      "landed_projects": "苏州总部、北京研发中心、上海研发中心、深圳迪派智行合资公司",
+      "recent_expansion": "承接丰田（含一汽丰田）、奔驰（北京奔驰）、一汽大众/奥迪等北方合资车企大单后，北方工程交付与测试团队快速扩张",
+      "capacity_plans": "扩充量产交付工程团队与云端算力规模",
+      "new_subsidiaries": "迪派智行（与比亚迪合资）及各地研发分支",
+      "hiring_signals": "大规模招聘量产智驾系统集成、北方车企驻场测试及大模型研发工程师",
+      "project_announcements": "公开宣布与一汽丰田/广汽丰田、奔驰、通用等达成量产智驾合作"
+    },
+    "investment_research": {
+      "stage": "百万级量产爆发与港股IPO冲刺期（顶级软件招商标的！）",
+      "key_resource_needs": "高性价比软件交付与测试人才、服务一汽丰田（天津）/北京奔驰的近地工程中心、中汽中心法规认证、智算算力",
+      "expansion_demand": "极高：一汽丰田（天津滨海）与北京奔驰均为其核心大客户，且北京研发人力成本高昂",
+      "tianjin_match_score": 93,
+      "tianjin_match_reason": "精准契合滨海高新区“汽车软件+信创算力+一汽丰田近地配套+中汽中心测试”四大王牌优势",
+      "target_project_types": [
+        "Momenta华北量产交付与测试工程中心",
+        "数据合规与仿真验证分中心"
+      ],
+      "entry_points": [
+        "借力一汽丰田（天津基地）智能化车型定点契机，联动整车厂共同邀请落地近地研发交付中心",
+        "提供高新区华苑软件载体免租及天大/南开人才专项招聘支持"
+      ],
+      "obstacles": [
+        "总部在苏州、核心研发在北京，需提供清晰的人力成本优势与客户近地服务价值"
+      ],
+      "verify_questions": [
+        "针对一汽丰田及华北合资车企的量产交付项目，2026年是否需要扩建驻津工程与测试团队？",
+        "港股IPO后募投的算法测试与数据中心是否有异地布局需求？"
+      ],
+      "strategy": "联合一汽丰田与中汽中心组成“客户+检测+高新区载体”联合招商组，重点切入其华北量产交付软件中心。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-byd",
+        "target_name": "比亚迪",
+        "type": "合资成立迪派智行",
+        "confirmed": true,
+        "source_url": "https://www.momenta.cn/"
+      },
+      {
+        "target_company_id": "cmp-desaysv",
+        "target_name": "德赛西威",
+        "type": "智驾域控软硬协同伙伴",
+        "confirmed": true,
+        "source_url": "https://www.desaysv.com/"
+      },
+      {
+        "target_company_id": "cmp-catarc",
+        "target_name": "中汽中心",
+        "type": "标准与测试验证合作",
+        "confirmed": false,
+        "source_url": "https://www.catarc.ac.cn/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-06-17",
+        "event": "获得中国证监会境外发行上市备案通知书",
+        "category": "资本上市",
+        "source_url": "https://www.csrc.gov.cn/"
+      },
+      {
+        "date": "2025-11-01",
+        "event": "量产城市NOA交付规模突破百万量级，稳居第三方智驾供应商首位",
+        "category": "商业里程碑",
+        "source_url": "https://www.momenta.cn/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Momenta官网",
+        "url": "https://www.momenta.cn/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "中国证监会官网",
+        "url": "https://www.csrc.gov.cn/",
+        "date": "2024-06-17"
+      }
+    ]
+  },
+  {
+    "id": "cmp-catarc",
+    "name": "中国汽车技术研究中心有限公司（中汽中心）",
+    "short_name": "中汽中心",
+    "former_names": [
+      "中国汽车技术研究中心"
+    ],
+    "role": "chain_leader",
+    "website": "https://www.catarc.ac.cn/",
+    "founded_year": 1985,
+    "headquarters": "天津市东丽区（辐射滨海新区及全市）",
+    "registration_place": "天津市",
+    "leadership": "安铁成（党委书记、董事长）",
+    "ownership_type": "国务院国资委直属中央企业",
+    "listing_status": "未上市（央企集团）",
+    "stock_code": "无",
+    "track": "国家级汽车标准制定 / 智能网联检测认证 / AI基准试验场",
+    "chain_layer": "support",
+    "chain_nodes": [
+      "node-testing",
+      "node-hdmap",
+      "node-university",
+      "node-park"
+    ],
+    "tech_profile": {
+      "core_tech": "国家汽车标准法规归口制定、L3/L4智能网联准入检测、C-NCAP/C-ICAP测评体系、车用人工智能“SAFER AI”基准试验场、汽车芯片测评与数据安全合规验证",
+      "products": [
+        "智能网联汽车准入检验检测服务",
+        "SAFER AI车用人工智能测试基准",
+        "汽车行业大数据与政策咨询",
+        "车规芯片检测认证"
+      ],
+      "tech_route": "国家级权威标准 + 实车/封闭场地/虚拟仿真一体化检测验证体系",
+      "ip_barriers": "国内唯一的国家级汽车行业技术归口单位，掌握国家强制性标准起草与L3准入检测核心话语权",
+      "competitiveness": "所有国内外车企、芯片商、智驾方案商在中国市场量产上市的必经权威检测与标准对接枢纽",
+      "mass_production_status": "面向全行业提供规模化检测认证与标准咨询服务",
+      "competitors": [
+        "中国汽研（重庆）",
+        "上海汽检",
+        "襄阳达安"
+      ]
+    },
+    "financials": {
+      "revenue": "央企集团级大型技术服务机构（具体最新合并营收以国资委/官网年度报告为准，此处标为未知）",
+      "growth": "智能网联、新能源及车规芯片检测业务保持高景气增长",
+      "profitability": "盈利稳健",
+      "employees": "超万人级（含全国各分支与检测基地）",
+      "capex": "2025年9月在天津重金启动智能网联科技创新基地项目",
+      "capacity": "拥有天津、盐城、武汉、广州、昆明、呼伦贝尔等全国性试验场与检测中心网络",
+      "customers_orders": "覆盖全国所有整车厂、头部智驾Tier1、芯片企业及政府监管部门",
+      "manufacturing_bases": "技术服务与试验检测基地（总部位于天津）",
+      "rd_centers": "天津总部为核心，辐射全国主要汽车产业集群",
+      "business_model": "检验检测认证服务 + 标准法规研究 + 数据软件与工程咨询",
+      "commercial_stage": "国家级核心生态链主平台",
+      "data_notes": "央企非上市公司，未公开详细财务数字均标为未知。"
+    },
+    "capital": {
+      "rounds": [],
+      "valuation": "中央企业（不适用市场估值）",
+      "industrial_capital": "国务院国资委100%持股",
+      "gov_fund_participation": "发起或参与国家级汽车产业协同创新基金",
+      "ipo_progress": "央企集团，无整体上市计划",
+      "recent_moves": "2025年9月在天津启动智能网联科技创新基地并成立国内首个车用AI“SAFER AI”基准试验场。"
+    },
+    "expansion": {
+      "hq": "天津",
+      "rd_bases": "天津总部（核心）",
+      "prod_bases": "全国检测试验场网络",
+      "landed_projects": "中汽中心智能网联科技创新基地（天津，2025年9月启动）、汽车芯片测评中心",
+      "recent_expansion": "围绕L3准入、车用AI安全、汽车芯片国产化认证及数据安全合规持续在津扩大投资",
+      "capacity_plans": "建设国内领先的车用人工智能与车路云综合验证基地",
+      "new_subsidiaries": "中汽研汽车检验中心（天津）、中汽数据、中汽政研、中汽芯等专业子公司",
+      "hiring_signals": "持续招聘自动驾驶AI安全评测、车规芯片测试、预期功能安全（SOTIF）及数据合规专家",
+      "project_announcements": "2025年9月正式启动中汽中心智能网联科技创新基地及SAFER AI基准试验场"
+    },
+    "investment_research": {
+      "stage": "天津本地核心战略赋能平台（以商招商核心引擎）",
+      "key_resource_needs": "与高新区联合共建生态实验室、引入外部头部智驾/芯片/仿真企业形成检测生态闭环",
+      "expansion_demand": "强协同：并非外来招引对象，而是滨海高新区最强大的“招商合伙人”与“生态磁铁”",
+      "tianjin_match_score": 98,
+      "tianjin_match_reason": "中汽中心在天津的不可替代地位，可直接转化为滨海高新区招引L3车企、芯片商、仿真软件与合规企业的独家竞争壁垒",
+      "target_project_types": [
+        "高新区—中汽中心联合招商绿色通道",
+        "汽车芯片/仿真测试生态伙伴集聚园",
+        "SAFER AI联合创新实验室"
+      ],
+      "entry_points": [
+        "与中汽数据、中汽芯、天津检验中心建立常态化招商线索共享机制",
+        "针对来津做L3准入及芯片测评的企业推出“测评补贴+高新区落户礼包”"
+      ],
+      "obstacles": [
+        "需建立跨行政区（东丽区/滨海高新区）的常态化项目联动与利益共享机制"
+      ],
+      "verify_questions": [
+        "中汽中心2026年承接的L3准入、芯片认证及SAFER AI项目中，哪些重点企业有在津设立测试驻点或研发分部的意愿？"
+      ],
+      "strategy": "深度绑定中汽中心，将其转化为滨海高新区的“产业招商前哨站”与核心配套背书，打造全国独一份的“测试认证+软件信创”招商闭环。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-huawei-yinwang",
+        "target_name": "华为引望",
+        "type": "标准与测试认证合作",
+        "confirmed": true,
+        "source_url": "https://www.catarc.ac.cn/"
+      },
+      {
+        "target_company_id": "cmp-horizon",
+        "target_name": "地平线",
+        "type": "车规芯片检测与标准合作",
+        "confirmed": true,
+        "source_url": "https://www.catarc.ac.cn/"
+      },
+      {
+        "target_company_id": "cmp-hirain",
+        "target_name": "经纬恒润",
+        "type": "智能网联测试工具链与仿真合作",
+        "confirmed": true,
+        "source_url": "https://www.hirain.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-09-15",
+        "event": "中汽中心智能网联科技创新基地项目在天津启动，成立国内首个车用AI“SAFER AI”基准试验场",
+        "category": "重大项目",
+        "source_url": "https://www.catarc.ac.cn/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "中汽中心官网",
+        "url": "https://www.catarc.ac.cn/",
+        "date": "2026-03-01"
+      }
+    ]
+  },
+  {
+    "id": "cmp-hesai",
+    "name": "上海禾赛科技有限公司（禾赛科技）",
+    "short_name": "禾赛科技",
+    "former_names": [],
+    "role": "supporting",
+    "website": "https://www.hesaitech.com/",
+    "founded_year": 2014,
+    "headquarters": "上海市嘉定区",
+    "registration_place": "开曼群岛（中国总部位于上海）",
+    "leadership": "李一帆（联合创始人兼CEO）、孙恺（联合创始人兼首席科学家）、向少卿（联合创始人兼CTO）",
+    "ownership_type": "境外上市民营科技企业",
+    "listing_status": "美股上市",
+    "stock_code": "NASDAQ: HSAI",
+    "track": "车载激光雷达（ADAS + Robotaxi）",
+    "chain_layer": "upstream",
+    "chain_nodes": [
+      "node-lidar"
+    ],
+    "tech_profile": {
+      "core_tech": "自研第四代激光雷达专用芯片（ASIC/SPAD-SoC）、ATX超高清远距小巧激光雷达、AT128/AT512车规量产平台",
+      "products": [
+        "ATX高性价比车规激光雷达",
+        "AT128/AT512 ADAS激光雷达",
+        "JT系列机器人3D激光雷达"
+      ],
+      "tech_route": "自研芯片化架构 + 高度自动化自建工厂降本",
+      "ip_barriers": "全球车载及自动驾驶激光雷达市占率领先，自研芯片化能力使其率先实现规模化盈利拐点",
+      "competitiveness": "获理想、小米、比亚迪、长安、长城、零跑、上汽、奔驰/海外顶级欧洲主机厂等海量定点，并率先实现年度Non-GAAP盈利与正向经营现金流",
+      "mass_production_status": "年交付量迈入百万颗级，成为全球激光雷达行业盈利标杆",
+      "competitors": [
+        "速腾聚创",
+        "图达通",
+        "华为激光雷达"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年营收超20亿元人民币，并实现全年正向经营现金流与Non-GAAP盈利（公开年报口径）",
+      "growth": "2025年随着ATX量产与机器人业务放量，出货量与营收保持高速攀升",
+      "profitability": "全球首家实现全年盈利（Non-GAAP）的上市激光雷达企业",
+      "employees": "约1000-1200人（公开年报口径）",
+      "capex": "投入上海麦克斯韦智造中心、杭州赫兹工厂及海外产能规划",
+      "capacity": "规划及现有年产能向200万颗级迈进",
+      "customers_orders": "理想、比亚迪、长城、长安、小米、零跑、百度萝卜快跑、小马智行、新石器、欧洲顶级OEM等",
+      "manufacturing_bases": "上海嘉定、浙江杭州",
+      "rd_centers": "上海、北京、硅谷",
+      "business_model": "车规前装ADAS激光雷达销售 + 机器人/L4激光雷达销售",
+      "commercial_stage": "大规模盈利与百万级扩产期",
+      "data_notes": "财务数据引自禾赛科技NASDAQ: HSAI 2024年报公开披露口径。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "纳斯达克IPO",
+          "date": "2023-02-09",
+          "amount": "约1.9亿美元",
+          "investors": [
+            "美股机构与公众投资者"
+          ],
+          "source_url": "https://investor.hesaitech.com/"
+        }
+      ],
+      "valuation": "公开美股实时市值（NASDAQ: HSAI）",
+      "industrial_capital": "小米产投、美团、博世、百度、光速中国、高瓴",
+      "gov_fund_participation": "上海嘉定及杭州地方产业支持",
+      "ipo_progress": "已于2023年在纳斯达克上市",
+      "recent_moves": "斩获欧洲顶级车企多年期独家定点大单，并大规模向比亚迪、长城、零跑及具身智能机器人供货。"
+    },
+    "expansion": {
+      "hq": "上海嘉定",
+      "rd_bases": "上海、北京",
+      "prod_bases": "上海麦克斯韦中心、杭州赫兹工厂",
+      "landed_projects": "上海麦克斯韦研发智造中心、杭州百万级自动化工厂",
+      "recent_expansion": "随长城（河北保定/天津）、小米（北京）、理想（北京顺义）等华北主机厂订单激增，华北交付与光学配套需求上升",
+      "capacity_plans": "加速推进百万至两百万颗级年产能扩张",
+      "new_subsidiaries": "海外欧洲/东南亚产能评估中",
+      "hiring_signals": "招聘激光雷达光学封装、自动化制造、车规芯片及华北客户质量工程师",
+      "project_announcements": "公开宣布获比亚迪、长城、长安及欧洲顶级车企大规模定点"
+    },
+    "investment_research": {
+      "stage": "率先盈利后的百万颗级扩产与华北配套窗口",
+      "key_resource_needs": "精密光学镜片与结构件上游配套、服务长城/小米/理想/一汽丰田的华北检测与交付仓、高素质光电人才",
+      "expansion_demand": "中高：主制造基地在沪杭，但华北三大客户（小米、理想、长城）出货占比极高，具备设立北方测试/售后及上游光学配套集聚潜力",
+      "tianjin_match_score": 85,
+      "tianjin_match_reason": "天津大学精仪学院光电人才全国顶尖+滨海新区光电产业基础+紧邻小米/理想/长城三大华北客户",
+      "target_project_types": [
+        "禾赛北方测试验证与客户交付中心",
+        "激光雷达上游精密光学/VCSEL配套企业"
+      ],
+      "entry_points": [
+        "联合天津大学精仪学院光电产学研资源切入",
+        "对接服务长城、小米、理想的华北近地质量保障与测试需求"
+      ],
+      "obstacles": [
+        "上海嘉定与杭州工厂自动化程度极高且产能充裕，短期整机大厂外迁概率低"
+      ],
+      "verify_questions": [
+        "面向长城、小米、理想等华北客户百万级交付，是否计划在京津设立北方交付测试分中心？",
+        "其上游光学与精密结构件供应商有哪些扩产意愿？"
+      ],
+      "strategy": "主攻“天大光电产学研合作+华北交付测试中心+上游光学配套商补链”。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-lixiang",
+        "target_name": "理想汽车",
+        "type": "核心前装激光雷达供应商",
+        "confirmed": true,
+        "source_url": "https://www.hesaitech.com/"
+      },
+      {
+        "target_company_id": "cmp-byd",
+        "target_name": "比亚迪",
+        "type": "量产定点供应商",
+        "confirmed": true,
+        "source_url": "https://www.hesaitech.com/"
+      },
+      {
+        "target_company_id": "cmp-apollo",
+        "target_name": "百度萝卜快跑",
+        "type": "Robotaxi激光雷达核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.hesaitech.com/"
+      },
+      {
+        "target_company_id": "cmp-sunny",
+        "target_name": "舜宇光学",
+        "type": "上游光学镜片潜在/合作配套",
+        "confirmed": false,
+        "source_url": "https://www.hesaitech.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-04-22",
+        "event": "发布面向10-20万元大众市场的小巧高性价比激光雷达ATX",
+        "category": "产品发布",
+        "source_url": "https://www.hesaitech.com/"
+      },
+      {
+        "date": "2025-03-11",
+        "event": "公布2024年全年实现正向经营现金流与Non-GAAP盈利，创行业里程碑",
+        "category": "财务里程碑",
+        "source_url": "https://investor.hesaitech.com/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "禾赛科技官网",
+        "url": "https://www.hesaitech.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "禾赛科技投资者关系",
+        "url": "https://investor.hesaitech.com/",
+        "date": "2025-03-11"
+      }
+    ]
+  },
+  {
+    "id": "cmp-robosense",
+    "name": "速腾聚创科技有限公司（RoboSense）",
+    "short_name": "速腾聚创",
+    "former_names": [
+      "深圳市速腾聚创科技有限公司"
+    ],
+    "role": "supporting",
+    "website": "https://www.robosense.ai/",
+    "founded_year": 2014,
+    "headquarters": "广东省深圳市南山区",
+    "registration_place": "开曼群岛（中国总部位于深圳）",
+    "leadership": "邱纯潮（执行董事兼CEO）、邱纯鑫（联合创始人兼董事会主席）",
+    "ownership_type": "境外上市民营科技企业",
+    "listing_status": "港股上市",
+    "stock_code": "02498.HK",
+    "track": "车载激光雷达 / 具身智能机器人视觉",
+    "chain_layer": "upstream",
+    "chain_nodes": [
+      "node-lidar"
+    ],
+    "tech_profile": {
+      "core_tech": "全自研SPAD-SoC芯片与数字化激光雷达架构（EM平台/MX平台）、Active Camera机器人手眼协同视觉方案",
+      "products": [
+        "M1/M1 Plus/MX系列车规激光雷达",
+        "E1R全固态补盲雷达",
+        "机器人灵巧手与Active Camera"
+      ],
+      "tech_route": "芯片化数字化激光雷达 + AI机器人增量零部件双轮驱动",
+      "ip_barriers": "全球ADAS激光雷达累计销量位居前列，率先发布全固态数字化激光雷达并切入具身智能机器人赛道",
+      "competitiveness": "深度绑定比亚迪、吉利、广汽、奇瑞、一汽丰田、红旗等近30家车企及超200家机器人客户",
+      "mass_production_status": "2024年车载激光雷达销量突破50万台，2025年持续向百万台级攀升",
+      "competitors": [
+        "禾赛科技",
+        "华为激光雷达",
+        "图达通"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年营收同比大幅增长，毛利率持续改善（具体审计数字以02498.HK港交所年报为准）",
+      "growth": "车载与机器人双赛道推动出货量高增长",
+      "profitability": "亏损大幅收窄，向盈亏平衡加速迈进",
+      "employees": "超1300人（公开年报口径）",
+      "capex": "2025年2月配售募资约10亿港元用于前沿研发、国内外产线扩建及机器人业务",
+      "capacity": "深圳、广州（立腾合资）等具备百万台级自动化产能",
+      "customers_orders": "比亚迪、吉利、一汽丰田、一汽红旗、广汽、奇瑞、宇树等机器人企业",
+      "manufacturing_bases": "深圳、广州（与立讯精密合资工厂）",
+      "rd_centers": "深圳、上海、苏州",
+      "business_model": "ADAS车规激光雷达销售 + 机器人视觉/灵巧手组件销售",
+      "commercial_stage": "规模量产与机器人新曲线拓展期",
+      "data_notes": "财务数据以港交所02498.HK官方公告为准。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "港股配售再融资",
+          "date": "2025-02-26",
+          "amount": "约10.15亿港元（净额约9.89亿港元）",
+          "investors": [
+            "港股机构投资者"
+          ],
+          "source_url": "https://www.hkexnews.hk/"
+        },
+        {
+          "round": "港股主板IPO",
+          "date": "2024-01-05",
+          "amount": "约9.85亿-10.59亿港元",
+          "investors": [
+            "深圳市南山战略新兴产业投资等基石及公众投资者"
+          ],
+          "source_url": "https://www.hkexnews.hk/"
+        }
+      ],
+      "valuation": "公开港股实时市值（02498.HK）",
+      "industrial_capital": "菜鸟（阿里）、吉利、比亚迪、广汽、北汽、宇通、立讯精密（合资）",
+      "gov_fund_participation": "深圳南山国资、复星等",
+      "ipo_progress": "已于2024年1月5日在港交所主板上市",
+      "recent_moves": "2025年2月完成10亿港元再融资，全力加码数字化激光雷达与机器人通用视觉平台。"
+    },
+    "expansion": {
+      "hq": "深圳",
+      "rd_bases": "深圳、上海、苏州",
+      "prod_bases": "深圳、广州（立腾智造）",
+      "landed_projects": "深圳红花岭智造基地、广州立腾智造工厂",
+      "recent_expansion": "再融资10亿港元后，正扩建国内外产线并服务一汽丰田（天津）、一汽红旗等北方车企定点",
+      "capacity_plans": "扩大MX与数字化激光雷达及机器人视觉产线",
+      "new_subsidiaries": "立腾智造（合资）及机器人业务单元",
+      "hiring_signals": "招聘激光雷达芯片、机器人具身智能算法及北方大客户交付工程师",
+      "project_announcements": "2025年2月公告配售募资约10亿港元用于研发与产线建设"
+    },
+    "investment_research": {
+      "stage": "再融资后产能与机器人业务双扩张期",
+      "key_resource_needs": "服务一汽丰田（天津）及一汽红旗的北方近地交付与测试、精密光电制造配套、机器人应用场景",
+      "expansion_demand": "高：刚完成10亿港元再融资用于扩产，且一汽丰田为其重要定点客户",
+      "tianjin_match_score": 88,
+      "tianjin_match_reason": "一汽丰田（天津滨海）前装定点直接拉动近地配套需求，叠加高新区光电/机器人生态与再融资扩产窗口",
+      "target_project_types": [
+        "速腾聚创北方研发测试与交付中心",
+        "机器人视觉/激光雷达北方装配线"
+      ],
+      "entry_points": [
+        "联合一汽丰田（天津）共同邀约考察滨海高新区",
+        "围绕具身智能机器人视觉新业务提供高新区研发载体与基金对接"
+      ],
+      "obstacles": [
+        "核心制造依托深圳与广州立讯合资工厂，需突出北方客户近地化与新业务孵化价值"
+      ],
+      "verify_questions": [
+        "2025年再融资的10亿港元中，北方产线或研发分中心是否有布局规划？",
+        "面向一汽丰田天津基地的量产交付是否需要本地测试仓储配套？"
+      ],
+      "strategy": "借力一汽丰田定点纽带+具身智能新业务风口，力争落户北方研发交付分中心或机器人视觉创新中心。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-byd",
+        "target_name": "比亚迪",
+        "type": "激光雷达核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.robosense.ai/"
+      },
+      {
+        "target_company_id": "cmp-weride",
+        "target_name": "文远知行",
+        "type": "激光雷达供应商",
+        "confirmed": true,
+        "source_url": "https://www.robosense.ai/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-01-05",
+        "event": "在港交所主板上市（02498.HK），成为全球激光雷达港股第一股",
+        "category": "资本上市",
+        "source_url": "https://www.hkexnews.hk/"
+      },
+      {
+        "date": "2025-02-26",
+        "event": "宣布配售新股再融资约10.15亿港元，加码产线与机器人业务",
+        "category": "再融资",
+        "source_url": "https://www.hkexnews.hk/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "速腾聚创官网",
+        "url": "https://www.robosense.ai/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "港交所披露易",
+        "url": "https://www.hkexnews.hk/",
+        "date": "2025-02-26"
+      }
+    ]
+  },
+  {
+    "id": "cmp-seyond",
+    "name": "图达通智能科技（苏州）有限公司（Seyond）",
+    "short_name": "图达通",
+    "former_names": [
+      "Innovusion"
+    ],
+    "role": "supporting",
+    "website": "https://www.seyond.com/",
+    "founded_year": 2016,
+    "headquarters": "江苏省苏州市 / 上海市",
+    "registration_place": "开曼群岛（中国运营主体位于苏州）",
+    "leadership": "鲍君威（联合创始人兼CEO）",
+    "ownership_type": "境外上市民营科技企业",
+    "listing_status": "港股上市（De-SPAC模式）",
+    "stock_code": "02665.HK",
+    "track": "图像级车载激光雷达（1550nm + 905nm）",
+    "chain_layer": "upstream",
+    "chain_nodes": [
+      "node-lidar"
+    ],
+    "tech_profile": {
+      "core_tech": "1550nm超远距图像级激光雷达（猎鹰Falcon系列）与905nm高性价比灵雀Robin系列双路线",
+      "products": [
+        "猎鹰Falcon K/K2（1550nm）",
+        "灵雀Robin W/E（905nm）",
+        "OmniVidi智慧交通路侧感知方案"
+      ],
+      "tech_route": "1550nm长距高性能 + 905nm大众降本双平台",
+      "ip_barriers": "国内率先实现1550nm激光雷达大规模前装量产的企业，具备高分辨率远距探测优势",
+      "competitiveness": "深度绑定蔚来汽车全系标配，正积极拓展深蓝、宏景智驾、智慧交通路侧及机器人客户以分散单一客户依赖",
+      "mass_production_status": "累计交付数十万台车规激光雷达",
+      "competitors": [
+        "禾赛科技",
+        "速腾聚创",
+        "华为激光雷达"
+      ]
+    },
+    "financials": {
+      "revenue": "港股De-SPAC通函披露营收随蔚来交付稳步增长（具体最新审计数字以02665.HK公告为准）",
+      "growth": "正推进905nm新产品与非蔚来客户多元化放量",
+      "profitability": "尚未盈利，正通过产品降本改善毛利率",
+      "employees": "未知（公开通函口径为数百人级）",
+      "capex": "投入905nm产线优化、智慧交通与机器人新场景研发",
+      "capacity": "宁波、苏州高度自动化车规产线",
+      "customers_orders": "蔚来汽车（核心大客户）、蘑菇车联、挚途科技、智慧交通/港口客户",
+      "manufacturing_bases": "浙江宁波、江苏苏州、安徽黄山（产业合作）",
+      "rd_centers": "苏州、上海、硅谷",
+      "business_model": "车规激光雷达前装销售 + 车路云路侧感知设备销售",
+      "commercial_stage": "De-SPAC上市后客户多元化突围期",
+      "data_notes": "上市及估值信息引自港交所02665.HK De-SPAC公开通函。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "港股De-SPAC上市及PIPE融资",
+          "date": "2025-12-10",
+          "amount": "PIPE募资约5.51亿港元（议定估值117亿港元）",
+          "investors": [
+            "黄山建投资本",
+            "富策集团（龚虹嘉）",
+            "华盖资本"
+          ],
+          "source_url": "https://www.hkexnews.hk/"
+        }
+      ],
+      "valuation": "公开港股实时市值（02665.HK，上市议定估值117亿港元）",
+      "industrial_capital": "蔚来资本、淡马锡、斯道资本、均胜电子等",
+      "gov_fund_participation": "黄山建投资本（黄山国资PIPE领投）、苏州地方支持",
+      "ipo_progress": "已于2025年12月10日通过De-SPAC在港交所主板挂牌（02665.HK）",
+      "recent_moves": "成功登陆港股后，加速推进905nm灵雀系列上车及车路云/港口/机器人市场拓展。"
+    },
+    "expansion": {
+      "hq": "苏州",
+      "rd_bases": "苏州、上海",
+      "prod_bases": "宁波、苏州、黄山合作布局",
+      "landed_projects": "宁波/苏州自动化工厂、黄山国资PIPE合作落地",
+      "recent_expansion": "上市后亟需开拓除蔚来之外的新车企及车路云路侧感知大单",
+      "capacity_plans": "提升905nm产品产能占比",
+      "new_subsidiaries": "智慧交通及机器人业务拓展单元",
+      "hiring_signals": "招聘智慧交通V2X商务、机器人客户拓展及光学工程人才",
+      "project_announcements": "2025年12月10日正式通过De-SPAC登陆港交所"
+    },
+    "investment_research": {
+      "stage": "刚完成港股上市、急需开拓增量客户与车路云场景期",
+      "key_resource_needs": "车路云路侧感知政府示范订单、港口重卡感知应用、北方新主机厂客户导入",
+      "expansion_demand": "中高：上市后面临强烈的非蔚来业务增长考核，对智慧港口与车路云订单敏感度极高",
+      "tianjin_match_score": 80,
+      "tianjin_match_reason": "图达通OmniVidi路侧感知与1550nm远距特性非常契合天津港及京津塘高速车路协同场景",
+      "target_project_types": [
+        "图达通北方智慧交通/路侧感知业务中心",
+        "港口与高速干线感知联合试点"
+      ],
+      "entry_points": [
+        "以天津港及滨海新区车路云路侧感知试点采购为抓手切入"
+      ],
+      "obstacles": [
+        "已有黄山国资重金入股并绑定部分产业落地承诺，大制造基地短期难迁天津"
+      ],
+      "verify_questions": [
+        "上市后车路云路侧感知业务在京津冀的拓展团队如何规划？",
+        "是否愿意在滨海高新区设立北方智慧交通业务子公司？"
+      ],
+      "strategy": "以“车路云+港口远距感知订单”精准切入其增量业务线，吸引设立北方业务与测试子公司。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-mogulink",
+        "target_name": "蘑菇车联",
+        "type": "路侧及车端激光雷达合作",
+        "confirmed": true,
+        "source_url": "https://www.seyond.com/"
+      },
+      {
+        "target_company_id": "cmp-joyson",
+        "target_name": "均胜电子",
+        "type": "早期战略投资与生态合作",
+        "confirmed": true,
+        "source_url": "https://www.seyond.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-12-10",
+        "event": "通过De-SPAC模式正式在港交所主板挂牌上市（02665.HK），PIPE募资约5.51亿港元",
+        "category": "资本上市",
+        "source_url": "https://www.hkexnews.hk/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "图达通官网",
+        "url": "https://www.seyond.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "港交所披露易",
+        "url": "https://www.hkexnews.hk/",
+        "date": "2025-12-10"
+      }
+    ]
+  },
+  {
+    "id": "cmp-chengtech",
+    "name": "深圳承泰科技股份有限公司",
+    "short_name": "承泰科技",
+    "former_names": [
+      "深圳市承泰科技有限公司"
+    ],
+    "role": "supporting",
+    "website": "https://www.cheng-tech.com/",
+    "founded_year": 2016,
+    "headquarters": "广东省深圳市南山区",
+    "registration_place": "广东省深圳市",
+    "leadership": "陈承文（创始人、董事长兼CEO）",
+    "ownership_type": "民营高新技术企业（专精特新“小巨人”）",
+    "listing_status": "IPO申报中（已获证监会备案，冲刺港股18C）",
+    "stock_code": "拟港股上市",
+    "track": "车载毫米波雷达（前向+4D成像雷达）",
+    "chain_layer": "upstream",
+    "chain_nodes": [
+      "node-radar"
+    ],
+    "tech_profile": {
+      "core_tech": "77GHz车规级前向毫米波雷达、角雷达、4D成像毫米波雷达及高频射频天线自研技术",
+      "products": [
+        "第5代/5.5代前向毫米波雷达",
+        "4D成像毫米波雷达",
+        "舱内活体检测雷达"
+      ],
+      "tech_route": "高性价比车规前向雷达国产替代 + 4D成像雷达升级",
+      "ip_barriers": "按2024年出货量计为中国最大的车载前向毫米波雷达本土供应商之一，打破博世/大陆长期垄断",
+      "competitiveness": "深度绑定比亚迪（第一大客户，受益于“全民智驾”出货井喷），同时拓展吉利、东风、奇瑞等自主车企",
+      "mass_production_status": "年出货量达数百万颗级，产能利用率极高",
+      "competitors": [
+        "博世",
+        "大陆集团",
+        "森思泰克",
+        "华域汽车",
+        "保隆科技"
+      ]
+    },
+    "financials": {
+      "revenue": "港股招股书披露2024年及2025年营收随比亚迪放量呈爆发式增长（具体审计数字以港交所招股书为准）",
+      "growth": "受益于比亚迪全系标配智驾，出货量翻倍以上增长",
+      "profitability": "规模效应显现，毛利与净利持续改善",
+      "employees": "数百人级（招股书口径）",
+      "capex": "拟通过港股IPO募资投入4D雷达研发及新增自动化产线建设",
+      "capacity": "深圳及合作制造基地正加速扩产以应对海量订单",
+      "customers_orders": "比亚迪（核心第一大客户）及多家主流自主车企",
+      "manufacturing_bases": "深圳为主（正规划扩充新产能）",
+      "rd_centers": "深圳、上海",
+      "business_model": "车规级毫米波雷达前装Tier1直供",
+      "commercial_stage": "国产替代高速放量与港股IPO冲刺期",
+      "data_notes": "业务地位与备案进展引自2025-2026年港交所18C招股书及证监会备案公开信息。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "C轮融资",
+          "date": "2024-05-15",
+          "amount": "详见招股书披露",
+          "investors": [
+            "松禾资本、杉杉创投、毅达资本、蓝海华腾等历史股东"
+          ],
+          "source_url": "https://www.hkexnews.hk/"
+        }
+      ],
+      "valuation": "2024年5月C轮投后估值约13.2亿元人民币（公开招股书口径）",
+      "industrial_capital": "产业链创投及早期机构股东",
+      "gov_fund_participation": "深圳及相关地方引导基金间接参与",
+      "ipo_progress": "2025年6月首次递表港交所18C，2026年初获中国证监会IPO备案，2026年3月更新递表冲刺上市",
+      "recent_moves": "获证监会境外上市备案，4D成像雷达加速上车，IPO募投项目包含新产线与研发扩建。"
+    },
+    "expansion": {
+      "hq": "深圳",
+      "rd_bases": "深圳、上海",
+      "prod_bases": "深圳（产线满负荷运转，急需扩产）",
+      "landed_projects": "深圳总部与自动化雷达产线",
+      "recent_expansion": "随比亚迪“天神之眼”及北方车企客户拓展，存在明显的IPO募投新产线与北方研发/暗室测试选址需求",
+      "capacity_plans": "港股IPO募资核心用途之一即为扩大毫米波雷达自动化产能",
+      "new_subsidiaries": "扩张筹备中",
+      "hiring_signals": "招聘毫米波射频工程师、4D雷达信号处理算法、自动化产线及华北销售总监",
+      "project_announcements": "2026年3月更新港股18C招股书并获中国证监会备案"
+    },
+    "investment_research": {
+      "stage": "IPO临门一脚+订单井喷急需募投扩产期（极佳招商窗口！）",
+      "key_resource_needs": "IPO募投新厂房（低成本高标准SMT与雷达标定产线）、北方车企大客户拓展（长城、一汽、北汽）、产业基金基石支持",
+      "expansion_demand": "极高：深圳制造用地与人工成本高企，IPO募资后急需低成本异地建厂并开拓非比亚迪的北方车企大客户",
+      "tianjin_match_score": 92,
+      "tianjin_match_reason": "体量适中、高成长、刚获IPO备案即将募资扩产，且天津可完美助其开拓一汽丰田/长城/北汽等北方新客户以降低单一客户依赖",
+      "target_project_types": [
+        "承泰科技北方研发测试与4D雷达智造基地（IPO募投项目）"
+      ],
+      "entry_points": [
+        "抢在港股挂牌前主动拜访，提供海洋科技园洁净厂房+研发补贴+协助对接一汽/长城北方客户",
+        "探讨滨海引导基金参与港股基石投资换募投基地落地"
+      ],
+      "obstacles": [
+        "长三角（苏州/常州）与华南周边城市同样在积极争夺其募投产线"
+      ],
+      "verify_questions": [
+        "港股IPO募投的新增毫米波雷达产线是否已确定落地城市？",
+        "开拓长城、一汽、北汽等北方主机厂客户时，在天津建厂与测试暗室的诉求强度？"
+      ],
+      "strategy": "列为滨海高新区配套企业S级重点跟进标的，主打“IPO基石/基金协同+海洋园标准厂房+华北车企客户对接”，抢夺其上市募投第二制造基地。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-byd",
+        "target_name": "比亚迪",
+        "type": "前向毫米波雷达核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.hkexnews.hk/"
+      },
+      {
+        "target_company_id": "cmp-horizon",
+        "target_name": "地平线",
+        "type": "智驾传感器生态适配伙伴",
+        "confirmed": false,
+        "source_url": "https://www.cheng-tech.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-05-15",
+        "event": "完成C轮融资，投后估值约13.2亿元人民币",
+        "category": "融资事件",
+        "source_url": "https://www.hkexnews.hk/"
+      },
+      {
+        "date": "2026-03-10",
+        "event": "获中国证监会IPO备案并更新港交所18C招股书，冲刺车载毫米波雷达港股上市",
+        "category": "资本上市",
+        "source_url": "https://www.hkexnews.hk/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "承泰科技官网",
+        "url": "https://www.cheng-tech.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "港交所披露易",
+        "url": "https://www.hkexnews.hk/",
+        "date": "2026-03-10"
+      }
+    ]
+  },
+  {
+    "id": "cmp-desaysv",
+    "name": "惠州市德赛西威汽车电子股份有限公司",
+    "short_name": "德赛西威",
+    "former_names": [
+      "西门子威迪欧汽车电子（惠州）"
+    ],
+    "role": "supporting",
+    "website": "https://www.desaysv.com/",
+    "founded_year": 1986,
+    "headquarters": "广东省惠州市",
+    "registration_place": "广东省惠州市",
+    "leadership": "高大鹏（董事长）、徐建（总裁兼CEO）",
+    "ownership_type": "国有控股上市公司（惠州国资）",
+    "listing_status": "A股主板上市",
+    "stock_code": "002920.SZ",
+    "track": "智能座舱域控 / 智能驾驶域控 / 舱驾一体龙头Tier1",
+    "chain_layer": "midstream",
+    "chain_nodes": [
+      "node-domain-ctrl",
+      "node-cockpit",
+      "node-camera"
+    ],
+    "tech_profile": {
+      "core_tech": "高算力智能驾驶域控制器（IPU04/IPU14）、第四代智能座舱平台、舱驾一体中央计算平台（Aurora）、车载摄像头与显示屏",
+      "products": [
+        "智能驾驶域控制器",
+        "智能座舱域控制器",
+        "舱驾一体中央计算平台",
+        "车身域控与网联服务"
+      ],
+      "tech_route": "英伟达+高通+地平线多芯片平台全栈硬件制造与软件集成",
+      "ip_barriers": "国内汽车电子本土Tier1绝对龙头，兼具世界级车规制造良率与头部芯片原厂深度绑定优势",
+      "competitiveness": "连续多年蝉联中国市场高算力智驾域控与座舱域控装机量第一，新项目年化订单屡创新高",
+      "mass_production_status": "千万台级汽车电子产品规模量产，客户覆盖几乎全部国内外主流车企",
+      "competitors": [
+        "博世",
+        "华为引望",
+        "均胜电子",
+        "经纬恒润",
+        "华阳集团"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年营收超270亿元人民币，归母净利润超20亿元人民币（公开年报口径）",
+      "growth": "连续多年保持20%-30%以上稳健高增长",
+      "profitability": "盈利能力位居国内汽车电子Tier1首位",
+      "employees": "超8000人（公开年报口径）",
+      "capex": "持续投入惠州智能网联工业园、成都基地、西班牙/欧洲工厂及全球研发中心",
+      "capacity": "惠州、成都、南京及海外欧洲/东南亚产能持续扩张",
+      "customers_orders": "理想、小鹏、奇瑞、吉利、长城、一汽大众、一汽丰田、广汽、蔚来、大众集团等",
+      "manufacturing_bases": "惠州、成都、欧洲（西班牙规划）",
+      "rd_centers": "惠州、南京、成都、上海、北京、新加坡、德国",
+      "business_model": "汽车电子域控制器前装Tier1研发与大规模制造",
+      "commercial_stage": "行业龙头稳健扩张与出海期",
+      "data_notes": "财务数据引自德赛西威002920.SZ 2024年年度报告公开披露口径。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "A股定增计划",
+          "date": "2024-09-06",
+          "amount": "拟定增募资不超过45亿元人民币（用于四川成都中西部基地、智算中心及扩产）",
+          "investors": [
+            "A股机构投资者"
+          ],
+          "source_url": "https://www.szse.cn/"
+        }
+      ],
+      "valuation": "公开A股实时市值（002920.SZ）",
+      "industrial_capital": "惠州德赛集团（国有控股）",
+      "gov_fund_participation": "惠州市国资委为实际控制人",
+      "ipo_progress": "A股深交所主板成熟上市公司",
+      "recent_moves": "推进45亿元定增扩建成都中西部基地与智算中心，并加快欧洲西班牙工厂布局。"
+    },
+    "expansion": {
+      "hq": "惠州",
+      "rd_bases": "惠州、南京、成都、上海、北京",
+      "prod_bases": "惠州、成都（中西部基地）、欧洲",
+      "landed_projects": "成都智能网联中西部基地、惠南工业园二期、西班牙工厂",
+      "recent_expansion": "全国布局已覆盖华南（惠州）、华东（南京/上海）、西南（成都），华北仅有北京研发办事处，尚缺北方软件研发/交付分中心",
+      "capacity_plans": "45亿元定增大幅提升域控与座舱制造及智算能力",
+      "new_subsidiaries": "成都德赛西威、西班牙子公司等",
+      "hiring_signals": "持续招聘舱驾融合软件、Autosar基础软件、智驾测试及北方车企大客户工程师",
+      "project_announcements": "2024年9月发布定增预案募资扩产及建设智算中心"
+    },
+    "investment_research": {
+      "stage": "百亿龙头全国化与智算研发扩张期",
+      "key_resource_needs": "高性价比软件研发人才、服务一汽/长城/理想/小米的华北研发交付中心、汽车软件信创算力",
+      "expansion_demand": "中高：华北客户群（一汽丰田、一汽大众、长城、理想、小米）体量巨大但缺乏北方大型研发交付节点",
+      "tianjin_match_score": 89,
+      "tianjin_match_reason": "补齐德赛西威华北研发交付拼图，滨海高新区软件人才成本优势与一汽丰田/长城近地位置极具吸引力",
+      "target_project_types": [
+        "德赛西威华北软件研发与测试分中心",
+        "域控北方客户交付支持基地"
+      ],
+      "entry_points": [
+        "针对北京研发办公成本高企痛点，推介滨海高新区华苑软件园作为其北方软件研发扩张基地",
+        "联动一汽丰田、长城及中汽中心共同推动"
+      ],
+      "obstacles": [
+        "大型制造基地刚落子成都与西班牙，短期再建北方大型硬件工厂概率低，应聚焦软件研发中心"
+      ],
+      "verify_questions": [
+        "2026年针对一汽、长城、理想、小米的软件交付扩张，是否考虑将部分北京外溢软件团队落户天津滨海高新区？"
+      ],
+      "strategy": "放弃争夺重资产工厂，精准切入“华北软件研发与测试分中心”，利用高新区软件人才政策与载体补贴打动管理层。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-lixiang",
+        "target_name": "理想汽车",
+        "type": "智驾域控核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.desaysv.com/"
+      },
+      {
+        "target_company_id": "cmp-xpeng",
+        "target_name": "小鹏汽车",
+        "type": "智驾域控核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.desaysv.com/"
+      },
+      {
+        "target_company_id": "cmp-momenta",
+        "target_name": "Momenta",
+        "type": "智驾软硬件生态伙伴",
+        "confirmed": true,
+        "source_url": "https://www.desaysv.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-09-06",
+        "event": "发布定增预案，拟募资不超45亿元用于成都基地、产能扩建与智算中心",
+        "category": "资本扩张",
+        "source_url": "https://www.szse.cn/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "德赛西威官网",
+        "url": "https://www.desaysv.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "深交所信息披露",
+        "url": "https://www.szse.cn/",
+        "date": "2024-09-06"
+      }
+    ]
+  },
+  {
+    "id": "cmp-hirain",
+    "name": "北京经纬恒润科技股份有限公司",
+    "short_name": "经纬恒润",
+    "former_names": [
+      "北京经纬恒润科技有限公司"
+    ],
+    "role": "supporting",
+    "website": "https://www.hirain.com/",
+    "founded_year": 2003,
+    "headquarters": "北京市朝阳区（天津建有核心研发制造基地）",
+    "registration_place": "北京市",
+    "leadership": "吉英存（董事长兼总经理）",
+    "ownership_type": "民营上市公司",
+    "listing_status": "A股科创板上市",
+    "stock_code": "688326.SH",
+    "track": "汽车电子Tier1 / 智驾域控 / 研发工具链 / 港口L4无人驾驶",
+    "chain_layer": "midstream",
+    "chain_nodes": [
+      "node-domain-ctrl",
+      "node-auto-os",
+      "node-chassis",
+      "node-v2x",
+      "node-radar",
+      "node-robobus"
+    ],
+    "tech_profile": {
+      "core_tech": "“三位一体”业务布局：智能驾驶/车身/底盘域控制器、汽车研发工具链与仿真测试服务（HIL/INTEWORK）、港口重载无人平板车HAV与V2X车路协同",
+      "products": [
+        "ADAS与行泊一体域控制器",
+        "AR-HUD与物理区域控制器ZCU",
+        "汽车电子研发咨询与HIL测试工具链",
+        "港口重载无人驾驶平板车HAV"
+      ],
+      "tech_route": "全栈自研软硬件 + 本土汽车电子研发工具链国产替代",
+      "ip_barriers": "国内少数同时具备前装汽车电子量产、研发测试工具链（对标dSPACE/Vector）及港口L4全栈方案的综合型领军企业",
+      "competitiveness": "深度扎根天津（西青/滨海联动），在一汽、吉利、小米、蔚来、上汽、日照港、龙拱港等广泛落地",
+      "mass_production_status": "天津现代化工厂及南通工厂大规模量产交付",
+      "competitors": [
+        "德赛西威",
+        "联创汽车电子",
+        "东软睿驰",
+        "主线科技（港口板块）"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年营收超55亿元人民币（公开年报口径，同比稳步增长）",
+      "growth": "汽车电子新产品（ZCU、智驾域控、底盘电子）持续放量",
+      "profitability": "受高额研发投入影响短期承压，2025年起随规模效应与控费逐步修复",
+      "employees": "超6000人（研发人员占比极高，公开年报口径）",
+      "capex": "持续投入天津研发制造基地、南通基地及马来西亚海外工厂",
+      "capacity": "天津基地、南通基地及海外马来西亚工厂形成多地制造矩阵",
+      "customers_orders": "一汽、吉利、上汽、小米、蔚来、Stellantis、江铃、多座自动化港口",
+      "manufacturing_bases": "天津、江苏南通、马来西亚",
+      "rd_centers": "北京、天津、上海、成都、深圳、底特律、慕尼黑",
+      "business_model": "汽车电子硬件销售 + 研发服务与工具链软件授权 + 无人运输整体方案",
+      "commercial_stage": "多产品线放量与天津深耕期",
+      "data_notes": "财务数据引自经纬恒润688326.SH公开定期报告。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "科创板IPO",
+          "date": "2022-04-19",
+          "amount": "约36.3亿元人民币",
+          "investors": [
+            "科创板机构与公众投资者"
+          ],
+          "source_url": "https://www.sse.com.cn/"
+        }
+      ],
+      "valuation": "公开A股实时市值（688326.SH）",
+      "industrial_capital": "一汽资本、北汽产投、上汽等曾参与上市前投资",
+      "gov_fund_participation": "北京及天津地方产业支持",
+      "ipo_progress": "已于2022年在上交所科创板上市",
+      "recent_moves": "加快区域控制器（ZCU）、线控底盘电子及海外马来西亚工厂交付，持续扩大天津研发与制造规模。"
+    },
+    "expansion": {
+      "hq": "北京",
+      "rd_bases": "北京、天津、上海、成都",
+      "prod_bases": "天津工厂（核心基地之一）、南通工厂、马来西亚工厂",
+      "landed_projects": "经纬恒润天津智能网联研发制造基地、日照港/龙拱港无人集卡项目",
+      "recent_expansion": "围绕中央计算+区域控制架构（ZCU）与车规基础软件持续扩充天津研发与产线产能",
+      "capacity_plans": "天津与南通基地自动化产线持续升级",
+      "new_subsidiaries": "天津经纬恒润科技有限公司等",
+      "hiring_signals": "在天津持续大规模招聘嵌入式软件、底盘控制、HIL测试与SMT制造工程师",
+      "project_announcements": "公开披露获小米、吉利、Stellantis等国内外车企核心域控与ZCU定点"
+    },
+    "investment_research": {
+      "stage": "天津本地核心存量龙头“增资扩产+链式招商”引擎",
+      "key_resource_needs": "高新区信创软件与车用基础软件生态协同、线控底盘新业务孵化、上游芯片与PCB/连接器本地配套",
+      "expansion_demand": "强存量升级：已在天津深度扎根，可围绕其新业务板块（如车规工具链国产替代、线控底盘软件）与滨海高新区联动",
+      "tianjin_match_score": 95,
+      "tianjin_match_reason": "经纬恒润是天津智能网联中游最强实业支柱，通过服务其增资扩产及围绕其供应链“以商招商”见效最快",
+      "target_project_types": [
+        "经纬恒润汽车基础软件/工具链创新中心（高新区）",
+        "经纬恒润上游核心器件（连接器/芯片/传感器）本地配套集群"
+      ],
+      "entry_points": [
+        "联合经纬恒润梳理其急需国产替代的芯片、传感器与软件伙伴清单开展定向招商",
+        "对接高新区信创软件政策支持其工具链国产化项目"
+      ],
+      "obstacles": [
+        "现有大型工厂位于天津西青区，需做好市内跨区协同而非区际内耗"
+      ],
+      "verify_questions": [
+        "经纬恒润在车用基础软件、HIL仿真及线控底盘新业务上，哪些细分模块或生态伙伴适合落户滨海高新区？"
+      ],
+      "strategy": "以“存量龙头生态共建”为核心，联合经纬恒润开展产业链上下游精准补链招商。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-horizon",
+        "target_name": "地平线",
+        "type": "智驾域控芯片核心合作伙伴",
+        "confirmed": true,
+        "source_url": "https://www.hirain.com/"
+      },
+      {
+        "target_company_id": "cmp-catarc",
+        "target_name": "中汽中心",
+        "type": "测试工具链与仿真验证合作",
+        "confirmed": true,
+        "source_url": "https://www.catarc.ac.cn/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-08-15",
+        "event": "天津研发制造基地持续扩容，物理区域控制器（ZCU）与智驾域控实现多车型量产",
+        "category": "产能与产品",
+        "source_url": "https://www.hirain.com/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "经纬恒润官网",
+        "url": "https://www.hirain.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "上交所信息披露",
+        "url": "https://www.sse.com.cn/",
+        "date": "2025-04-01"
+      }
+    ]
+  },
+  {
+    "id": "cmp-bethel",
+    "name": "芜湖伯特利汽车安全系统股份有限公司",
+    "short_name": "伯特利",
+    "former_names": [],
+    "role": "supporting",
+    "website": "https://www.btl-auto.com/",
+    "founded_year": 2004,
+    "headquarters": "安徽省芜湖市",
+    "registration_place": "安徽省芜湖市",
+    "leadership": "袁永彬（创始人、董事长兼总经理）",
+    "ownership_type": "民营上市公司",
+    "listing_status": "A股主板上市",
+    "stock_code": "603596.SH",
+    "track": "线控底盘（WCBS线控制动 / EMB / 线控转向）龙头",
+    "chain_layer": "midstream",
+    "chain_nodes": [
+      "node-chassis"
+    ],
+    "tech_profile": {
+      "core_tech": "WCBS One-Box集成式线控制动系统（国内首家量产）、下一代干式EMB电子机械制动、EPS电动助力转向与SBW线控转向、轻量化铸铝转向节",
+      "products": [
+        "WCBS线控制动系统",
+        "EPB电子驻车制动",
+        "EMB电子机械制动（量产冲刺）",
+        "线控转向与ADAS摄像头"
+      ],
+      "tech_route": "打破博世/大陆垄断的自主线控底盘全栈平台（制动+转向+悬架）",
+      "ip_barriers": "国内首个实现One-Box线控制动大规模前装量产的自主品牌，EMB研发进度位居国内第一梯队",
+      "competitiveness": "业绩持续高速增长，毛利率优异，成功切入奇瑞、吉利、长安、理想、比亚迪、通用、福特、Stellantis等海内外巨头",
+      "mass_production_status": "WCBS百万套级大规模量产，EMB已获多家头部车企定点并加速量产落地",
+      "competitors": [
+        "博世",
+        "采埃孚",
+        "拓普集团",
+        "拿森科技"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年营收接近百亿元人民币（约99亿元级），归母净利润超12亿元人民币（公开年报口径）",
+      "growth": "连续多年保持30%左右高成长",
+      "profitability": "盈利能力极强，净利率稳居行业前列",
+      "employees": "超4000人（公开年报口径）",
+      "capex": "持续投入EMB、线控转向、空气悬架及墨西哥/摩洛哥海外产能建设",
+      "capacity": "芜湖、威海、唐山、遂宁、墨西哥等多地制造基地",
+      "customers_orders": "奇瑞、吉利、长安、长城、理想、比亚迪、北汽、通用汽车、Stellantis等",
+      "manufacturing_bases": "芜湖、山东威海、河北唐山、四川遂宁、墨西哥",
+      "rd_centers": "芜湖、上海、美国底特律",
+      "business_model": "线控底盘与汽车安全系统前装Tier1研发制造",
+      "commercial_stage": "高速盈利与EMB/线控转向大扩张期",
+      "data_notes": "财务数据引自伯特利603596.SH 2024年年度报告公开披露口径。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "A股可转债融资",
+          "date": "2025-02-15",
+          "amount": "拟发行可转债募资约28亿元人民币（用于年产60万套EMB、线控转向、墨西哥产能等）",
+          "investors": [
+            "A股资本市场"
+          ],
+          "source_url": "https://www.sse.com.cn/"
+        }
+      ],
+      "valuation": "公开A股实时市值（603596.SH）",
+      "industrial_capital": "奇瑞科技（重要股东之一）",
+      "gov_fund_participation": "芜湖地方产业支持",
+      "ipo_progress": "上交所主板优质上市公司",
+      "recent_moves": "推进28亿元可转债项目，重金加码EMB电子机械制动与线控转向产能建设。"
+    },
+    "expansion": {
+      "hq": "芜湖",
+      "rd_bases": "芜湖、上海、底特律",
+      "prod_bases": "芜湖、唐山、威海、遂宁、墨西哥",
+      "landed_projects": "河北唐山铸铝轻量化基地、墨西哥工厂、芜湖EMB产线",
+      "recent_expansion": "EMB与线控转向进入L3准入驱动的爆发前夜，北方（长城、一汽、北汽、小米、理想）底盘标定与软件研发需求大增",
+      "capacity_plans": "大幅扩建EMB与线控转向自动化产线",
+      "new_subsidiaries": "多地研发与海外制造子公司",
+      "hiring_signals": "招聘EMB控制算法、线控转向功能安全、底盘软件架构及标定工程师",
+      "project_announcements": "公开披露可转债募投EMB及线控转向等重大产能项目"
+    },
+    "investment_research": {
+      "stage": "线控底盘国产替代绝对龙头、EMB爆发扩张期（补链核心标的！）",
+      "key_resource_needs": "高阶底盘软件算法人才、中汽中心L3线控法规与安全检测、服务唐山基地及京津冀车企的研发/标定中心",
+      "expansion_demand": "高：已在邻近的河北唐山设有制造基地，极适合在天津滨海高新区设立“华北线控底盘软件研发与标定中心”",
+      "tianjin_match_score": 90,
+      "tianjin_match_reason": "线控底盘是天津智能网联产业链明确短板，伯特利在唐山已有工厂，落户滨海高新区设立北方软件研发与中汽中心联合标定中心顺理成章",
+      "target_project_types": [
+        "伯特利北方线控底盘软件研发与标定中心",
+        "EMB/SBW车规电控执行器北方组装线"
+      ],
+      "entry_points": [
+        "依托中汽中心EMB/线控转向国家标准制定与检测资源邀约合作",
+        "结合其唐山工厂与天津高校车辆工程人才推出高新区研发中心政策"
+      ],
+      "obstacles": [
+        "核心总部与主力EMB工厂仍锁定安徽芜湖"
+      ],
+      "verify_questions": [
+        "2026年EMB与线控转向推进L3车企定点过程中，是否需要在天津（紧邻中汽中心及唐山基地）设立北方研发与测试标定中心？"
+      ],
+      "strategy": "作为天津线控底盘“补链头号目标”，联合中汽中心标准检测资源定向邀约，先落北方研发标定中心，再谋电控产线。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-byd",
+        "target_name": "比亚迪",
+        "type": "线控制动与轻量化供应商",
+        "confirmed": true,
+        "source_url": "https://www.btl-auto.com/"
+      },
+      {
+        "target_company_id": "cmp-lixiang",
+        "target_name": "理想汽车",
+        "type": "底盘制动核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.btl-auto.com/"
+      },
+      {
+        "target_company_id": "cmp-catarc",
+        "target_name": "中汽中心",
+        "type": "EMB法规标准与检测合作",
+        "confirmed": true,
+        "source_url": "https://www.catarc.ac.cn/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-11-20",
+        "event": "披露可转债募资预案，重点投向EMB电子机械制动与线控转向产能建设",
+        "category": "产能扩张",
+        "source_url": "https://www.sse.com.cn/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "伯特利官网",
+        "url": "https://www.btl-auto.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "上交所信息披露",
+        "url": "https://www.sse.com.cn/",
+        "date": "2025-03-01"
+      }
+    ]
+  },
+  {
+    "id": "cmp-joyson",
+    "name": "宁波均胜电子股份有限公司",
+    "short_name": "均胜电子",
+    "former_names": [],
+    "role": "supporting",
+    "website": "https://www.joyson.com/",
+    "founded_year": 2004,
+    "headquarters": "浙江省宁波市",
+    "registration_place": "浙江省宁波市",
+    "leadership": "王剑峰（董事长）",
+    "ownership_type": "民营跨国上市公司",
+    "listing_status": "A股上市（推进港股A+H上市）",
+    "stock_code": "600699.SH",
+    "track": "汽车安全 / 智能座舱 / 智驾与舱驾一体域控 / 车联网V2X",
+    "chain_layer": "midstream",
+    "chain_nodes": [
+      "node-domain-ctrl",
+      "node-cockpit",
+      "node-connector"
+    ],
+    "tech_profile": {
+      "core_tech": "nDrive系列高阶智驾域控、基于高通/黑芝麻武当C1200的舱驾一体中央计算单元、5G+C-V2X车联网终端及全球领先汽车被动安全系统",
+      "products": [
+        "智能座舱与智驾域控制器",
+        "5G-V2X车载终端",
+        "800V高压快充功率电子",
+        "汽车安全气囊与方向盘系统"
+      ],
+      "tech_route": "全球化Tier1平台 + 跨芯片（高通/地平线/黑芝麻）舱驾融合",
+      "ip_barriers": "全球第二大汽车安全供应商，同时在智能座舱、车联网与新能源高压管理具备全球车企直供资质",
+      "competitiveness": "业务遍布全球25个国家，2024年新获订单总额超800亿元人民币级别，并已向港交所递表推进A+H上市",
+      "mass_production_status": "全球超大规模量产，舱驾融合域控获头部车企定点",
+      "competitors": [
+        "博世",
+        "大陆",
+        "奥托立夫（安全）",
+        "德赛西威（座舱智驾）"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年营收超550亿元人民币，盈利能力持续修复（公开年报口径）",
+      "growth": "汽车电子与智能化新订单占比持续攀升",
+      "profitability": "稳步盈利，毛利率持续改善",
+      "employees": "全球超4万人（公开年报口径）",
+      "capex": "投入合肥智能制造基地、全球安全研发与机器人新业务孵化",
+      "capacity": "宁波、上海、合肥、天津（安全业务历史配套）及全球数十家工厂",
+      "customers_orders": "宝马、奔驰、大众、特斯拉、比亚迪、吉利、长安、理想、蔚来等全球几乎所有主流车企",
+      "manufacturing_bases": "宁波、合肥、湖州、天津及海外欧美亚多国工厂",
+      "rd_centers": "宁波、上海、合肥、德国、美国、日本",
+      "business_model": "全球化Tier1汽车安全与汽车电子系统直供",
+      "commercial_stage": "全球龙头智能化转型与A+H资本拓展期",
+      "data_notes": "财务数据引自均胜电子600699.SH公开年报及港股递表信息。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "港股A+H二次上市申请",
+          "date": "2025-01-16",
+          "amount": "已向港交所递交H股上市申请",
+          "investors": [
+            "港股机构与公众投资者"
+          ],
+          "source_url": "https://www.hkexnews.hk/"
+        }
+      ],
+      "valuation": "公开A股实时市值（600699.SH）",
+      "industrial_capital": "均胜集团控股",
+      "gov_fund_participation": "宁波、合肥等地产业支持",
+      "ipo_progress": "A股成熟上市公司，推进港股H股上市",
+      "recent_moves": "2025年初递表港交所冲刺A+H上市，同步切入具身智能机器人传感器与能源管理新赛道。"
+    },
+    "expansion": {
+      "hq": "宁波",
+      "rd_bases": "上海、宁波、合肥",
+      "prod_bases": "宁波、合肥、天津（安全板块）及海外基地",
+      "landed_projects": "合肥汽车安全与电子产业基地、与黑芝麻智能联合开发舱驾一体域控",
+      "recent_expansion": "推进港股上市募资，加码舱驾一体域控、5G-V2X及机器人新业务",
+      "capacity_plans": "提升汽车电子智能制造与海外本土化交付能力",
+      "new_subsidiaries": "均联智行（智能网联板块）、均胜具身智能机器人等",
+      "hiring_signals": "招聘舱驾融合软件、V2X通信及具身智能机器人硬件工程师",
+      "project_announcements": "2025年1月正式向港交所递交H股上市申请"
+    },
+    "investment_research": {
+      "stage": "A+H资本拓展与汽车电子/机器人新业务布局期",
+      "key_resource_needs": "5G-V2X车路云示范应用、北方汽车电子软件研发载体、机器人传感器生态",
+      "expansion_demand": "中：均胜安全在天津已有产业基础，可推动其智能化板块（均联智行）在滨海高新区落地V2X与软件研发分部",
+      "tianjin_match_score": 81,
+      "tianjin_match_reason": "依托均胜在津既有产业渊源，重点撬动其高附加值的均联智行（V2X与舱驾软件）增量业务落地高新区",
+      "target_project_types": [
+        "均联智行北方V2X与车联网研发中心",
+        "均胜机器人传感业务北方合作节点"
+      ],
+      "entry_points": [
+        "通过天津既有均胜安全工厂高层渠道对接均联智行管理层",
+        "结合天津国家级车联网先导区与2026新条例推介V2X合作"
+      ],
+      "obstacles": [
+        "智能化总部已布局上海与宁波，重大制造项目优先落地合肥与宁波"
+      ],
+      "verify_questions": [
+        "均联智行在推进京津冀车路云与北方车企V2X业务时，是否有在津设立研发交付分部的规划？"
+      ],
+      "strategy": "以老带新（借安全业务基础引智能化软件业务），聚焦均联智行V2X与软件研发。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-blacksesame",
+        "target_name": "黑芝麻智能",
+        "type": "武当C1200舱驾一体战略合作及基石股东",
+        "confirmed": true,
+        "source_url": "https://www.joyson.com/"
+      },
+      {
+        "target_company_id": "cmp-seyond",
+        "target_name": "图达通",
+        "type": "早期生态投资与合作",
+        "confirmed": true,
+        "source_url": "https://www.joyson.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-01-16",
+        "event": "正式向香港联交所递交H股上市申请，推进A+H双资本平台布局",
+        "category": "资本上市",
+        "source_url": "https://www.hkexnews.hk/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "均胜电子官网",
+        "url": "https://www.joyson.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "港交所披露易",
+        "url": "https://www.hkexnews.hk/",
+        "date": "2025-01-16"
+      }
+    ]
+  },
+  {
+    "id": "cmp-navinfo",
+    "name": "北京四维图新科技股份有限公司",
+    "short_name": "四维图新",
+    "former_names": [],
+    "role": "supporting",
+    "website": "https://www.navinfo.com/",
+    "founded_year": 2002,
+    "headquarters": "北京市海淀区",
+    "registration_place": "北京市",
+    "leadership": "程鹏（CEO）",
+    "ownership_type": "国有参股混合所有制上市公司（亦庄国投为重要股东）",
+    "listing_status": "A股主板上市",
+    "stock_code": "002405.SZ",
+    "track": "汽车数据合规 / 轻量化地图 / 车规MCU芯片（杰发科技） / 智驾方案",
+    "chain_layer": "upstream",
+    "chain_nodes": [
+      "node-hdmap",
+      "node-v2x",
+      "node-auto-os"
+    ],
+    "tech_profile": {
+      "core_tech": "“智云、智驾、智舱、智芯”四维一体布局，涵盖汽车数据安全合规闭环平台、HD Lite轻量化地图、杰发科技车规级MCU/SoC芯片及高性价比行泊一体方案",
+      "products": [
+        "汽车数据合规云平台",
+        "HD Lite轻量化导航地图",
+        "杰发科技AC78系列车规MCU与座舱SoC",
+        "NI in Car一体机智驾方案"
+      ],
+      "tech_route": "从传统高精地图全面转型“数据合规底座+车规MCU芯片+高性价比智驾Tier1”",
+      "ip_barriers": "国内稀缺甲级测绘资质与汽车数据合规先发壁垒；旗下杰发科技车规MCU累计出货超数千万颗",
+      "competitiveness": "在车企数据合规脱敏、外资车企在华智驾合规落地及车规MCU国产替代赛道具备强卡位优势",
+      "mass_production_status": "杰发车规芯片与数据合规平台已在数十家国内外车企大规模商用",
+      "competitors": [
+        "高德地图",
+        "百度地图",
+        "兆易创新/芯驰（MCU板块）"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年营收超35亿元人民币（公开年报口径），智驾与芯片业务占比持续提升",
+      "growth": "数据合规与杰发车规MCU芯片成为核心增长引擎",
+      "profitability": "处于战略转型投入期，2024年仍呈亏损但正持续减亏聚焦核心业务",
+      "employees": "超4000人（公开年报口径）",
+      "capex": "投入汽车数据合规云中心、杰发新一代车规MCU研发与智驾量产交付",
+      "capacity": "软件+Fabless芯片设计模式",
+      "customers_orders": "宝马、奔驰、大众、丰田、比亚迪、吉利、长安、奇瑞等",
+      "manufacturing_bases": "Fabless委外代工（芯片）+ 软件云服务",
+      "rd_centers": "北京、合肥（杰发科技）、武汉、上海、西安",
+      "business_model": "数据合规云服务订阅 + 车规芯片销售 + 智驾软硬件交付",
+      "commercial_stage": "战略转型深水期",
+      "data_notes": "财务数据引自四维图新002405.SZ公开定期报告。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "战略股东入股（亦庄国投）",
+          "date": "2022-01-01",
+          "amount": "北京亦庄国际投资发展有限公司成为第一大股东",
+          "investors": [
+            "亦庄国投",
+            "腾讯（重要股东）"
+          ],
+          "source_url": "https://www.szse.cn/"
+        }
+      ],
+      "valuation": "公开A股实时市值（002405.SZ）",
+      "industrial_capital": "腾讯、北京亦庄国投",
+      "gov_fund_participation": "北京亦庄国投为第一大股东",
+      "ipo_progress": "深交所主板上市公司",
+      "recent_moves": "全面押注“NI in Car”极致性价比智驾方案及汽车数据合规闭环服务，并深度参与北京车路云一体化试点。"
+    },
+    "expansion": {
+      "hq": "北京",
+      "rd_bases": "北京、合肥、武汉、上海",
+      "prod_bases": "软件与Fabless模式",
+      "landed_projects": "北京亦庄车路云与数据合规项目、合肥杰发科技芯片总部",
+      "recent_expansion": "随着国家强化智驾数据安全监管及L3准入推进，其汽车数据合规云平台与轻量化地图需求快速增长",
+      "capacity_plans": "扩大杰发车规MCU产品线及数据合规算力节点",
+      "new_subsidiaries": "杰发科技、六分科技（高精定位）、中寰卫星（商用车）等",
+      "hiring_signals": "招聘汽车数据合规架构师、车规MCU应用工程师及车路云项目经理",
+      "project_announcements": "公开披露获多家外资与自主车企数据合规及轻量化地图定点"
+    },
+    "investment_research": {
+      "stage": "数据合规与车规MCU双轮转型期",
+      "key_resource_needs": "高性价比信创云算力与数据合规机房、中汽中心数据安全标准协同、京津冀车路云订单",
+      "expansion_demand": "中高：总部在北京且转型期对降本增效高度敏感，滨海高新区信创算力与数据合规载体具备极强吸引力",
+      "tianjin_match_score": 86,
+      "tianjin_match_reason": "滨海高新区“中国信创谷”算力安全底座+中汽中心数据安全测评+距北京总部近，完美契合四维图新数据合规云与商用车网联业务落地",
+      "target_project_types": [
+        "四维图新汽车数据合规北方算力与运营节点",
+        "杰发科技北方车规芯片应用适配中心"
+      ],
+      "entry_points": [
+        "联合国家超算天津中心与中汽数据对接其数据合规云业务",
+        "依托高新区信创集成电路政策对接旗下杰发科技"
+      ],
+      "obstacles": [
+        "北京亦庄国投为第一大股东，核心总部与主体税收稳固在北京"
+      ],
+      "verify_questions": [
+        "2026年服务京津冀及外资车企（如一汽丰田、一汽大众）的数据合规节点是否可部署于滨海高新区信创算力中心？"
+      ],
+      "strategy": "主打“汽车数据合规安全节点+信创算力成本优势”，切入其高成长的数据合规与车规MCU细分业务。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-catarc",
+        "target_name": "中汽中心",
+        "type": "汽车数据安全标准与合规合作",
+        "confirmed": true,
+        "source_url": "https://www.navinfo.com/"
+      },
+      {
+        "target_company_id": "cmp-horizon",
+        "target_name": "地平线",
+        "type": "智驾芯片与地图生态合作",
+        "confirmed": true,
+        "source_url": "https://www.navinfo.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-10-16",
+        "event": "发布基于地平线/高通平台的“NI in Car”极致性价比智驾及舱泊一体方案",
+        "category": "产品发布",
+        "source_url": "https://www.navinfo.com/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "四维图新官网",
+        "url": "https://www.navinfo.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "深交所信息披露",
+        "url": "https://www.szse.cn/",
+        "date": "2025-04-01"
+      }
+    ]
+  },
+  {
+    "id": "cmp-mogulink",
+    "name": "蘑菇车联信息科技有限公司",
+    "short_name": "蘑菇车联",
+    "former_names": [],
+    "role": "supporting",
+    "website": "https://www.mogo.ai/",
+    "founded_year": 2017,
+    "headquarters": "北京市顺义区",
+    "registration_place": "北京市",
+    "leadership": "朱磊（创始人兼CEO）",
+    "ownership_type": "民营独角兽企业",
+    "listing_status": "未上市",
+    "stock_code": "无",
+    "track": "车路云一体化（AI数字道路基站 + 自动驾驶车队 + 云控平台）",
+    "chain_layer": "midstream",
+    "chain_nodes": [
+      "node-v2x"
+    ],
+    "tech_profile": {
+      "core_tech": "MogoMind大模型与车路云一体化全栈系统（AI数字道路基站MRS、自动驾驶巴士MOGOBUS、城市级AI云控平台）",
+      "products": [
+        "AI数字道路基站（路侧多传感器+边缘计算）",
+        "MOGOBUS无人驾驶巴士",
+        "城市车路云一体化总包方案"
+      ],
+      "tech_route": "车路云一体化强协同路线（面向2G/2B城市级智慧交通）",
+      "ip_barriers": "国内最早大规模交付城市级车路云一体化项目的代表企业之一，具备路侧感知到云控全栈自研能力",
+      "competitiveness": "已在北京、湖南衡阳、云南大理、四川天府新区、山东烟台等十余城落地示范项目",
+      "mass_production_status": "路侧AI基站与无人接驳小巴已实现多城批量部署",
+      "competitors": [
+        "百度Apollo（车路协同）",
+        "华为车路云",
+        "千方科技",
+        "经纬恒润"
+      ]
+    },
+    "financials": {
+      "revenue": "未知（非上市公司，未公开审计财报）",
+      "growth": "高度受各地政府车路云财政预算与项目回款节奏影响",
+      "profitability": "未知（重资产2G模式资金占用较高）",
+      "employees": "未知",
+      "capex": "投入AI路侧基站研发、大模型云控平台及城市项目垫资/建设",
+      "capacity": "路侧设备与合作整车改装交付能力",
+      "customers_orders": "多地地方政府、城投平台、交通集团及景区/园区",
+      "manufacturing_bases": "合作制造及区域集成",
+      "rd_centers": "北京、上海、长沙、成都",
+      "business_model": "城市级车路云一体化项目总包（2G） + 自动驾驶接驳运维服务",
+      "commercial_stage": "政策驱动的区域项目拓展期",
+      "data_notes": "非上市公司，财务指标均标为未知；公开融资停留在2023年5月C2轮，商业回款需审慎核验。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "C2轮融资",
+          "date": "2023-05-10",
+          "amount": "5.8亿元人民币",
+          "investors": [
+            "成都科创投",
+            "珠海海都科创投",
+            "腾讯",
+            "易鑫"
+          ],
+          "source_url": "https://www.mogo.ai/"
+        }
+      ],
+      "valuation": "约30亿美元（2023年5月C2轮公开报道口径，近年无新公开估值更新）",
+      "industrial_capital": "腾讯、京东、易鑫、比亚迪（合作）",
+      "gov_fund_participation": "成都科创投、珠海海都科创投等地方国资",
+      "ipo_progress": "暂无公开IPO递表或明确上市时间表",
+      "recent_moves": "随国家20城车路云试点启动积极参与各地竞标，并推出MogoMind交通大模型拓展海外（如新加坡）。"
+    },
+    "expansion": {
+      "hq": "北京顺义",
+      "rd_bases": "北京、上海、成都",
+      "prod_bases": "合作制造",
+      "landed_projects": "北京通州/顺义、衡阳、大理、天府新区、烟台、桐乡等车路云项目",
+      "recent_expansion": "积极争取国家首批及后续批次车路云试点城市订单，探索轻量化路侧部署模式",
+      "capacity_plans": "随中标项目按需交付",
+      "new_subsidiaries": "在项目落地城市设立区域子公司",
+      "hiring_signals": "招聘车路云解决方案架构师、2G政企商务及交通大模型工程师",
+      "project_announcements": "公开披露中标多地车路云一体化及无人小巴示范项目"
+    },
+    "investment_research": {
+      "stage": "2G车路云项目拓展期（需审慎评估财政投入与商业可持续性）",
+      "key_resource_needs": "政府车路云基建订单、地方城投合作与产业基金支持",
+      "expansion_demand": "中高（高度依赖地方政府采购订单驱动落地）",
+      "tianjin_match_score": 70,
+      "tianjin_match_reason": "技术契合车路云方向，但商业模式偏重2G财政投入且近年未披露新一轮大额市场化融资，招商需严控政府垫资风险",
+      "target_project_types": [
+        "轻量化车路云示范合作（须严控财政预算与回款边界）"
+      ],
+      "entry_points": [
+        "优先以小范围高新区园区示范验证技术与履约能力，不盲目承诺大规模财政总包"
+      ],
+      "obstacles": [
+        "2G重资产模式受地方财政约束大；近年资本市场融资节奏放缓，需核实真实现金流与履约能力"
+      ],
+      "verify_questions": [
+        "2024—2026年实际已验收并回款的城市级车路云项目清单及营收规模？",
+        "最新现金流状况及除2G外的市场化造血能力？"
+      ],
+      "strategy": "审慎观察、小步试点：先核验过往项目真实回款与运营成效，避免“以巨额财政采购换空壳区域子公司”的招商陷阱。",
+      "credibility": "medium",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-seyond",
+        "target_name": "图达通",
+        "type": "激光雷达供应商",
+        "confirmed": true,
+        "source_url": "https://www.seyond.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2023-05-10",
+        "event": "完成5.8亿元C2轮融资，估值达30亿美元",
+        "category": "融资事件",
+        "source_url": "https://www.mogo.ai/"
+      },
+      {
+        "date": "2024-07-03",
+        "event": "国家首批20城车路云试点名单公布，深度参与多地试点竞标",
+        "category": "行业催化",
+        "source_url": "https://www.mogo.ai/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "蘑菇车联官网",
+        "url": "https://www.mogo.ai/",
+        "date": "2026-03-01"
+      }
+    ]
+  },
+  {
+    "id": "cmp-foryou",
+    "name": "惠州市华阳集团股份有限公司",
+    "short_name": "华阳集团",
+    "former_names": [],
+    "role": "supporting",
+    "website": "https://www.foryougroup.com/",
+    "founded_year": 1993,
+    "headquarters": "广东省惠州市",
+    "registration_place": "广东省惠州市",
+    "leadership": "邹淦荣（董事长兼总裁）",
+    "ownership_type": "民营控股上市公司",
+    "listing_status": "A股主板上市",
+    "stock_code": "002906.SZ",
+    "track": "AR-HUD龙头 / 智能座舱域控 / 精密压铸（激光雷达/电控壳体）",
+    "chain_layer": "midstream",
+    "chain_nodes": [
+      "node-cockpit",
+      "node-camera",
+      "node-light-control"
+    ],
+    "tech_profile": {
+      "core_tech": "斜投影/双焦面/光波导/VPD全景显示AR-HUD、智能座舱域控与电子外后视镜CMS、车规级精密压铸件（激光雷达壳体、域控壳体）",
+      "products": [
+        "AR-HUD与W-HUD抬头显示系统",
+        "智能座舱域控制器与无线充电",
+        "电子外后视镜CMS",
+        "汽车智能化精密压铸件"
+      ],
+      "tech_route": "汽车电子（HUD+座舱） + 精密压铸（智能零部件壳体）双主业协同",
+      "ip_barriers": "国内乘用车HUD（含AR-HUD）前装市占率连续稳居全国第一，技术路线覆盖TFT/DLP/LCoS/光波导全方案",
+      "competitiveness": "业绩增长稳健强劲，客户全面覆盖长城、长安、奇瑞、比亚迪、吉利、蔚来、极氪、赛力斯、一汽、广汽及Stellantis等海外车企",
+      "mass_production_status": "HUD年出货量突破百万套级，精密压铸产能满载扩建",
+      "competitors": [
+        "德赛西威",
+        "水晶光电",
+        "华为AR-HUD",
+        "均胜电子"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年营收突破100亿元人民币，归母净利润同比高增（公开年报口径）",
+      "growth": "连续多年保持30%以上高成长，HUD与精密压铸双引擎爆发",
+      "profitability": "盈利质量高，现金流健康",
+      "employees": "超7000人（公开年报口径）",
+      "capex": "持续投入惠州工业园、江苏长兴精密压铸基地及海外泰国/墨西哥布局",
+      "capacity": "惠州、浙江长兴、江苏无锡等基地持续扩产",
+      "customers_orders": "长城汽车（核心大客户）、长安、奇瑞、比亚迪、吉利、一汽、赛力斯、大众、福特等",
+      "manufacturing_bases": "广东惠州、浙江长兴、江苏无锡等",
+      "rd_centers": "惠州、上海、深圳、厦门、大连",
+      "business_model": "汽车电子前装Tier1 + 汽车精密压铸件制造",
+      "commercial_stage": "百亿营收高成长扩产期",
+      "data_notes": "财务数据引自华阳集团002906.SZ 2024年年度报告公开披露口径。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "A股定增融资",
+          "date": "2023-08-10",
+          "amount": "约14亿元人民币（用于智能汽车电子与精密压铸扩产）",
+          "investors": [
+            "A股机构投资者"
+          ],
+          "source_url": "https://www.szse.cn/"
+        }
+      ],
+      "valuation": "公开A股实时市值（002906.SZ）",
+      "industrial_capital": "民营控股上市公司",
+      "gov_fund_participation": "无",
+      "ipo_progress": "深交所主板成熟上市公司",
+      "recent_moves": "2024年营收首破百亿大关，VPD全景抬头显示与新一代AR-HUD获多家头部车企定点。"
+    },
+    "expansion": {
+      "hq": "惠州",
+      "rd_bases": "惠州、上海、大连、深圳",
+      "prod_bases": "惠州、长兴、无锡",
+      "landed_projects": "浙江长兴精密压铸新工厂、惠州智能电子产业园",
+      "recent_expansion": "北方大客户（长城、一汽、北汽、理想）订单量极大，目前北方仅有大连软件研发分部，华北尚缺研发交付与精密制造节点",
+      "capacity_plans": "持续扩充AR-HUD、座舱域控及精密压铸产能",
+      "new_subsidiaries": "华阳多媒体、华阳通用、华阳精机等核心子公司",
+      "hiring_signals": "招聘HUD光学设计、座舱软件研发、VPD显示及华北客户工程师",
+      "project_announcements": "公开披露2024年营收突破百亿元并斩获多项全景显示与AR-HUD大单"
+    },
+    "investment_research": {
+      "stage": "破百亿后的高成长扩产与北方客户近地化窗口",
+      "key_resource_needs": "光学研发人才（天大精仪）、服务长城（保定/天津）与一汽（天津/长春）的华北研发交付中心、精密制造厂房",
+      "expansion_demand": "高：长城汽车与一汽是其核心大客户，且AR-HUD高度依赖高端光学工程人才",
+      "tianjin_match_score": 88,
+      "tianjin_match_reason": "天津大学精密光学人才全中国领先，叠加毗邻长城与一汽丰田的区位，极易吸引华阳多媒体设立北方光学研发/交付基地",
+      "target_project_types": [
+        "华阳多媒体北方光学（AR-HUD）研发中心",
+        "华北座舱电子客户交付与测试分部"
+      ],
+      "entry_points": [
+        "联合天津大学精仪学院光学实验室与长城/一汽丰田共同邀约对接",
+        "提供滨海高新区光学研发载体与人才引进补贴"
+      ],
+      "obstacles": [
+        "主力制造仍集中于惠州与长兴，宜先引光学研发中心再图北方制造分厂"
+      ],
+      "verify_questions": [
+        "2026年VPD与光波导AR-HUD研发扩张中，是否考虑依托天津大学光学人才在滨海高新区设立北方光学研发分中心？"
+      ],
+      "strategy": "主打“天大精仪光学人才+长城/一汽近地配套”，精准招引其AR-HUD光学研发与北方交付中心。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-huawei-yinwang",
+        "target_name": "华为引望",
+        "type": "鸿蒙座舱与智能车生态合作",
+        "confirmed": true,
+        "source_url": "https://www.foryougroup.com/"
+      },
+      {
+        "target_company_id": "cmp-sunny",
+        "target_name": "舜宇光学",
+        "type": "HUD光学镜片供应链合作",
+        "confirmed": false,
+        "source_url": "https://www.foryougroup.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-03-25",
+        "event": "公布2024年年报，营收首次突破100亿元人民币大关，HUD市占率稳居全国第一",
+        "category": "业绩里程碑",
+        "source_url": "https://www.szse.cn/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "华阳集团官网",
+        "url": "https://www.foryougroup.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "深交所信息披露",
+        "url": "https://www.szse.cn/",
+        "date": "2025-03-25"
+      }
+    ]
+  },
+  {
+    "id": "cmp-sunny",
+    "name": "舜宇光学科技（集团）有限公司",
+    "short_name": "舜宇光学",
+    "former_names": [],
+    "role": "supporting",
+    "website": "https://www.sunnyoptical.com/",
+    "founded_year": 1984,
+    "headquarters": "浙江省宁波市余姚市",
+    "registration_place": "开曼群岛（中国总部位于宁波余姚）",
+    "leadership": "王文杰（董事会主席）",
+    "ownership_type": "民营上市公司",
+    "listing_status": "港股上市（恒生指数成分股）",
+    "stock_code": "02382.HK",
+    "track": "全球第一车载摄像头镜头 / 激光雷达光学件 / AR-HUD光机",
+    "chain_layer": "upstream",
+    "chain_nodes": [
+      "node-camera"
+    ],
+    "tech_profile": {
+      "core_tech": "800万像素及以上高阶智驾玻璃/玻塑混合车载镜头、COB车载摄像头模组、激光雷达收发光学镜片与转镜、AR-HUD PGU光机",
+      "products": [
+        "车载ADAS镜头（全球市占率第一）",
+        "车载摄像头模组",
+        "激光雷达光学部件",
+        "AR-HUD光学模块与智能大灯投影模组"
+      ],
+      "tech_route": "超精密光学设计制造平台覆盖视觉+激光雷达+座舱显示三大汽车光学赛道",
+      "ip_barriers": "连续十余年稳居全球车载镜头出货量第一（全球份额超30%），车规光学镀膜与高低温可靠性壁垒深厚",
+      "competitiveness": "“智驾平权”推动单车摄像头数量从3-5颗增至10-12颗，8M高像素镜头放量直接驱动公司车载业务高速增长",
+      "mass_production_status": "车载镜头年出货量突破1亿颗大关，稳居全球绝对龙头",
+      "competitors": [
+        "联创电子",
+        "欧菲光",
+        "宇瞳光学",
+        "水晶光电"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年总营收超380亿元人民币，净利润实现大幅翻倍增长（公开年报口径）",
+      "growth": "受益于手机光学复苏与车载高阶智驾镜头量价齐升",
+      "profitability": "盈利能力强劲恢复",
+      "employees": "超2.5万人（公开年报口径）",
+      "capex": "持续投入车载光学自动化产线、XR/机器人视觉及海外越南/印度/墨西哥工厂",
+      "capacity": "余姚、宁波、杭州、上海、信阳及海外越南/墨西哥工厂",
+      "customers_orders": "Mobileye、英伟达、地平线生态、博世、法雷奥、比亚迪、蔚小理、特斯拉、禾赛、速腾等",
+      "manufacturing_bases": "浙江余姚/宁波、河南信阳、广东中山、越南、墨西哥",
+      "rd_centers": "宁波、上海、杭州、日本、北美",
+      "business_model": "车规级光学元器件与模组全球直供",
+      "commercial_stage": "全球光学龙头智驾红利放量期",
+      "data_notes": "财务数据引自舜宇光学02382.HK 2024年年度报告公开披露口径。"
+    },
+    "capital": {
+      "rounds": [],
+      "valuation": "公开港股实时市值（02382.HK）",
+      "industrial_capital": "民营控股恒指蓝筹股",
+      "gov_fund_participation": "无",
+      "ipo_progress": "港交所主板成熟上市公司",
+      "recent_moves": "2024年车载镜头出货突破1亿颗大关，并加快车载摄像头模组与智能机器人视觉布局。"
+    },
+    "expansion": {
+      "hq": "宁波余姚",
+      "rd_bases": "宁波、上海、杭州",
+      "prod_bases": "浙江、河南、广东及海外",
+      "landed_projects": "余姚城西光电产业园、车载模组扩产项目",
+      "recent_expansion": "随单车摄像头与智驾视觉渗透率大增，正扩大8M高阶模组与机器人视觉研发",
+      "capacity_plans": "稳步扩充车载模组与AR-HUD光机产能",
+      "new_subsidiaries": "舜宇车载光学、舜宇智领等",
+      "hiring_signals": "招聘车载光学设计、机器人视觉感知及自动化工艺工程师",
+      "project_announcements": "公开披露2024年车载镜头全年出货量首次突破1亿颗"
+    },
+    "investment_research": {
+      "stage": "全球车载光学绝对龙头、智驾与机器人双轮驱动期",
+      "key_resource_needs": "高端光电研发人才（天津大学精仪学院）、北方智能车灯与激光雷达客户对接",
+      "expansion_demand": "中：制造基地高度集中于浙江、河南与海外，但存在与天津高校光电产学研及北方光学检测合作空间",
+      "tianjin_match_score": 75,
+      "tianjin_match_reason": "聚焦天津大学精密光学产学研联合实验室与车载光学检测合作，不盲目追求重资产镜片工厂",
+      "target_project_types": [
+        "舜宇—天津大学车载/机器人光学联合研发中心"
+      ],
+      "entry_points": [
+        "通过天津大学精仪学院校友与科研合作通道建立高层联系"
+      ],
+      "obstacles": [
+        "制造集群深度绑定浙江余姚总部与河南信阳低成本基地"
+      ],
+      "verify_questions": [
+        "在机器人视觉与新一代AR-HUD光机预研上，是否愿依托天津大学光电学科在滨海高新区设立前沿光学研究所？"
+      ],
+      "strategy": "走“高校光电产学研引智”路线，争取落地前沿光学研发分支而非传统制造工厂。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-byd",
+        "target_name": "比亚迪",
+        "type": "车载摄像头镜头核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.sunnyoptical.com/"
+      },
+      {
+        "target_company_id": "cmp-hesai",
+        "target_name": "禾赛科技",
+        "type": "激光雷达光学件合作",
+        "confirmed": false,
+        "source_url": "https://www.sunnyoptical.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-01-10",
+        "event": "公布2024年全年车载镜头出货量突破1.02亿颗，继续稳居全球第一",
+        "category": "业务里程碑",
+        "source_url": "https://www.hkexnews.hk/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "舜宇光学官网",
+        "url": "https://www.sunnyoptical.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "港交所披露易",
+        "url": "https://www.hkexnews.hk/",
+        "date": "2025-03-24"
+      }
+    ]
+  },
+  {
+    "id": "cmp-iflytek",
+    "name": "科大讯飞股份有限公司",
+    "short_name": "科大讯飞",
+    "former_names": [],
+    "role": "supporting",
+    "website": "https://www.iflytek.com/",
+    "founded_year": 1999,
+    "headquarters": "安徽省合肥市高新区",
+    "registration_place": "安徽省合肥市",
+    "leadership": "刘庆峰（董事长）",
+    "ownership_type": "国有参股混合所有制上市公司（中国移动为重要股东）",
+    "listing_status": "A股主板上市",
+    "stock_code": "002230.SZ",
+    "track": "智能座舱大模型语音交互 / 车载声学系统",
+    "chain_layer": "midstream",
+    "chain_nodes": [
+      "node-cockpit"
+    ],
+    "tech_profile": {
+      "core_tech": "讯飞星火汽车大模型（多模态端云协同交互）、多音区免唤醒语音识别、iFLYSOUND智能车载音响与主动降噪系统",
+      "products": [
+        "星火汽车大模型座舱解决方案",
+        "飞鱼OS智能座舱软件",
+        "iFLYSOUND汽车声学硬件与功放"
+      ],
+      "tech_route": "国产全国产化算力训练大模型 + 汽车语音软硬一体化（语音+声学）",
+      "ip_barriers": "国内汽车智能语音前装市占率多年稳居第一，且星火大模型基于全国产算力底座训练，具备极高信息安全合规性",
+      "competitiveness": "累计前装搭载汽车突破6000万辆，深度合作奇瑞、广汽、长安、长城、一汽、大众、丰田等国内外车企，并随中国车企出海提供多语种语音",
+      "mass_production_status": "数千万辆级前装商用，星火大模型与iFLYSOUND快速上车",
+      "competitors": [
+        "思必驰",
+        "百度小度车载",
+        "字节豆包汽车",
+        "华为小艺"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年营收超230亿元人民币（公开年报口径），汽车业务保持稳健增长",
+      "growth": "星火大模型上车与多语种出海带动智能汽车业务单车价值量提升",
+      "profitability": "受大模型研发高投入影响利润阶段性承压，但经营现金流改善明显",
+      "employees": "超1.4万人（公开年报口径）",
+      "capex": "持续投入全国产算力训练集群与汽车声学/大模型产品研发",
+      "capacity": "软件+合作声学硬件制造",
+      "customers_orders": "奇瑞、广汽、长安、长城、一汽、比亚迪、大众、丰田等数十家车企",
+      "manufacturing_bases": "合肥及合作制造",
+      "rd_centers": "合肥、北京、上海、深圳、天津（已有AI生态布局）",
+      "business_model": "车载语音/大模型软件授权 + 汽车声学硬件销售",
+      "commercial_stage": "大模型重构座舱交互升级期",
+      "data_notes": "财务数据引自科大讯飞002230.SZ公开定期报告。"
+    },
+    "capital": {
+      "rounds": [],
+      "valuation": "公开A股实时市值（002230.SZ）",
+      "industrial_capital": "中国移动（重要战略股东）",
+      "gov_fund_participation": "安徽及合肥国资长期支持",
+      "ipo_progress": "深交所主板成熟上市公司",
+      "recent_moves": "推进讯飞星火大模型与端侧多模态交互全面上车，并加速服务自主品牌出海多语种座舱。"
+    },
+    "expansion": {
+      "hq": "合肥",
+      "rd_bases": "合肥、北京、上海、深圳、天津",
+      "prod_bases": "合肥及合作声学工厂",
+      "landed_projects": "天津智汇谷/滨海AI生态项目（讯飞在津已有良好合作基础）",
+      "recent_expansion": "围绕汽车出海多语种大模型与国产信创算力适配持续扩充汽车BU研发交付力量",
+      "capacity_plans": "扩大汽车声学（iFLYSOUND）与大模型交付团队",
+      "new_subsidiaries": "讯飞智能汽车事业部及各地生态公司",
+      "hiring_signals": "招聘车载大模型应用、汽车声学调音、多语种AI及北方车企交付经理",
+      "project_announcements": "公开披露星火汽车大模型获奇瑞、广汽、一汽、长城等多家主机厂定点"
+    },
+    "investment_research": {
+      "stage": "在津已有生态基础、汽车大模型升级扩张期",
+      "key_resource_needs": "国产信创算力协同、服务一汽/长城/一汽丰田的北方汽车AI适配中心、天津港汽车出海多语种测试",
+      "expansion_demand": "高：讯飞在天津本就有深厚合作基础，顺势将其高成长的“智能汽车北方研发与出海多语种适配中心”引入滨海高新区阻力小、见效快",
+      "tianjin_match_score": 89,
+      "tianjin_match_reason": "讯飞全国产算力大模型基因与滨海高新区“中国信创谷”高度同频，且具备现成在津合作通道",
+      "target_project_types": [
+        "科大讯飞智能汽车北方研发中心",
+        "汽车出海多语种座舱大模型适配基地"
+      ],
+      "entry_points": [
+        "借力讯飞在津既有合作平台对接汽车BU高层",
+        "提供滨海高新区信创算力补贴及一汽丰田/长城本地对接"
+      ],
+      "obstacles": [
+        "汽车BU总部深度扎根合肥，需明确北方分部的差异化职能（如出海多语种与华北车企驻场）"
+      ],
+      "verify_questions": [
+        "2026年服务一汽、长城、北汽的星火座舱大模型交付团队是否可扩建落地滨海高新区？"
+      ],
+      "strategy": "以“信创算力+汽车出海多语种座舱”为特色抓手，推动讯飞在津合作向高价值智能汽车细分赛道升级。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-trunk",
+        "target_name": "主线科技",
+        "type": "讯飞创投早期投资方",
+        "confirmed": true,
+        "source_url": "https://www.trunk.tech/"
+      },
+      {
+        "target_company_id": "cmp-catarc",
+        "target_name": "中汽中心",
+        "type": "智能座舱AI语音测评合作",
+        "confirmed": true,
+        "source_url": "https://www.catarc.ac.cn/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-10-24",
+        "event": "发布升级版讯飞星火汽车大模型及端云协同多模态交互方案",
+        "category": "产品发布",
+        "source_url": "https://www.iflytek.com/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "科大讯飞官网",
+        "url": "https://www.iflytek.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "深交所信息披露",
+        "url": "https://www.szse.cn/",
+        "date": "2025-04-01"
+      }
+    ]
+  },
+  {
+    "id": "cmp-qcraft",
+    "name": "北京轻舟智航科技有限公司（QCraft）",
+    "short_name": "轻舟智航",
+    "former_names": [],
+    "role": "supporting",
+    "website": "https://www.qcraft.ai/",
+    "founded_year": 2019,
+    "headquarters": "北京市海淀区 / 苏州市",
+    "registration_place": "北京市",
+    "leadership": "于骞（联合创始人兼CEO）、侯聪（联合创始人兼CTO）",
+    "ownership_type": "民营独角兽企业",
+    "listing_status": "筹备港股IPO（市场传闻秘密递表）",
+    "stock_code": "拟港股上市",
+    "track": "中高阶量产智驾方案（NOA）/ 无人驾驶小巴",
+    "chain_layer": "midstream",
+    "chain_nodes": [
+      "node-ad-algo",
+      "node-robobus"
+    ],
+    "tech_profile": {
+      "core_tech": "“乘风”中高阶智驾解决方案（深度适配地平线征程6系列，覆盖高速NOA至无图城市NOA）、端到端大模型及L4龙舟ONE无人小巴",
+      "products": [
+        "乘风Air/Pro/Max全阶量产智驾方案",
+        "龙舟ONE自动驾驶小巴"
+      ],
+      "tech_route": "极致性价比中算力平台（征程6M/6E/5）量产智驾 + L4无人小巴",
+      "ip_barriers": "地平线征程芯片生态最核心的量产算法合作伙伴之一，在理想等头部车企实现数十万套级稳定交付",
+      "competitiveness": "2025—2026年连续斩获奇瑞、立讯精密及头部主机厂与地方母基金超2亿美元战略注资，量产势头极猛",
+      "mass_production_status": "搭载轻舟智航NOA方案的量产车交付突破50万台级并向百万台迈进",
+      "competitors": [
+        "Momenta",
+        "大疆卓驭",
+        "鉴智机器人",
+        "元戎启行"
+      ]
+    },
+    "financials": {
+      "revenue": "未知（非上市公司，秘密筹备港股IPO阶段未公布审计营收）",
+      "growth": "随理想及多家新定点车企放量，量产交付与营收高速攀升",
+      "profitability": "未知",
+      "employees": "数百至千人级（公开报道口径）",
+      "capex": "重金投入端到端大模型研发、征程6全系列量产适配及IPO筹备",
+      "capacity": "轻资产算法软件方案商（与立讯精密、德赛等合作硬件）",
+      "customers_orders": "理想汽车（AD Pro核心软件伙伴）、奇瑞汽车、多家主流自主及合资主机厂",
+      "manufacturing_bases": "软件算法公司，硬件依托立讯精密等战略伙伴制造",
+      "rd_centers": "北京、苏州、上海、深圳、硅谷",
+      "business_model": "量产智驾软件授权（License）+ NRE开发费 + 无人小巴方案",
+      "commercial_stage": "大额融资后量产冲刺与IPO前夕",
+      "data_notes": "非上市公司，融资信息引自2025—2026年公开媒体与企业发布，财务指标标为未知。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "D轮融资",
+          "date": "2026-03-10",
+          "amount": "1亿美元",
+          "investors": [
+            "某国内头部主机厂",
+            "宁波宁海兴泰合基金",
+            "梁溪科创产业母基金"
+          ],
+          "source_url": "https://www.qcraft.ai/"
+        },
+        {
+          "round": "战略融资",
+          "date": "2025-04-15",
+          "amount": "1亿美元",
+          "investors": [
+            "奇瑞汽车",
+            "立讯精密"
+          ],
+          "source_url": "https://www.qcraft.ai/"
+        },
+        {
+          "round": "C轮/C+轮融资",
+          "date": "2024-06-20",
+          "amount": "数亿元人民币",
+          "investors": [
+            "中关村科学城公司",
+            "翠湖基金"
+          ],
+          "source_url": "https://www.qcraft.ai/"
+        }
+      ],
+      "valuation": "独角兽级别（具体最新估值未官方披露，标为未知）",
+      "industrial_capital": "奇瑞汽车、立讯精密、美团龙珠、字节跳动等",
+      "gov_fund_participation": "中关村科学城、梁溪科创产业母基金、宁波宁海兴泰合基金",
+      "ipo_progress": "2025下半年至2026年初市场传出已向港交所秘密递交上市材料，冲刺2026年内挂牌",
+      "recent_moves": "2026年3月刚完成1亿美元D轮融资，现金极其充裕，全面冲刺征程6平台百万台量产与港股上市。"
+    },
+    "expansion": {
+      "hq": "北京/苏州",
+      "rd_bases": "北京、苏州、上海、深圳",
+      "prod_bases": "硬件依托立讯精密等合作方",
+      "landed_projects": "北京总部、苏州研发基地、无锡梁溪科创产业落地合作",
+      "recent_expansion": "连续完成两轮各1亿美元融资且客户大幅扩容，正快速扩充端到端研发、测试验证与北方交付团队",
+      "capacity_plans": "支撑百万台级量产NOA软件交付",
+      "new_subsidiaries": "在地方产业基金投资地设立区域研发/运营子公司",
+      "hiring_signals": "大规模招聘端到端大模型、征程6部署优化、数据闭环及测试工程师",
+      "project_announcements": "2026年3月官宣完成1亿美元D轮融资，加速城市NOA普及与全球化"
+    },
+    "investment_research": {
+      "stage": "D轮刚融资1亿美元+冲刺港股IPO的超级扩张窗口！",
+      "key_resource_needs": "高性价比软件测试与数据闭环团队、中汽中心安全合规测试、北方车企客户拓展与地方产业基金合作",
+      "expansion_demand": "极高：总部在北京海淀，2025—2026年连续引入无锡/宁波地方母基金即证明其极愿通过“产业基金+落地分部”拓展区域布局",
+      "tianjin_match_score": 91,
+      "tianjin_match_reason": "过往融资路径清晰展示“地方基金+区域落地”模式，且距北京总部仅30分钟高铁，极易承接其华北测试/数据闭环分中心及无人小巴园区示范",
+      "target_project_types": [
+        "轻舟智航华北研发测试与数据闭环中心",
+        "滨海高新区龙舟ONE无人小巴示范项目"
+      ],
+      "entry_points": [
+        "复制无锡梁溪模式，联动滨海引导基金探讨Pre-IPO/港股基石投资+高新区研发分中心落地",
+        "同步提供华苑园区无人小巴示范采购"
+      ],
+      "obstacles": [
+        "已与苏州、无锡、宁波深度绑定，需提供差异化的京津冀算力/测试与北方客户价值"
+      ],
+      "verify_questions": [
+        "2026年D轮1亿美元融资及拟港股IPO募资中，华北研发测试与数据闭环团队的扩张选址规划？",
+        "是否愿意与滨海引导基金对接港股基石或区域子公司合作？"
+      ],
+      "strategy": "列为滨海高新区算法配套S级重点标的，打“基金招商+京津半小时研发圈+园区无人小巴场景”组合拳。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-horizon",
+        "target_name": "地平线",
+        "type": "征程芯片核心战略算法伙伴",
+        "confirmed": true,
+        "source_url": "https://www.qcraft.ai/"
+      },
+      {
+        "target_company_id": "cmp-lixiang",
+        "target_name": "理想汽车",
+        "type": "AD Pro量产智驾软件核心伙伴",
+        "confirmed": true,
+        "source_url": "https://www.qcraft.ai/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025-04-15",
+        "event": "获奇瑞汽车与立讯精密联合注资1亿美元战略融资",
+        "category": "融资事件",
+        "source_url": "https://www.qcraft.ai/"
+      },
+      {
+        "date": "2026-03-10",
+        "event": "宣布完成1亿美元D轮融资，加速推进高阶智驾量产与港股IPO筹备",
+        "category": "融资事件",
+        "source_url": "https://www.qcraft.ai/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "轻舟智航官网",
+        "url": "https://www.qcraft.ai/",
+        "date": "2026-03-10"
+      }
+    ]
+  },
+  {
+    "id": "cmp-keboda",
+    "name": "科博达技术股份有限公司",
+    "short_name": "科博达",
+    "former_names": [],
+    "role": "supporting",
+    "website": "https://www.keboda.com/",
+    "founded_year": 2003,
+    "headquarters": "上海市浦东新区",
+    "registration_place": "上海市",
+    "leadership": "柯桂华（董事长兼总裁）",
+    "ownership_type": "民营上市公司",
+    "listing_status": "A股主板上市",
+    "stock_code": "603786.SH",
+    "track": "汽车智能照明控制器 / 车身与底盘域控（DCC/ASC）",
+    "chain_layer": "midstream",
+    "chain_nodes": [
+      "node-light-control",
+      "node-domain-ctrl",
+      "node-connector"
+    ],
+    "tech_profile": {
+      "core_tech": "智能车灯控制器（LDC/ADB/DLP矩阵大灯控制）、车身域控制器（BDC）、底盘域控制器（DCC减振控制/空气悬架控制）及Efuse智能配电",
+      "products": [
+        "智能车灯控制系统",
+        "车身与底盘域控制器",
+        "AGS主动进气格栅与USB智能接口",
+        "热管理执行控制器"
+      ],
+      "tech_route": "从细分隐形冠军（车灯控制器）向“车身+底盘+Efuse”全车域控平台跃升",
+      "ip_barriers": "全球汽车照明电子控制器细分领域隐形冠军，长期直供大众、奥迪、保时捷、福特、宝马、雷诺等全球顶级车企",
+      "competitiveness": "业绩极为稳健、毛利率领先同行，近年成功切入理想、比亚迪、吉利、小米等国内头部新能源车企并实现底盘域控爆发",
+      "mass_production_status": "千万级控制器全球量产，日本/欧洲海外工厂加速落地",
+      "competitors": [
+        "海拉（佛瑞亚）",
+        "法雷奥",
+        "经纬恒润",
+        "德赛西威"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年营收接近60亿元人民币，归母净利润同比高增（公开年报口径）",
+      "growth": "受益于底盘域控与自主新能源放量，保持25%-30%高成长",
+      "profitability": "净利率持续保持在13%-15%的高水平，堪称汽车电子现金牛",
+      "employees": "约3000人级（公开年报口径）",
+      "capex": "投入安徽寿县新基地、嘉兴基地及海外日本/欧洲产能建设",
+      "capacity": "浙江嘉兴、温州、安徽寿县及海外工厂",
+      "customers_orders": "大众集团（奥迪/保时捷/一汽大众）、福特、宝马、理想、比亚迪、吉利、蔚来等",
+      "manufacturing_bases": "浙江嘉兴、温州、安徽寿县、海外日本/欧洲",
+      "rd_centers": "上海、长春、重庆、德国",
+      "business_model": "汽车电子控制器全球前装直供",
+      "commercial_stage": "隐形冠军向大域控平台跃升期",
+      "data_notes": "财务数据引自科博达603786.SH公开定期报告。"
+    },
+    "capital": {
+      "rounds": [],
+      "valuation": "公开A股实时市值（603786.SH）",
+      "industrial_capital": "家族控股优质民营上市公司",
+      "gov_fund_participation": "无",
+      "ipo_progress": "上交所主板成熟上市公司",
+      "recent_moves": "底盘域控（DCC/ASC）与车身域控获多家头部新能源车企大单，海外全球化交付提速。"
+    },
+    "expansion": {
+      "hq": "上海",
+      "rd_bases": "上海、长春、重庆、德国",
+      "prod_bases": "嘉兴、温州、寿县、海外",
+      "landed_projects": "安徽寿县制造基地、欧洲本地化布局",
+      "recent_expansion": "随一汽大众华北（天津）基地、理想（北京）、小米（北京）、一汽丰田（天津）智能化升级，京津冀交付与研发支持需求上升",
+      "capacity_plans": "稳步扩张域控制器与智能照明产线",
+      "new_subsidiaries": "科博达智能科技（涉足高阶智驾域控）等",
+      "hiring_signals": "招聘底盘域控软件、Autosar基础软件、车灯光学控制及大客户经理",
+      "project_announcements": "公开披露获全球车企多项底盘域控及新一代车灯控制器生命周期大单"
+    },
+    "investment_research": {
+      "stage": "高毛利隐形冠军域控扩张期",
+      "key_resource_needs": "高阶域控软件研发人才、一汽大众华北/一汽丰田/理想北方客户近地支持",
+      "expansion_demand": "中：核心研发在上海与长春，可作为补充目标对接其北方软件研发分部或域控测试中心",
+      "tianjin_match_score": 77,
+      "tianjin_match_reason": "科博达财务极其稳健、专注汽车电子控制器，且一汽大众华北基地位于天津，具备产业链近地切入点",
+      "target_project_types": [
+        "科博达华北域控研发与客户技术支持中心"
+      ],
+      "entry_points": [
+        "借力一汽大众天津华北基地及一汽丰田渠道推介滨海高新区软件研发载体"
+      ],
+      "obstacles": [
+        "已有长春研发中心辐射东北一汽，华北设点需凸显对北京/天津新能源客户集群的独特价值"
+      ],
+      "verify_questions": [
+        "面向北京（理想/小米）与天津（一汽大众/一汽丰田）客户群，2026年是否规划设立华北研发支持分部？"
+      ],
+      "strategy": "常态化跟踪对接，以“华北客户近地研发支持+高新区软件政策”切入。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-lixiang",
+        "target_name": "理想汽车",
+        "type": "车身与底盘域控供应商",
+        "confirmed": true,
+        "source_url": "https://www.keboda.com/"
+      },
+      {
+        "target_company_id": "cmp-byd",
+        "target_name": "比亚迪",
+        "type": "智能控制器供应商",
+        "confirmed": true,
+        "source_url": "https://www.keboda.com/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-10-30",
+        "event": "底盘域控与车身域控业务高速增长，成功拓展多家头部新能源车企新定点",
+        "category": "业务进展",
+        "source_url": "https://www.sse.com.cn/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "科博达官网",
+        "url": "https://www.keboda.com/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "上交所信息披露",
+        "url": "https://www.sse.com.cn/",
+        "date": "2025-04-01"
+      }
+    ]
+  },
+  {
+    "id": "cmp-baolong",
+    "name": "上海保隆汽车科技股份有限公司",
+    "short_name": "保隆科技",
+    "former_names": [],
+    "role": "supporting",
+    "website": "https://www.baolong.biz/",
+    "founded_year": 1997,
+    "headquarters": "上海市松江区",
+    "registration_place": "上海市",
+    "leadership": "陈洪凌（董事长）、张祖秋（总裁）",
+    "ownership_type": "民营上市公司",
+    "listing_status": "A股主板上市",
+    "stock_code": "603197.SH",
+    "track": "空气悬架龙头 / 汽车传感器 / 4D毫米波雷达与ADAS",
+    "chain_layer": "midstream",
+    "chain_nodes": [
+      "node-chassis",
+      "node-radar"
+    ],
+    "tech_profile": {
+      "core_tech": "空气悬架系统（空气弹簧、储气罐、高度传感器、闭式空压机）、全品类汽车传感器（压力/速度/位置/光雨量）、77GHz/4D毫米波雷达与双目立体视觉ADAS",
+      "products": [
+        "乘用车空气悬架系统",
+        "TPMS胎压监测（全球前三）",
+        "汽车全品类传感器",
+        "4D毫米波雷达与ADAS控制器"
+      ],
+      "tech_route": "空气悬架国产替代龙头 + 汽车传感器平台化 + 智能驾驶感知切入",
+      "ip_barriers": "国内率先实现乘用车空气弹簧及储气罐大规模国产替代的领军企业，打破威巴克/大陆垄断",
+      "competitiveness": "空气悬架订单总额超百亿元级别，传感器品类齐全，深度绑定理想、蔚来、比亚迪、华为问界/智界、奇瑞、长城等主流车企",
+      "mass_production_status": "空气悬架与汽车传感器均实现百万套级大规模量产",
+      "competitors": [
+        "孔辉科技",
+        "拓普集团（空悬）",
+        "森萨塔（传感器）",
+        "承泰科技（雷达）"
+      ]
+    },
+    "financials": {
+      "revenue": "2024年营收超70亿元人民币（公开年报口径），空悬与传感器高成长",
+      "growth": "空气悬架与汽车传感器业务保持高速增长",
+      "profitability": "稳健盈利，规模效应持续释放",
+      "employees": "超7000人（公开年报口径）",
+      "capex": "投入合肥、上海、武汉及海外匈牙利空气悬架与传感器扩产项目",
+      "capacity": "上海、合肥、安徽宁国、武汉、匈牙利、美国等制造基地",
+      "customers_orders": "蔚来、理想、比亚迪、奇瑞、吉利、长城、一汽、长安、赛力斯等",
+      "manufacturing_bases": "上海松江、安徽合肥、安徽宁国、湖北武汉、匈牙利",
+      "rd_centers": "上海、合肥、武汉、德国、美国",
+      "business_model": "空气悬架与汽车传感器/ADAS前装Tier1研发制造",
+      "commercial_stage": "空悬国产替代爆发与传感器扩产期",
+      "data_notes": "财务数据引自保隆科技603197.SH公开定期报告。"
+    },
+    "capital": {
+      "rounds": [
+        {
+          "round": "A股可转债融资",
+          "date": "2024-10-31",
+          "amount": "约13.9亿元人民币（用于空气悬架系统智能制造扩产项目）",
+          "investors": [
+            "A股资本市场"
+          ],
+          "source_url": "https://www.sse.com.cn/"
+        }
+      ],
+      "valuation": "公开A股实时市值（603197.SH）",
+      "industrial_capital": "民营控股上市公司",
+      "gov_fund_participation": "合肥等地产业配套支持",
+      "ipo_progress": "上交所主板成熟上市公司",
+      "recent_moves": "完成13.9亿元可转债发行大举扩建空气悬架产能，并加速4D毫米波雷达与智能底盘传感器上车。"
+    },
+    "expansion": {
+      "hq": "上海",
+      "rd_bases": "上海、合肥、武汉",
+      "prod_bases": "上海、合肥、宁国、武汉、匈牙利",
+      "landed_projects": "合肥空气悬架产业园、匈牙利生产基地",
+      "recent_expansion": "随着空气悬架下探至20-25万元主流车型，产能持续紧张，且华北尚无独立研发或生产基地",
+      "capacity_plans": "13.9亿元可转债推动空气悬架产能翻倍以上扩张",
+      "new_subsidiaries": "保富电子（TPMS）、保隆智能感知等",
+      "hiring_signals": "招聘空气悬架电控软件、4D毫米波雷达算法、汽车传感器研发及华北销售经理",
+      "project_announcements": "2024年底完成13.9亿元可转债发行并持续公告斩获多家头部车企数十亿级空悬定点"
+    },
+    "investment_research": {
+      "stage": "空悬与传感器订单井喷、全国产能扩张期",
+      "key_resource_needs": "服务长城/一汽/理想/小米的华北传感器与空悬配套基地、底盘标定测试资源、标准厂房",
+      "expansion_demand": "高：生产基地集中于华东与华中，华北空白明显，且刚完成可转债募资正处于扩产周期",
+      "tianjin_match_score": 86,
+      "tianjin_match_reason": "空气悬架与车规传感器高度契合天津智能底盘补链方向，且保隆科技在华北存在明确产能空白",
+      "target_project_types": [
+        "保隆科技华北汽车传感器与智能悬架交付/研发中心",
+        "智能感知（4D雷达）北方测试分部"
+      ],
+      "entry_points": [
+        "联合理想、长城、一汽丰田华北采购需求邀约考察滨海高新区",
+        "提供海洋科技园标准厂房及中汽中心底盘测试对接"
+      ],
+      "obstacles": [
+        "合肥与宁国已成为其空悬核心制造基地，需精准切入汽车传感器或北方组装测试分厂"
+      ],
+      "verify_questions": [
+        "2026年面向华北主机厂（理想、小米、长城、一汽）的空悬与传感器交付放量后，是否有在京津设北方分厂或研发中心的计划？"
+      ],
+      "strategy": "作为智能底盘与传感器双补链标的，主打“华北客户集群+海洋园厂房+中汽中心测试”推动北方分部落地。",
+      "credibility": "high",
+      "updated_at": "2026-03-20"
+    },
+    "relationships": [
+      {
+        "target_company_id": "cmp-blacksesame",
+        "target_name": "黑芝麻智能",
+        "type": "智驾域控生态伙伴",
+        "confirmed": true,
+        "source_url": "https://www.baolong.biz/"
+      },
+      {
+        "target_company_id": "cmp-lixiang",
+        "target_name": "理想汽车",
+        "type": "空气悬架核心供应商",
+        "confirmed": true,
+        "source_url": "https://www.baolong.biz/"
+      },
+      {
+        "target_company_id": "cmp-byd",
+        "target_name": "比亚迪",
+        "type": "空气悬架与传感器供应商",
+        "confirmed": true,
+        "source_url": "https://www.baolong.biz/"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024-10-31",
+        "event": "完成13.9亿元可转债发行，重点投向空气悬架系统智能制造扩产",
+        "category": "资本扩张",
+        "source_url": "https://www.sse.com.cn/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "保隆科技官网",
+        "url": "https://www.baolong.biz/",
+        "date": "2026-03-01"
+      },
+      {
+        "title": "上交所信息披露",
+        "url": "https://www.sse.com.cn/",
+        "date": "2025-03-01"
+      }
+    ]
+  }
+]

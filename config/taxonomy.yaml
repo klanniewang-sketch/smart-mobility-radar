@@ -1,0 +1,88 @@
+# Smart Mobility Investment Radar - Industry Taxonomy & Controlled Vocabularies
+
+tracks:
+  - 自动驾驶/Robotaxi
+  - 高阶辅助驾驶(NOA)
+  - 车规级芯片与算力
+  - 激光雷达与感知传感器
+  - 域控制器与智能座舱
+  - 线控底盘与执行器
+  - 车路云一体化/V2X
+  - 无人配送与智慧物流
+  - 整车与三电协同
+  - 测试验证与产业配套
+
+chain_layers:
+  - upstream
+  - midstream
+  - downstream
+  - support
+
+policy_levels:
+  - national
+  - local
+  - tianjin
+
+policy_statuses:
+  - official
+  - draft
+  - not_effective
+  - repealed
+
+tech_directions:
+  - autonomous
+  - assisted
+
+tech_stages:
+  - rd
+  - pilot
+  - commercial_validation
+  - mass_production
+
+company_roles:
+  - chain_leader
+  - supporting
+
+signal_classifications:
+  - confirmed_project
+  - public_expansion_plan
+  - ai_inferred_opportunity
+
+credibility_levels:
+  - high
+  - medium
+  - pending
+
+tianjin_status_levels:
+  - strong
+  - weak
+  - missing
+
+opportunity_grades:
+  - S
+  - A
+  - B
+  - C
+  - pending
+
+system_statuses:
+  - success
+  - partial
+  - failed
+  - no_new_data
+
+tianjin_context:
+  park_name: 天津滨海高新区
+  strengths:
+    - 中汽中心(CATARC)等国家级检测认证与标准研发资源集聚
+    - 天津大学、南开大学等高校自动驾驶与人工智能科研人才供给
+    - 信创产业集群（飞腾、麒麟等）与车规软件/基础软件生态协同
+    - 京津冀智能网联汽车及车路云一体化区域协同与示范测试基础
+    - 天津港智慧港口、无人集卡与北方商贸物流真实商业场景
+    - 华苑科技园、海洋科技园研发与高端制造空间载体
+  priority_gaps:
+    - 车规级高算力智驾芯片及国产替代生态
+    - 激光雷达与核心光电传感制造环节
+    - 高阶智驾域控制器与跨域融合计算平台
+    - 线控底盘（线控制动/转向）核心零部件制造
+    - 头部Robotaxi/无人配送区域运营总部及数据标注训练中心

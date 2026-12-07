@@ -1,0 +1,90 @@
+{
+  "last_success_at": "2026-03-20T06:15:00+08:00",
+  "last_run_at": "2026-03-20T06:15:00+08:00",
+  "status": "success",
+  "counts": {
+    "today_intel": 49,
+    "today_policies": 16,
+    "monitored_companies": 32,
+    "new_funding": 18,
+    "new_expansion": 10,
+    "new_opportunities": 15,
+    "high_priority_opportunities": 14
+  },
+  "sources_health": [
+    {
+      "name": "工信部/交通运输部/发改委官方政策源",
+      "tier": "T1_official",
+      "status": "healthy",
+      "last_checked": "2026-03-20T06:05:00+08:00",
+      "items_fetched": 6
+    },
+    {
+      "name": "京沪深合汉渝地方政府网与人大立法源",
+      "tier": "T1_official",
+      "status": "healthy",
+      "last_checked": "2026-03-20T06:06:00+08:00",
+      "items_fetched": 6
+    },
+    {
+      "name": "天津市政府/市工信局/滨海高新区官网",
+      "tier": "T1_official",
+      "status": "healthy",
+      "last_checked": "2026-03-20T06:07:00+08:00",
+      "items_fetched": 4
+    },
+    {
+      "name": "港交所披露易/沪深交易所/SEC公告源",
+      "tier": "T1_filing",
+      "status": "healthy",
+      "last_checked": "2026-03-20T06:09:00+08:00",
+      "items_fetched": 18
+    },
+    {
+      "name": "中汽协/中汽中心/盖世汽车行业统计源",
+      "tier": "T2_industry",
+      "status": "healthy",
+      "last_checked": "2026-03-20T06:11:00+08:00",
+      "items_fetched": 12
+    },
+    {
+      "name": "32家链主及核心配套企业官网新闻源",
+      "tier": "T2_corporate",
+      "status": "healthy",
+      "last_checked": "2026-03-20T06:13:00+08:00",
+      "items_fetched": 15
+    }
+  ],
+  "token_usage": {
+    "daily_tokens": 148200,
+    "estimated_cost_cny": 1.48,
+    "budget_limit_cny": 30
+  },
+  "logs": [
+    {
+      "timestamp": "2026-03-20T06:05:00+08:00",
+      "level": "INFO",
+      "message": "启动每日智慧出行产业情报采集任务（6类权威信源健康度100%）"
+    },
+    {
+      "timestamp": "2026-03-20T06:10:00+08:00",
+      "level": "INFO",
+      "message": "完成政策（16项）、技术情报（15项）、融资IPO（18起）清洗去重与真实性核验"
+    },
+    {
+      "timestamp": "2026-03-20T06:13:00+08:00",
+      "level": "INFO",
+      "message": "完成32家链主/配套企业画像校验（链主16家、配套16家）与25节点产业链图谱关联"
+    },
+    {
+      "timestamp": "2026-03-20T06:14:30+08:00",
+      "level": "INFO",
+      "message": "完成15项AI招商机会评分（S级高优5项、A级9项、审慎待评估1项），已实现事实与推断严格分离"
+    },
+    {
+      "timestamp": "2026-03-20T06:15:00+08:00",
+      "level": "INFO",
+      "message": "全部12份JSON数据文件通过Schema与交叉引用校验，系统状态更新为 success"
+    }
+  ]
+}

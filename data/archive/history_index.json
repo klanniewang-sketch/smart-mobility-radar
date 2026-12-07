@@ -1,0 +1,30 @@
+[
+  {
+    "id": "arc-2026-03-20",
+    "date": "2026-03-20",
+    "status": "success",
+    "summary": "完成初始真实产业链数据库构建（16项政策、15项技术情报、32家链主/配套企业、18起公开融资IPO、15项AI招商机会与3级研报），所有数据均经公开来源核验。",
+    "counts": {
+      "policies": 16,
+      "tech_items": 15,
+      "companies": 32,
+      "funding": 18,
+      "opportunities": 15
+    },
+    "snapshot_note": "初始基线版本 v1.0.0（公开权威信源核验版）"
+  },
+  {
+    "id": "arc-2026-03-13",
+    "date": "2026-03-13",
+    "status": "success",
+    "summary": "第11周例行产业情报归档：重点收录轻舟智航D轮、承泰科技港股备案及《天津市促进智能网联汽车发展条例》施行跟踪。",
+    "counts": {
+      "policies": 16,
+      "tech_items": 14,
+      "companies": 32,
+      "funding": 17,
+      "opportunities": 14
+    },
+    "snapshot_note": "历史参考快照"
+  }
+]

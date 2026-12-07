@@ -1,0 +1,114 @@
+name: CI Verification & Secret Leak Scan
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+      - 'feat/**'
+      - 'fix/**'
+
+permissions:
+  contents: read
+
+jobs:
+  secret-leak-scan:
+    name: Scan for Accidental API Key / Secret Leaks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check tracked files for hardcoded secrets or .env files
+        run: |
+          echo "Checking for accidentally tracked .env files..."
+          TRACKED_ENV=$(git ls-files | grep -E '(^|/)\.env(\.|$)' | grep -vE '\.env\.example$' || true)
+          if [ -n "${TRACKED_ENV}" ]; then
+            echo "::error::发现不应提交的环境变量文件: ${TRACKED_ENV}"
+            exit 1
+          fi
+
+          echo "Scanning repository for hardcoded API key patterns..."
+          # 匹配常见真实密钥特征（排除 .env.example 与测试中的脱敏示例）
+          LEAKS=$(git grep -n -E '(sk-[a-zA-Z0-9]{20,}|ghp_[a-zA-Z0-9]{30,}|github_pat_[a-zA-Z0-9_]{30,}|AKIA[0-9A-Z]{16}|tvly-[a-zA-Z0-9]{20,})' -- ':!.env.example' ':!tests/**' || true)
+          if [ -n "${LEAKS}" ]; then
+            echo "::error::检测到疑似硬编码的真实 API Key / Token！请立即移除并轮换密钥："
+            echo "${LEAKS}"
+            exit 1
+          fi
+          echo "密钥安全扫描通过：未发现真实 API Key 泄露。"
+
+  python-schema-and-tests:
+    name: Python Schema Validation & Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: requirements.txt
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Validate JSON data files
+        run: python schemas/validate_data.py
+
+      - name: Run Python unit tests
+        run: |
+          if command -v pytest >/dev/null 2>&1; then
+            pytest -v tests/
+          else
+            python -m unittest discover -s tests -v
+          fi
+
+  frontend-build-check:
+    name: Frontend TypeScript & Vite Build Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Sync data/ to public/data/
+        run: |
+          rm -rf public/data
+          mkdir -p public/data
+          cp -R data/. public/data/
+
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install
+          fi
+
+      - name: TypeScript typecheck & production build
+        env:
+          VITE_BASE_PATH: './'
+        run: |
+          npx tsc --noEmit
+          npm run build
+
+      - name: Verify built dist/ contains no leaked secrets
+        run: |
+          DIST_LEAKS=$(grep -rnE '(sk-[a-zA-Z0-9]{20,}|ghp_[a-zA-Z0-9]{30,}|tvly-[a-zA-Z0-9]{20,})' dist/ || true)
+          if [ -n "${DIST_LEAKS}" ]; then
+            echo "::error::前端构建产物 dist/ 中检测到疑似密钥泄露！"
+            exit 1
+          fi
+          echo "前端构建与产物安全检查通过。"

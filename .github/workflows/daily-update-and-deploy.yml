@@ -1,0 +1,193 @@
+name: Daily Update, Validate & Deploy to GitHub Pages
+
+on:
+  schedule:
+    # 每日定时更新：北京时间 06:15 (UTC 22:15)
+    - cron: '15 22 * * *'
+    # 每周一定时生成周报：北京时间周一 06:30 (UTC 周日 22:30)
+    - cron: '30 22 * * 0'
+    # 每月 1 日定时生成月报：北京时间每月 1 日 08:00 (UTC 00:00)
+    - cron: '0 0 1 * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: '运行模式 (daily=日常情报 | weekly=周报 | monthly=月报 | dry_run=仅校验与部署，不消耗API)'
+        required: true
+        default: 'daily'
+        type: choice
+        options:
+          - daily
+          - weekly
+          - monthly
+          - dry_run
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: 'pages-and-data-pipeline'
+  cancel-in-progress: false
+
+jobs:
+  update-and-build:
+    name: Update Data, Validate & Build Frontend
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check 60-day GitHub Actions inactivity risk
+        id: inactivity_check
+        run: |
+          LAST_COMMIT_TS=$(git log -1 --format=%ct)
+          NOW_TS=$(date +%s)
+          DAYS_SINCE=$(( (NOW_TS - LAST_COMMIT_TS) / 86400 ))
+          echo "days_since_last_commit=${DAYS_SINCE}" >> "$GITHUB_OUTPUT"
+          echo "距离仓库最近一次提交已过去 ${DAYS_SINCE} 天。"
+          if [ "${DAYS_SINCE}" -ge 45 ]; then
+            echo "::warning title=GitHub Actions 60天不活跃停用风险::距离最近一次提交已达 ${DAYS_SINCE} 天！GitHub 会在仓库连续 60 天无提交时自动暂停定时任务（schedule）。请尽快在仓库中进行一次提交或在 Actions 页面重新启用工作流。"
+            {
+              echo "### ⚠️ 定时任务停用风险提醒"
+              echo "- 距离最近一次提交已过去 **${DAYS_SINCE} 天**（GitHub 规则：连续 60 天无新提交将自动禁用 \`schedule\` 定时触发器）。"
+              echo "- 建议：若近期无数据变更提交，请定期手动运行一次工作流或更新维护日志，保持仓库活跃。"
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Determine pipeline mode
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            RUN_MODE="${{ github.event.inputs.mode }}"
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            case "${{ github.event.schedule }}" in
+              "30 22 * * 0") RUN_MODE="weekly" ;;
+              "0 0 1 * *")   RUN_MODE="monthly" ;;
+              *)             RUN_MODE="daily" ;;
+            esac
+          else
+            # push 到 main 分支时默认以 dry_run 模式执行校验与部署，避免代码改动意外消耗 API 额度
+            RUN_MODE="dry_run"
+          fi
+          echo "run_mode=${RUN_MODE}" >> "$GITHUB_OUTPUT"
+          echo "本次流水线运行模式: ${RUN_MODE}"
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: requirements.txt
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then
+            pip install -r requirements.txt
+          fi
+
+      - name: Run AI data collection & analysis pipeline
+        id: pipeline
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_BASE_URL: ${{ vars.DEEPSEEK_BASE_URL || 'https://api.deepseek.com' }}
+          DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-chat' }}
+          DEEPSEEK_COMPLEX_MODEL: ${{ vars.DEEPSEEK_COMPLEX_MODEL || 'deepseek-reasoner' }}
+          SEARCH_API_KEY: ${{ secrets.SEARCH_API_KEY }}
+          DAILY_COST_LIMIT_CNY: ${{ vars.DAILY_COST_LIMIT_CNY || '5.0' }}
+          PIPELINE_MODE: ${{ steps.mode.outputs.run_mode }}
+        run: |
+          RUN_MODE="${PIPELINE_MODE}"
+          if [ "${RUN_MODE}" = "dry_run" ]; then
+            echo "::notice title=Dry Run 模式::本次以 dry_run 模式运行，跳过真实外部采集与 AI 计费调用，直接使用现有 data/ 进行校验与发布。"
+            if [ -f scripts/run_daily_pipeline.py ]; then
+              python scripts/run_daily_pipeline.py --mode dry_run
+            fi
+          elif [ -z "${DEEPSEEK_API_KEY}" ]; then
+            echo "::warning title=未配置 DEEPSEEK_API_KEY::尚未在 GitHub Secrets 中配置 DEEPSEEK_API_KEY，已自动降级为 dry_run 模式以保障首次 GitHub Pages 部署正常完成。请参考 README.md 配置密钥以开启每日 AI 自动更新。"
+            {
+              echo "### ℹ️ 首次部署提示：尚未配置 \`DEEPSEEK_API_KEY\`"
+              echo "流水线已自动降级并保留现有已核验数据继续完成前端构建与部署。配置好 Secret 后即可启用每日自动采集与 AI 研判。"
+            } >> "$GITHUB_STEP_SUMMARY"
+            if [ -f scripts/run_daily_pipeline.py ]; then
+              python scripts/run_daily_pipeline.py --mode dry_run
+            fi
+          else
+            echo "开始执行 ${RUN_MODE} 模式数据采集与 6-Agent AI 研判流水线..."
+            python scripts/run_daily_pipeline.py --mode "${RUN_MODE}"
+          fi
+
+      - name: Validate all JSON datasets against schemas
+        run: |
+          python schemas/validate_data.py
+
+      - name: Commit updated data/ if changed
+        if: steps.mode.outputs.run_mode != 'dry_run'
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/
+            TIMESTAMP=$(TZ='Asia/Shanghai' date '+%Y-%m-%d %H:%M BJT')
+            git commit -m "chore(data): 自动更新智慧出行产业情报 (${{ steps.mode.outputs.run_mode }} - ${TIMESTAMP})"
+            git pull --rebase --autostash origin main || true
+            git push origin HEAD:main
+            echo "已安全提交并推送最新 data/ 数据。"
+          else
+            echo "data/ 目录无实质性数据变更，跳过 Git 提交。"
+          fi
+
+      - name: Sync data/ to public/data/ (same workflow run)
+        run: |
+          if [ -f scripts/sync_public_data.py ]; then
+            python scripts/sync_public_data.py
+          else
+            rm -rf public/data
+            mkdir -p public/data
+            cp -R data/. public/data/
+          fi
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install frontend dependencies
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install
+          fi
+
+      - name: Build frontend bundle for GitHub Pages
+        env:
+          VITE_BASE_PATH: './'
+        run: npm run build
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy-pages:
+    name: Deploy to GitHub Pages
+    needs: update-and-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy artifact to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

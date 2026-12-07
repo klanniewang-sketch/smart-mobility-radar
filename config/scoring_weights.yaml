@@ -1,0 +1,39 @@
+# Smart Mobility Investment Radar - Opportunity Scoring Weights & Budget Config
+# Total score = 100 points. Credibility is tracked independently from investment score.
+
+scoring_weights:
+  industry_match: 25
+  expansion_signal: 25
+  tech_value: 20
+  financial_capital: 15
+  local_fit: 10
+  feasibility: 5
+
+grade_thresholds:
+  S: 85
+  A: 75
+  B: 60
+  C: 0
+
+pending_policy:
+  # If fewer than this many dimensions have verifiable evidence, assign grade "pending"
+  # instead of fabricating a high/low score.
+  min_known_dimensions: 4
+  # Core dimensions that cannot both be unknown
+  required_any_of:
+    - industry_match
+    - expansion_signal
+
+budget:
+  daily_cost_limit_cny: 15.0
+  daily_token_limit: 1500000
+  pricing_cny_per_1m_tokens:
+    deepseek-chat:
+      input: 2.0
+      output: 8.0
+    deepseek-reasoner:
+      input: 4.0
+      output: 16.0
+    default:
+      input: 2.0
+      output: 8.0

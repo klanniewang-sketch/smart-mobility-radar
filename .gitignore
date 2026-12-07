@@ -1,0 +1,56 @@
+# ==============================================================================
+# 智慧出行产业招商雷达系统 (Smart Mobility Investment Radar)
+# Git 忽略规则 (.gitignore)
+# ==============================================================================
+
+# --- 环境变量与敏感凭据（严禁提交到代码仓库！）---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+secrets/
+
+# --- 前端依赖与构建产物 ---
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+# public/data/ 在构建和本地开发前由 data/ 自动同步生成，data/ 为唯一事实来源
+public/data/
+
+# --- Python 虚拟环境、缓存与临时文件 ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# --- 本地运行时缓存与日志（避免大文件或临时缓存污染仓库）---
+.cache/
+cache/
+data/cache/
+logs/
+*.log
+tmp/
+.tmp/
+
+# --- 操作系统与编辑器文件 ---
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~

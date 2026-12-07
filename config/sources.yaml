@@ -1,0 +1,145 @@
+# Smart Mobility Investment Radar - Public Data Sources Configuration
+# All sources are strictly public, official, or authoritative industry media.
+# Per-source failure is isolated; overlap_hours prevents missing boundary updates.
+
+defaults:
+  timeout_seconds: 15
+  overlap_hours: 6
+  max_items_per_source: 30
+  user_agent: "SmartMobilityRadarBot/1.0 (+https://github.com/smart-mobility-radar)"
+
+sources:
+  # --- Tier 1: 权威官方与监管机构 ---
+  - id: miit-policy
+    name: 工业和信息化部政策发布
+    tier: 1
+    type: html
+    url: https://www.miit.gov.cn/zwgk/zcwj/index.html
+    category: policy
+    region: 全国
+    enabled: true
+    timeout_seconds: 15
+    overlap_hours: 12
+
+  - id: ndrc-policy
+    name: 国家发改委政策发布
+    tier: 1
+    type: html
+    url: https://www.ndrc.gov.cn/xxgk/zcfb/
+    category: policy
+    region: 全国
+    enabled: true
+    timeout_seconds: 15
+    overlap_hours: 12
+
+  - id: mot-policy
+    name: 交通运输部政策文件
+    tier: 1
+    type: html
+    url: https://xxgk.mot.gov.cn/2020/jigou/fgs/
+    category: policy
+    region: 全国
+    enabled: true
+    timeout_seconds: 15
+    overlap_hours: 12
+
+  - id: tianjin-gov
+    name: 天津市人民政府政务公开
+    tier: 1
+    type: html
+    url: https://www.tj.gov.cn/zwgk/szfwj/
+    category: policy
+    region: 天津
+    enabled: true
+    timeout_seconds: 15
+    overlap_hours: 12
+
+  - id: tianjin-gxq
+    name: 天津滨海高新区官网动态
+    tier: 1
+    type: html
+    url: https://www.tht.gov.cn/
+    category: policy
+    region: 天津滨海高新区
+    enabled: true
+    timeout_seconds: 15
+    overlap_hours: 12
+
+  - id: caam-stats
+    name: 中国汽车工业协会行业数据
+    tier: 1
+    type: html
+    url: http://www.caam.org.cn/chn/4/cate_31/list_1.html
+    category: market
+    region: 全国
+    enabled: true
+    timeout_seconds: 15
+    overlap_hours: 24
+
+  # --- Tier 2: 权威产业媒体与研究机构 ---
+  - id: gasgoo-auto
+    name: 盖世汽车智能网联资讯
+    tier: 2
+    type: rss
+    url: https://auto.gasgoo.com/rss/news.xml
+    category: tech
+    region: 全国
+    enabled: true
+    timeout_seconds: 12
+    overlap_hours: 6
+
+  - id: 36kr-auto
+    name: 36氪汽车与出行频道
+    tier: 2
+    type: rss
+    url: https://36kr.com/feed
+    category: funding
+    region: 全国
+    enabled: true
+    timeout_seconds: 12
+    overlap_hours: 6
+
+  - id: jiqi-zhixin
+    name: 机器之心自动驾驶与AI
+    tier: 2
+    type: rss
+    url: https://www.jiqizhixin.com/rss
+    category: tech
+    region: 全国
+    enabled: true
+    timeout_seconds: 12
+    overlap_hours: 6
+
+  - id: cls-auto
+    name: 财联社汽车早报与电报
+    tier: 2
+    type: html
+    url: https://www.cls.cn/depth?id=1003
+    category: company
+    region: 全国
+    enabled: true
+    timeout_seconds: 12
+    overlap_hours: 6
+
+  # --- Tier 3: 重点企业与行业公开动态 ---
+  - id: catarc-news
+    name: 中汽中心公开新闻与标准动态
+    tier: 1
+    type: html
+    url: https://www.catarc.ac.cn/
+    category: tech
+    region: 天津
+    enabled: true
+    timeout_seconds: 15
+    overlap_hours: 24
+
+  - id: hkex-auto-filings
+    name: 港交所公开披露（智能出行相关）
+    tier: 1
+    type: html
+    url: https://www.hkexnews.hk/index_c.htm
+    category: funding
+    region: 全国
+    enabled: false
+    timeout_seconds: 15
+    overlap_hours: 24

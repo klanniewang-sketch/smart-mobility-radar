@@ -1,0 +1,326 @@
+{
+  "nodes": [
+    {
+      "id": "node-chip",
+      "name": "车规级芯片（智驾/座舱SoC与MCU）",
+      "layer": "upstream",
+      "description": "智能网联汽车算力核心，涵盖高算力自动驾驶SoC、智能座舱SoC、跨域融合芯片及车规级控制MCU。",
+      "tianjin_status": "weak",
+      "tianjin_evidence": "天津滨海高新区拥有飞腾等强大信创CPU芯片生态与集成电路设计基础，但车规级高算力智驾SoC龙头总部及规模量产企业仍偏少，属于重点“信创转车规”补链赛道。",
+      "national_clusters": ["北京", "上海", "武汉", "深圳", "杭州"],
+      "company_ids": ["cmp-horizon", "cmp-blacksesame", "cmp-huawei-yinwang"]
+    },
+    {
+      "id": "node-lidar",
+      "name": "车载激光雷达",
+      "layer": "upstream",
+      "description": "高阶辅助驾驶与L4自动驾驶核心3D环境感知传感器，正向芯片化、固态化与200-300美元级降本演进。",
+      "tianjin_status": "missing",
+      "tianjin_evidence": "天津本地尚无前装量产头部车载激光雷达整机厂，主要依赖上海（禾赛）、深圳（速腾、华为）、苏州/宁波（图达通）供应，适合围绕光学上游及北方装配测试切入。",
+      "national_clusters": ["上海", "深圳", "苏州", "合肥"],
+      "company_ids": ["cmp-hesai", "cmp-robosense", "cmp-seyond"]
+    },
+    {
+      "id": "node-radar",
+      "name": "毫米波雷达（含4D成像雷达）",
+      "layer": "upstream",
+      "description": "全天候测距测速传感器，4D成像毫米波雷达通过增加俯仰角测高能力正加速实现国产替代。",
+      "tianjin_status": "weak",
+      "tianjin_evidence": "经纬恒润在天津基地具备毫米波雷达相关配套与研发能力，但独立头部4D毫米波雷达专精特新企业集聚度仍低于深圳、苏州、上海。",
+      "national_clusters": ["深圳", "上海", "苏州", "芜湖"],
+      "company_ids": ["cmp-chengtech", "cmp-baolong", "cmp-hirain"]
+    },
+    {
+      "id": "node-camera",
+      "name": "车载摄像头与精密光学",
+      "layer": "upstream",
+      "description": "涵盖800万像素前视/周视车载镜头、摄像头模组（CCM）、HUD光学镜片及激光雷达光学件。",
+      "tianjin_status": "weak",
+      "tianjin_evidence": "天津及滨海新区具备一定精密光学与光电加工基础（如长城曼德光电在滨海布局车灯与光电项目），但车规级镜头模组龙头仍集中在浙江、广东、江西。",
+      "national_clusters": ["宁波", "深圳", "惠州", "南昌"],
+      "company_ids": ["cmp-sunny", "cmp-desaysv", "cmp-foryou"]
+    },
+    {
+      "id": "node-power-semi",
+      "name": "功率半导体与IGBT/SiC",
+      "layer": "upstream",
+      "description": "新能源汽车主驱逆变器、车载充电机（OBC）及高压快充核心器件，碳化硅（SiC）渗透率持续提升。",
+      "tianjin_status": "weak",
+      "tianjin_evidence": "天津在半导体材料与中环等硅片基础较强，但车规级SiC模块与IGBT车用封装规模化龙头仍落后于无锡、苏州、株洲、深圳。",
+      "national_clusters": ["无锡", "苏州", "深圳", "株洲", "上海"],
+      "company_ids": ["cmp-byd", "cmp-catl"]
+    },
+    {
+      "id": "node-connector",
+      "name": "高速车载连接器与高压线束",
+      "layer": "upstream",
+      "description": "支撑域控制器与传感器间高速数据传输（FAKRA/以太网）及800V高压平台的连接系统。",
+      "tianjin_status": "weak",
+      "tianjin_evidence": "天津周边有传统汽车线束配套厂服务一汽丰田、长城，但面向高阶智驾的高速高频连接器国产龙头主要集聚在长三角与珠三角。",
+      "national_clusters": ["苏州", "深圳", "宁波", "绵阳"],
+      "company_ids": ["cmp-joyson", "cmp-keboda"]
+    },
+    {
+      "id": "node-battery",
+      "name": "动力电池与三电系统",
+      "layer": "upstream",
+      "description": "智能电动汽车核心能源与驱动底座，涵盖高安全磷酸铁锂/三元电池、超充技术及电驱总成。",
+      "tianjin_status": "strong",
+      "tianjin_evidence": "天津具备力神电池（总部位于滨海高新区）、巴莫科技等正极材料与电池产业基础，在动力电池及电化学储能细分环节有明显本地积淀。",
+      "national_clusters": ["宁德", "常州", "合肥", "深圳", "宜宾", "天津"],
+      "company_ids": ["cmp-catl", "cmp-byd"]
+    },
+    {
+      "id": "node-hdmap",
+      "name": "高精地图、高精定位与数据合规",
+      "layer": "upstream",
+      "description": "提供轻量化导航地图（SD/HD Map）、组合惯导（IMU+GNSS）及汽车数据安全脱敏合规闭环服务。",
+      "tianjin_status": "weak",
+      "tianjin_evidence": "中汽中心在汽车数据安全合规标准方面具备权威影响力，但图商龙头与高精定位硬件龙头总部多位于北京、武汉、深圳。",
+      "national_clusters": ["北京", "武汉", "深圳", "上海"],
+      "company_ids": ["cmp-navinfo", "cmp-catarc"]
+    },
+    {
+      "id": "node-ad-algo",
+      "name": "自动驾驶算法与软件栈（端到端/L4）",
+      "layer": "midstream",
+      "description": "涵盖乘用车城市NOA量产算法及L4级全栈自动驾驶软件，正向端到端与VLA大模型架构演进。",
+      "tianjin_status": "weak",
+      "tianjin_evidence": "主线科技（干线与港口重卡）、经纬恒润在天津有深度业务与研发落地，但乘用车高阶智驾算法独角兽总部高度集中于北京、上海、深圳、苏州。",
+      "national_clusters": ["北京", "上海", "深圳", "苏州", "广州"],
+      "company_ids": ["cmp-momenta", "cmp-qcraft", "cmp-pony", "cmp-weride", "cmp-apollo", "cmp-huawei-yinwang", "cmp-trunk", "cmp-inceptio"]
+    },
+    {
+      "id": "node-domain-ctrl",
+      "name": "智能驾驶域控制器与中央计算平台",
+      "layer": "midstream",
+      "description": "集成高算力SoC与车规基础软件的计算中枢，正向舱驾一体与中央计算架构演进。",
+      "tianjin_status": "strong",
+      "tianjin_evidence": "经纬恒润在天津（西青/滨海联动）建有重要智能网联研发与制造基地，具备域控全栈量产能力，是天津中游核心支柱企业。",
+      "national_clusters": ["惠州", "上海", "苏州", "宁波", "天津", "北京"],
+      "company_ids": ["cmp-desaysv", "cmp-hirain", "cmp-joyson", "cmp-keboda", "cmp-huawei-yinwang"]
+    },
+    {
+      "id": "node-cockpit",
+      "name": "智能座舱与多模态交互（含AR-HUD/语音）",
+      "layer": "midstream",
+      "description": "涵盖座舱域控、多屏联动、AR-HUD增强现实抬头显示及大模型智能语音助手。",
+      "tianjin_status": "weak",
+      "tianjin_evidence": "滨海高新区AI软件与语音应用生态较好，但智能座舱Tier1硬件总成与AR-HUD量产龙头仍以惠州、上海、合肥、深圳为主。",
+      "national_clusters": ["惠州", "深圳", "合肥", "上海", "宁波"],
+      "company_ids": ["cmp-desaysv", "cmp-foryou", "cmp-iflytek", "cmp-joyson", "cmp-huawei-yinwang"]
+    },
+    {
+      "id": "node-auto-os",
+      "name": "车用操作系统与基础软件中间件",
+      "layer": "midstream",
+      "description": "涵盖车控RTOS、智能驾驶OS、座舱OS、Hypervisor虚拟化及AUTOSAR中间件。",
+      "tianjin_status": "strong",
+      "tianjin_evidence": "滨海高新区作为“中国信创谷”，拥有麒麟软件等操作系统龙头底座及丰富嵌入式软件人才，具备向车用OS与车联网信息安全延伸的独特优势。",
+      "national_clusters": ["北京", "上海", "深圳", "南京", "天津"],
+      "company_ids": ["cmp-huawei-yinwang", "cmp-hirain", "cmp-navinfo"]
+    },
+    {
+      "id": "node-chassis",
+      "name": "线控底盘（线控制动/转向/空气悬架）",
+      "layer": "midstream",
+      "description": "自动驾驶执行层核心，包含WCBS/EMB线控制动、SBW线控转向及电控空气悬架，对功能安全冗余要求极高。",
+      "tianjin_status": "weak",
+      "tianjin_evidence": "天津汽车传统机械零部件基础扎实，但本土自主线控底盘龙头缺失，属于高价值量核心“补链”目标。",
+      "national_clusters": ["芜湖", "上海", "宁波", "苏州", "重庆"],
+      "company_ids": ["cmp-bethel", "cmp-baolong", "cmp-hirain"]
+    },
+    {
+      "id": "node-v2x",
+      "name": "车路云一体化（V2X路侧/OBU/云控平台）",
+      "layer": "midstream",
+      "description": "涵盖路侧感知设备、RSU通信单元、边缘计算MEC、车载OBU及城市级云控基础平台。",
+      "tianjin_status": "strong",
+      "tianjin_evidence": "天津为全国第二批国家级车联网先导区，开放超3000公里测试道路并落地京津塘高速车路协同干线示范，叠加高新区信创算力底座，基础良好。",
+      "national_clusters": ["北京", "无锡", "武汉", "重庆", "天津", "上海"],
+      "company_ids": ["cmp-mogulink", "cmp-hirain", "cmp-navinfo", "cmp-apollo"]
+    },
+    {
+      "id": "node-light-control",
+      "name": "汽车电子照明与智能控制单元",
+      "layer": "midstream",
+      "description": "智能交互车灯控制器（ADB/DLP）、车身域控及热管理执行控制单元。",
+      "tianjin_status": "weak",
+      "tianjin_evidence": "长城汽车旗下曼德光电等在滨海新区有现代化车灯项目落地，但独立第三方汽车电子控制器龙头仍主要位于上海与常州。",
+      "national_clusters": ["上海", "常州", "宁波", "深圳"],
+      "company_ids": ["cmp-keboda", "cmp-foryou"]
+    },
+    {
+      "id": "node-oem",
+      "name": "智能网联新能源整车（OEM）",
+      "layer": "downstream",
+      "description": "具备高阶辅助驾驶、智能座舱与OTA进化能力的乘用车与商用车主机厂。",
+      "tianjin_status": "strong",
+      "tianjin_evidence": "天津滨海新区集聚一汽丰田（新能源工厂）、长城汽车天津基地、一汽大众华北基地及400余家零部件企业，整车制造基础雄厚，但本土造车新势力品牌偏少。",
+      "national_clusters": ["深圳", "合肥", "上海", "广州", "重庆", "北京", "天津"],
+      "company_ids": ["cmp-byd", "cmp-xpeng", "cmp-lixiang"]
+    },
+    {
+      "id": "node-robotaxi",
+      "name": "Robotaxi 无人驾驶出行运营",
+      "layer": "downstream",
+      "description": "L4级全无人自动驾驶出租车与网约车商业化出行服务平台。",
+      "tianjin_status": "weak",
+      "tianjin_evidence": "小马智行等已在天津开展测试示范，2026年天津立法生效后打开全无人商业化空间，但目前车队规模远小于武汉、北京、广州、深圳。",
+      "national_clusters": ["武汉", "北京", "广州", "深圳", "上海"],
+      "company_ids": ["cmp-apollo", "cmp-pony", "cmp-weride"]
+    },
+    {
+      "id": "node-robovan",
+      "name": "无人物流配送（RoboVan）",
+      "layer": "downstream",
+      "description": "面向快递短驳、商超城配、医药冷链及园区物流的L4级无驾驶室货运车。",
+      "tianjin_status": "weak",
+      "tianjin_evidence": "京东等已在天津开展无人配送示范，天津电商保税仓与快递枢纽需求旺盛，但新石器、九识智能等头部制造与区域总部尚未大规模落户天津，招商潜力极大。",
+      "national_clusters": ["北京", "苏州", "常州", "盐城", "深圳"],
+      "company_ids": ["cmp-neolix", "cmp-zelos"]
+    },
+    {
+      "id": "node-robotruck",
+      "name": "智慧港口与干线无人重卡（Robotruck）",
+      "layer": "downstream",
+      "description": "港口封闭水平运输及高速干线长途货运L4级自动驾驶卡车运营与解决方案。",
+      "tianjin_status": "strong",
+      "tianjin_evidence": "天津港全球首个“智慧零碳”码头与主线科技实现全无人集卡规模化常态作业，并率先打通天津港—北京马驹桥跨省市自动驾驶货运通道，全国领先。",
+      "national_clusters": ["天津", "北京", "上海", "宁波", "广州"],
+      "company_ids": ["cmp-trunk", "cmp-inceptio", "cmp-pony"]
+    },
+    {
+      "id": "node-robobus",
+      "name": "无人驾驶微循环接驳（Robobus）",
+      "layer": "downstream",
+      "description": "面向产业园区、城市支线、景区与交通枢纽的L4级无人驾驶接驳小巴。",
+      "tianjin_status": "weak",
+      "tianjin_evidence": "中新天津生态城、西青先导区及滨海高新区具备示范接驳应用，但尚未形成规模化整车改装与运营产业集群。",
+      "national_clusters": ["广州", "苏州", "武汉", "深圳", "无锡"],
+      "company_ids": ["cmp-weride", "cmp-qcraft", "cmp-hirain"]
+    },
+    {
+      "id": "node-testing",
+      "name": "国家级检测认证、标准与仿真试验场",
+      "layer": "support",
+      "description": "涵盖智能网联准入检测、国家标准制定、信息安全/数据合规测评及AI大模型基准测试场。",
+      "tianjin_status": "strong",
+      "tianjin_evidence": "中国汽车技术研究中心（中汽中心）总部位于天津，2025年9月启动智能网联科技创新基地并成立国内首个车用AI“SAFER AI”基准试验场，是天津不可替代的国家级核心优势。",
+      "national_clusters": ["天津", "北京", "上海", "重庆", "襄阳"],
+      "company_ids": ["cmp-catarc"]
+    },
+    {
+      "id": "node-university",
+      "name": "高校科研院所与人才供给",
+      "layer": "support",
+      "description": "提供自动驾驶算法、车辆工程、集成电路、人工智能及控制工程高端研发人才与产学研转化。",
+      "tianjin_status": "strong",
+      "tianjin_evidence": "天津大学（内燃机/无人驾驶交叉研究中心、精仪光学）、南开大学（人工智能与软件）、河北工业大学等高校集群提供高性价比优质工科人才。",
+      "national_clusters": ["北京", "上海", "天津", "武汉", "合肥", "南京"],
+      "company_ids": ["cmp-catarc"]
+    },
+    {
+      "id": "node-compute",
+      "name": "智算中心与信创算力底座",
+      "layer": "support",
+      "description": "支撑端到端自动驾驶大模型训练、世界模型仿真及车路云城市云控的公共与专用算力设施。",
+      "tianjin_status": "strong",
+      "tianjin_evidence": "滨海高新区集聚国家超级计算天津中心（天河系列）、中科曙光、飞腾、麒麟等完整信创算力产业链，具备低成本算力供给与数据安全合规优势。",
+      "national_clusters": ["北京", "上海", "天津", "合肥", "芜湖", "贵阳"],
+      "company_ids": ["cmp-huawei-yinwang", "cmp-apollo"]
+    },
+    {
+      "id": "node-fund",
+      "name": "产业引导基金与科技金融",
+      "layer": "support",
+      "description": "通过国资母基金、直投子基金及供应链金融撬动重大产业链项目落地。",
+      "tianjin_status": "weak",
+      "tianjin_evidence": "天津拥有海河产业基金及滨海新区引导基金，但在智能网联硬科技早期直投节奏与“以投带引”市场化力度上与合肥、苏州、深圳仍有差距。",
+      "national_clusters": ["合肥", "深圳", "苏州", "上海", "北京"],
+      "company_ids": []
+    },
+    {
+      "id": "node-park",
+      "name": "智能网联特色产业园区与先导区",
+      "layer": "support",
+      "description": "提供中试厂房、研发办公载体、开放测试路网及“一站式”企业落地服务的专业承载区。",
+      "tianjin_status": "strong",
+      "tianjin_evidence": "天津滨海高新区（华苑科技园+海洋科技园）与天津西青国家级车联网先导区、天津港保税区、东疆综保区形成“软件信创+测试验证+整车制造+智慧港口”协同矩阵。",
+      "national_clusters": ["北京亦庄", "上海嘉定/临港", "武汉经开区", "苏州高铁新城", "天津滨海高新区"],
+      "company_ids": ["cmp-hirain", "cmp-trunk", "cmp-catarc"]
+    }
+  ],
+  "edges": [
+    { "source": "node-chip", "target": "node-domain-ctrl", "relation": "提供核心智驾/座舱计算SoC", "confirmed": true },
+    { "source": "node-chip", "target": "node-cockpit", "relation": "提供座舱AI算力芯片", "confirmed": true },
+    { "source": "node-lidar", "target": "node-domain-ctrl", "relation": "输出3D点云感知数据", "confirmed": true },
+    { "source": "node-radar", "target": "node-domain-ctrl", "relation": "输出全天候测距测速/4D点云", "confirmed": true },
+    { "source": "node-camera", "target": "node-domain-ctrl", "relation": "提供视觉图像感知输入", "confirmed": true },
+    { "source": "node-camera", "target": "node-cockpit", "relation": "提供DMS监测与AR-HUD光学件", "confirmed": true },
+    { "source": "node-power-semi", "target": "node-chassis", "relation": "提供高压电驱与执行器功率器件", "confirmed": true },
+    { "source": "node-connector", "target": "node-domain-ctrl", "relation": "提供高速车载以太网与传感器连接", "confirmed": true },
+    { "source": "node-battery", "target": "node-oem", "relation": "提供核心动力电池系统", "confirmed": true },
+    { "source": "node-hdmap", "target": "node-ad-algo", "relation": "提供导航地图与高精定位先验", "confirmed": true },
+    { "source": "node-auto-os", "target": "node-domain-ctrl", "relation": "提供车规级OS与虚拟化中间件", "confirmed": true },
+    { "source": "node-ad-algo", "target": "node-domain-ctrl", "relation": "部署感知规控与端到端大模型", "confirmed": true },
+    { "source": "node-domain-ctrl", "target": "node-oem", "relation": "前装量产智驾/中央计算域控", "confirmed": true },
+    { "source": "node-cockpit", "target": "node-oem", "relation": "前装智能座舱与交互系统", "confirmed": true },
+    { "source": "node-chassis", "target": "node-oem", "relation": "提供线控制动/转向高冗余执行系统", "confirmed": true },
+    { "source": "node-light-control", "target": "node-oem", "relation": "提供智能车灯与车身电子控制", "confirmed": true },
+    { "source": "node-v2x", "target": "node-robotaxi", "relation": "提供超视距路侧协同感知", "confirmed": true },
+    { "source": "node-v2x", "target": "node-robotruck", "relation": "支撑港口与高速干线车路协同", "confirmed": true },
+    { "source": "node-oem", "target": "node-robotaxi", "relation": "联合开发前装量产L4底盘与整车", "confirmed": true },
+    { "source": "node-ad-algo", "target": "node-robovan", "relation": "赋能L4级无人城配车运行", "confirmed": true },
+    { "source": "node-ad-algo", "target": "node-robotruck", "relation": "赋能港口及干线无人重卡", "confirmed": true },
+    { "source": "node-ad-algo", "target": "node-robobus", "relation": "赋能园区与城市无人接驳巴士", "confirmed": true },
+    { "source": "node-testing", "target": "node-oem", "relation": "提供L3准入检测、国标验证与AI测评", "confirmed": true },
+    { "source": "node-compute", "target": "node-ad-algo", "relation": "提供端到端大模型训练与仿真算力", "confirmed": true },
+    { "source": "node-university", "target": "node-chip", "relation": "输送集成电路与AI研发人才", "confirmed": true },
+    { "source": "node-fund", "target": "node-park", "relation": "资本赋能产业链招商项目落地", "confirmed": true }
+  ],
+  "tianjin_comparison": [
+    {
+      "city": "天津滨海高新区",
+      "positioning": "信创软件+国家级标准检测+智慧港口干线协同",
+      "core_strengths": "中汽中心总部与SAFER AI试验场、中国信创谷（飞腾/麒麟/曙光算力）、天津港全球标杆无人集卡与京津塘高速干线场景、2026年地方立法生效、研发与用地综合成本低于京沪深",
+      "key_gaps": "缺少本土新势力整车龙头与前装激光雷达整机厂；车规高算力芯片与线控底盘头部项目偏少；产业基金直投杠杆力度待加强",
+      "representative_entities": ["中汽中心", "经纬恒润（天津基地）", "主线科技（天津港）", "飞腾/麒麟信创生态", "天津大学"]
+    },
+    {
+      "city": "北京（亦庄/海淀）",
+      "positioning": "全国算法研发与顶层政策高地",
+      "core_strengths": "百度Apollo、小马智行、地平线、小米汽车、理想汽车、轻舟智航等头部研发总部高度密集；高级别自动驾驶示范区引领全国；《北京市自动驾驶汽车条例》已施行",
+      "key_gaps": "制造用地指标紧张、人工与办公综合成本高，硬件量产制造与低成本交付基地持续向津冀及长三角外溢",
+      "representative_entities": ["百度萝卜快跑", "地平线", "小马智行", "理想汽车", "四维图新"]
+    },
+    {
+      "city": "上海（嘉定/临港）",
+      "positioning": "全球汽车供应链与激光雷达/算法高地",
+      "core_strengths": "特斯拉、上汽、蔚来研发及国际Tier1中国总部集聚；禾赛、Momenta、黑芝麻、嬴彻、科博达等龙头密集；国际化与资本市场对接优势突出",
+      "key_gaps": "商务与制造综合成本高，部分企业积极向长三角二线城市及北方客户周边布局分厂",
+      "representative_entities": ["禾赛科技", "Momenta", "嬴彻科技", "科博达", "保隆科技"]
+    },
+    {
+      "city": "深圳",
+      "positioning": "全球智能电动整车与硬科技传感器之都",
+      "core_strengths": "比亚迪、华为引望、速腾聚创、承泰科技等世界级硬科技龙头；国内首部特区立法；消费电子向汽车电子供应链切换能力极强",
+      "key_gaps": "北方寒区测试与华北主机厂近地配套需异地布局；工业空间稀缺",
+      "representative_entities": ["华为引望", "比亚迪", "速腾聚创", "承泰科技"]
+    },
+    {
+      "city": "合肥",
+      "positioning": "“以投带引”新能源智能网联整车新都",
+      "core_strengths": "国资基金资本招商模式成熟，集聚比亚迪、蔚来、大众安徽、江淮尊界、科大讯飞等；首批车路云试点城市",
+      "key_gaps": "国家级标准检测话语权与港口干线特色场景不如天津",
+      "representative_entities": ["科大讯飞", "蔚来（制造基地）", "大众安徽", "江淮汽车"]
+    },
+    {
+      "city": "武汉（经开区）",
+      "positioning": "全国最大Robotaxi全无人运营与车规芯片重镇",
+      "core_strengths": "萝卜快跑最大商业化主战场；东风体系与芯擎科技、黑芝麻（武汉布局）形成车规芯片特色；首批车路云试点城市",
+      "key_gaps": "软件信创底座与京津冀超大城市群辐射能级弱于京津板块",
+      "representative_entities": ["萝卜快跑（武汉运营区）", "黑芝麻智能（武汉）", "芯擎科技", "岚图汽车"]
+    }
+  ]
+}

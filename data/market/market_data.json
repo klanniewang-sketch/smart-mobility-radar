@@ -1,0 +1,220 @@
+{
+  "data_integrity_note": "本模块严格区分“实际产业规模/销量统计指标”（标注年份、单位、统计口径与权威来源）与“公开信息/媒体关注度指数”（仅反映情报条数与舆论热度变化，不代表实际市场增速）。",
+  "market_sizes": [
+    {
+      "id": "ms-001",
+      "segment": "中国新能源汽车新车销量",
+      "year": 2025,
+      "value": 1649.0,
+      "unit": "万辆",
+      "yoy_growth": "+28.2%",
+      "caliber": "中国汽车工业协会（中汽协）全年新能源汽车销量统计口径（2024年为1286.6万辆）",
+      "source_name": "中国汽车工业协会（CAAM）",
+      "source_url": "https://www.caam.org.cn/",
+      "credibility": "high"
+    },
+    {
+      "id": "ms-002",
+      "segment": "中国新能源汽车新车市场渗透率",
+      "year": 2025,
+      "value": 47.9,
+      "unit": "%",
+      "yoy_growth": "+7.0个百分点",
+      "caliber": "新能源汽车销量占汽车新车总销量比例（2024年全年为40.9%）",
+      "source_name": "中国汽车工业协会（CAAM）",
+      "source_url": "https://www.caam.org.cn/",
+      "credibility": "high"
+    },
+    {
+      "id": "ms-003",
+      "segment": "中国新能源乘用车L2级辅助驾驶装车率",
+      "year": 2025,
+      "value": 77.0,
+      "unit": "%（超）",
+      "yoy_growth": "较2024年上半年55%+显著提升",
+      "caliber": "2025年国内新能源乘用车前装标配/选配L2级及以上辅助驾驶渗透率行业统计口径",
+      "source_name": "中汽协及盖世汽车研究院公开统计",
+      "source_url": "https://www.gasgoo.com/",
+      "credibility": "high"
+    },
+    {
+      "id": "ms-004",
+      "segment": "中国城市NOA新能源乘用车年装车量",
+      "year": 2025,
+      "value": 310.0,
+      "unit": "万辆（超）",
+      "yoy_growth": "高速放量",
+      "caliber": "2025年国内搭载城市导航辅助驾驶（城市NOA）功能的新能源乘用车累计销量口径",
+      "source_name": "行业公开研报与终端上险统计",
+      "source_url": "https://www.gasgoo.com/",
+      "credibility": "medium"
+    },
+    {
+      "id": "ms-005",
+      "segment": "中国乘用车前装激光雷达年装机量",
+      "year": 2024,
+      "value": 150.0,
+      "unit": "万颗（超）",
+      "yoy_growth": "约+180%",
+      "caliber": "2024年中国乘用车前装标配激光雷达交付装机量（2025年预计向250万颗量级迈进）",
+      "source_name": "盖世汽车研究院公开数据",
+      "source_url": "https://www.gasgoo.com/",
+      "credibility": "high"
+    },
+    {
+      "id": "ms-006",
+      "segment": "全球车载激光雷达市场规模",
+      "year": 2024,
+      "value": 8.6,
+      "unit": "亿美元",
+      "yoy_growth": "+60%以上",
+      "caliber": "Yole Group等国际机构统计的2024年全球乘用车及Robotaxi激光雷达市场营收规模（中国供应商占比超90%）",
+      "source_name": "Yole Group / 禾赛与速腾公开引用",
+      "source_url": "https://www.hesaitech.com/",
+      "credibility": "high"
+    }
+  ],
+  "sales_deliveries": [
+    {
+      "company_id": "cmp-byd",
+      "company_name": "比亚迪",
+      "category": "新能源整车",
+      "metric": "2024年全年新能源汽车销量",
+      "value": "427.2万辆",
+      "yoy": "+41.3%",
+      "caliber": "比亚迪股份有限公司产销快报及2024年报口径",
+      "source_name": "比亚迪官方公告",
+      "source_url": "https://www.bydglobal.com/"
+    },
+    {
+      "company_id": "cmp-lixiang",
+      "company_name": "理想汽车",
+      "category": "智能电动整车",
+      "metric": "2024年全年新车交付量",
+      "value": "50.05万辆",
+      "yoy": "+33.1%",
+      "caliber": "理想汽车官方交付公告口径",
+      "source_name": "理想汽车官方公告",
+      "source_url": "https://ir.lixiang.com/"
+    },
+    {
+      "company_id": "cmp-robosense",
+      "company_name": "速腾聚创",
+      "category": "车载激光雷达",
+      "metric": "2024年全年车载ADAS激光雷达销量",
+      "value": "超51万台",
+      "yoy": "+110%以上",
+      "caliber": "速腾聚创02498.HK 2024年度销量及年报公告口径",
+      "source_name": "港交所披露易",
+      "source_url": "https://www.hkexnews.hk/"
+    },
+    {
+      "company_id": "cmp-hesai",
+      "company_name": "禾赛科技",
+      "category": "车载激光雷达",
+      "metric": "2024年全年激光雷达总交付量",
+      "value": "超50万台",
+      "yoy": "+126%",
+      "caliber": "禾赛科技NASDAQ: HSAI 2024年报口径（2025年向百万台迈进）",
+      "source_name": "禾赛科技投资者关系",
+      "source_url": "https://investor.hesaitech.com/"
+    },
+    {
+      "company_id": "cmp-sunny",
+      "company_name": "舜宇光学",
+      "category": "车载摄像头镜头",
+      "metric": "2024年全年车载镜头出货量",
+      "value": "1.02亿颗",
+      "yoy": "+12.7%",
+      "caliber": "舜宇光学02382.HK 2024年度出货量公告口径（全球第一）",
+      "source_name": "港交所披露易",
+      "source_url": "https://www.hkexnews.hk/"
+    },
+    {
+      "company_id": "cmp-zelos",
+      "company_name": "九识智能（含菜鸟合并）",
+      "category": "无人物流车（RoboVan）",
+      "metric": "2026年初合并后运营车队总规模",
+      "value": "突破2万台",
+      "yoy": "高速扩张",
+      "caliber": "2026年初九识智能与菜鸟无人车战略合并后公开报道双品牌车队口径",
+      "source_name": "公开新闻报道",
+      "source_url": "https://www.zelostech.com.cn/"
+    }
+  ],
+  "regional_distribution": [
+    { "region": "北京（京津冀核心）", "companies_count": 9, "funding_events": 6, "policy_highlights": "《北京市自动驾驶汽车条例》施行、亦庄高级别示范区、首批车路云试点", "cluster_focus": "智驾算法、车规芯片、Robotaxi、无人物流总部" },
+    { "region": "上海（长三角核心）", "companies_count": 6, "funding_events": 2, "policy_highlights": "浦东无驾驶人法规、嘉定/临港全域测试、首批车路云试点", "cluster_focus": "激光雷达、域控制器、干线重卡、空气悬架" },
+    { "region": "深圳及惠州（珠三角）", "companies_count": 6, "funding_events": 4, "policy_highlights": "国内首部特区智能网联条例、20+8产业集群", "cluster_focus": "整车链主、华为引望、激光雷达、4D雷达、座舱/HUD" },
+    { "region": "苏州及宁波（长三角制造）", "companies_count": 5, "funding_events": 4, "policy_highlights": "苏州高铁新城车路云试点、产业基金密集导入", "cluster_focus": "城市NOA算法、RoboVan、激光雷达、车载光学、均胜域控" },
+    { "region": "广州及武汉（华南/华中）", "companies_count": 4, "funding_events": 4, "policy_highlights": "武汉2025条例与全无人Robotaxi大场景、广州南沙/黄埔", "cluster_focus": "Robotaxi双上市龙头、车规芯片、AI整车" },
+    { "region": "天津（滨海高新区/滨海新区）", "companies_count": 2, "funding_events": 1, "policy_highlights": "《天津市促进智能网联汽车发展条例》2026生效、超3000公里测试路网、中汽中心SAFER AI", "cluster_focus": "国家级检测标准、智慧港口无人集卡、信创算力、经纬恒润基地" }
+  ],
+  "trend_series": {
+    "metric_definition": "以下曲线反映本系统监测池内公开情报与资本/技术事件的【关注度指数（0-100）】，用于辅助招商节奏研判，严格区分于真实行业销售额增速。",
+    "days7": [
+      { "date": "2026-03-14", "autonomous_attention": 78, "assisted_attention": 84, "v2x_attention": 62, "policy_attention": 70 },
+      { "date": "2026-03-15", "autonomous_attention": 81, "assisted_attention": 86, "v2x_attention": 64, "policy_attention": 72 },
+      { "date": "2026-03-16", "autonomous_attention": 85, "assisted_attention": 88, "v2x_attention": 66, "policy_attention": 75 },
+      { "date": "2026-03-17", "autonomous_attention": 83, "assisted_attention": 87, "v2x_attention": 65, "policy_attention": 74 },
+      { "date": "2026-03-18", "autonomous_attention": 89, "assisted_attention": 91, "v2x_attention": 68, "policy_attention": 79 },
+      { "date": "2026-03-19", "autonomous_attention": 87, "assisted_attention": 90, "v2x_attention": 71, "policy_attention": 81 },
+      { "date": "2026-03-20", "autonomous_attention": 92, "assisted_attention": 93, "v2x_attention": 73, "policy_attention": 84 }
+    ],
+    "days30": [
+      { "date": "2026-02-20", "autonomous_attention": 74, "assisted_attention": 80, "v2x_attention": 60, "policy_attention": 68 },
+      { "date": "2026-02-25", "autonomous_attention": 76, "assisted_attention": 83, "v2x_attention": 62, "policy_attention": 71 },
+      { "date": "2026-03-01", "autonomous_attention": 80, "assisted_attention": 86, "v2x_attention": 65, "policy_attention": 74 },
+      { "date": "2026-03-05", "autonomous_attention": 82, "assisted_attention": 85, "v2x_attention": 67, "policy_attention": 76 },
+      { "date": "2026-03-10", "autonomous_attention": 88, "assisted_attention": 89, "v2x_attention": 69, "policy_attention": 78 },
+      { "date": "2026-03-15", "autonomous_attention": 85, "assisted_attention": 88, "v2x_attention": 66, "policy_attention": 75 },
+      { "date": "2026-03-20", "autonomous_attention": 92, "assisted_attention": 93, "v2x_attention": 73, "policy_attention": 84 }
+    ],
+    "days90": [
+      { "date": "2025-12-20", "autonomous_attention": 79, "assisted_attention": 78, "v2x_attention": 64, "policy_attention": 72 },
+      { "date": "2026-01-05", "autonomous_attention": 84, "assisted_attention": 82, "v2x_attention": 68, "policy_attention": 86 },
+      { "date": "2026-01-20", "autonomous_attention": 86, "assisted_attention": 85, "v2x_attention": 66, "policy_attention": 80 },
+      { "date": "2026-02-05", "autonomous_attention": 77, "assisted_attention": 81, "v2x_attention": 61, "policy_attention": 70 },
+      { "date": "2026-02-20", "autonomous_attention": 74, "assisted_attention": 80, "v2x_attention": 60, "policy_attention": 68 },
+      { "date": "2026-03-05", "autonomous_attention": 82, "assisted_attention": 85, "v2x_attention": 67, "policy_attention": 76 },
+      { "date": "2026-03-20", "autonomous_attention": 92, "assisted_attention": 93, "v2x_attention": 73, "policy_attention": 84 }
+    ]
+  },
+  "tianjin_special": {
+    "local_foundation": [
+      { "pillar": "国家级检测与标准高地", "detail": "中汽中心总部位于天津，2025年9月启动智能网联科技创新基地并成立国内首个车用AI“SAFER AI”基准试验场，掌握L3准入检测与车规芯片测评核心话语权。" },
+      { "pillar": "中国信创谷与算力软件底座", "detail": "天津滨海高新区集聚飞腾、麒麟软件、中科曙光及国家超算天津中心，具备向车用OS、汽车信息安全、数据合规及端到端智驾算力延伸的独特基因。" },
+      { "pillar": "全球标杆智慧港口与干线场景", "detail": "天津港C段实现全无人集卡常态商业运营，并打通国内首个跨省市干线货运试点（天津港—北京马驹桥），开放测试道路超3000公里。" },
+      { "pillar": "2026年最新地方上位法红利", "detail": "《天津市促进智能网联汽车发展条例》已于2026年1月1日正式施行，明确全无人商业化运营与京津冀测试互认规则。" },
+      { "pillar": "雄厚汽车制造与中游骨干", "detail": "滨海新区集聚一汽丰田、长城基地及400余家零部件企业，经纬恒润在津深耕汽车电子域控与工具链制造，天津大学精仪/车辆学科持续输血。" }
+    ],
+    "gap_analysis": [
+      { "segment": "L4无人城配整车装配与华北运营总部", "status": "缺失", "gap_detail": "新石器、九识智能等百亿独角兽订单井喷，天津有庞大仓配需求与出海港口，但尚无头部RoboVan装配交付中心落地。" },
+      { "segment": "车规级高算力智驾SoC龙头分支", "status": "薄弱", "gap_detail": "信创CPU强但车规智驾SoC弱，需积极承接地平线、黑芝麻等上市芯片企业在华北的测试与生态适配中心。" },
+      { "segment": "线控底盘（EMB/线控转向/空悬）", "status": "薄弱", "gap_detail": "L3准入刚需核心增量赛道，天津缺少自主线控底盘领军研发与电控制造基地，急需招引伯特利、保隆科技补链。" },
+      { "segment": "4D毫米波雷达与激光雷达前装制造", "status": "缺失/薄弱", "gap_detail": "本地缺少独立头部前装雷达厂商，急需抢抓承泰科技IPO募投扩产及速腾聚创再融资扩张窗口。" },
+      { "segment": "产业引导基金市场化直投杠杆", "status": "薄弱", "gap_detail": "相比合肥、苏州、无锡“基金+落地”模式，滨海高新区需进一步打通Pre-IPO/港股基石与子基金直投协同机制。" }
+    ],
+    "target_list": [
+      { "priority": "S级", "company_id": "cmp-neolix", "company_name": "新石器无人车", "target_project": "华北总装交付与天津港出海集散中心", "rationale": "百亿融资后万台级放量，距北京亦庄总部1小时车程+天津港出海优势" },
+      { "priority": "S级", "company_id": "cmp-trunk", "company_name": "主线科技", "target_project": "港股IPO募投研发中心与干线运力结算总部", "rationale": "天津港与京津塘干线本土标杆，抢在港股上市前锁定募投项目落地" },
+      { "priority": "S级", "company_id": "cmp-zelos", "company_name": "九识智能", "target_project": "华北运营结算总部与京津冀交付中心", "rationale": "合并菜鸟无人车估值破百亿，天津为华北核心电商仓配枢纽" },
+      { "priority": "S级", "company_id": "cmp-chengtech", "company_name": "承泰科技", "target_project": "4D毫米波雷达北方智造基地（IPO募投）", "rationale": "已获证监会港股IPO备案，比亚迪放量拉动急需异地扩产及拓展北方车企" },
+      { "priority": "S级", "company_id": "cmp-momenta", "company_name": "Momenta", "target_project": "华北量产智驾交付与测试工程中心", "rationale": "服务一汽丰田（天津）及北京奔驰大单，承接北京软件外溢" },
+      { "priority": "A级", "company_id": "cmp-qcraft", "company_name": "轻舟智航", "target_project": "华北研发测试中心与高新区无人小巴示范", "rationale": "2026年3月刚完成D轮1亿美元融资，高度认可“基金+落地”模式" },
+      { "priority": "A级", "company_id": "cmp-pony", "company_name": "小马智行", "target_project": "京津冀智慧物流（Robotruck）区域总部", "rationale": "港股募资超67亿港元，具备丰田大股东+京津塘高速干线双重纽带" },
+      { "priority": "A级", "company_id": "cmp-bethel", "company_name": "伯特利", "target_project": "北方线控底盘（EMB）软件研发与标定中心", "rationale": "已在邻近唐山设厂，联合中汽中心L3标准补齐线控底盘短板" }
+    ],
+    "city_comparison": [
+      { "dimension": "顶层立法与路权", "tianjin": "2026年1月条例正式施行，测试路网超3000km", "beijing": "2025年4月条例施行，亦庄示范区领跑", "hefei": "首批车路云试点，场景紧跟整车", "wuhan": "2025年3月条例施行，全无人Robotaxi规模全国第一" },
+      { "dimension": "核心特色抓手", "tianjin": "中汽中心国家标准检测 + 中国信创谷算力 + 天津港无人集卡", "beijing": "头部算法/芯片总部集群 + 顶尖AI人才", "hefei": "百亿国资基金以投带引 + 6大新能源整车厂", "wuhan": "东风体系 + 车规芯片 + 全域Robotaxi大场景" },
+      { "dimension": "研发与制造综合成本", "tianjin": "较低（显著低于京沪深，高铁30分钟通北京）", "beijing": "极高（办公与人力成本居全国前列）", "hefei": "中等偏低（人才与用地性价比高）", "wuhan": "中等偏低（高校工科人才充沛）" }
+    ],
+    "strategies": [
+      "策略一【京津研发外溢承接】：紧盯北京海淀/亦庄高成本痛点，用“30分钟高铁圈+华苑软件园载体+天大/南开人才”承接地平线、Momenta、轻舟智航、德赛西威的北方软件交付与测试中心。",
+      "策略二【以测招商·绑定中汽中心】：将中汽中心L3准入检测、SAFER AI试验场与车规芯片测评转化为高新区独家招商名片，定向招引伯特利、黑芝麻、四维图新及仿真工具链企业。",
+      "策略三【场景+出海·抢占RoboVan爆发期】：抢抓2026年无人物流车万台级放量窗口，以“天津新条例路权包+海洋科技园厂房+天津港出海通道”主攻新石器与九识智能。",
+      "策略四【抢抓IPO募投窗口·强化基金协同】：针对刚获IPO备案或刚完成大额融资的承泰科技、主线科技、轻舟智航、速腾聚创，探索“海河/滨海引导基金参投+募投基地落户高新区”组合拳。"
+    ]
+  }
+}
