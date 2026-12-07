@@ -1,6 +1,6 @@
 {
-  "last_success_at": "2026-12-07T13:48:20Z",
-  "last_run_at": "2026-12-07T13:48:20Z",
+  "last_success_at": "2026-12-07T14:58:02Z",
+  "last_run_at": "2026-12-07T14:58:02Z",
   "status": "partial",
   "counts": {
     "today_intel": 31,
@@ -16,35 +16,35 @@
       "name": "工业和信息化部政策发布",
       "tier": 1,
       "status": "ok",
-      "last_checked": "2026-12-07T13:48:20Z",
+      "last_checked": "2026-12-07T14:58:02Z",
       "items_fetched": 0
     },
     {
       "name": "国家发改委政策发布",
       "tier": 1,
       "status": "ok",
-      "last_checked": "2026-12-07T13:48:20Z",
+      "last_checked": "2026-12-07T14:58:02Z",
       "items_fetched": 0
     },
     {
       "name": "交通运输部政策文件",
       "tier": 1,
       "status": "ok",
-      "last_checked": "2026-12-07T13:48:20Z",
+      "last_checked": "2026-12-07T14:58:02Z",
       "items_fetched": 0
     },
     {
       "name": "天津市人民政府政务公开",
       "tier": 1,
       "status": "ok",
-      "last_checked": "2026-12-07T13:48:20Z",
+      "last_checked": "2026-12-07T14:58:02Z",
       "items_fetched": 0
     },
     {
       "name": "天津滨海高新区官网动态",
       "tier": 1,
       "status": "error",
-      "last_checked": "2026-12-07T13:48:20Z",
+      "last_checked": "2026-12-07T14:58:02Z",
       "items_fetched": 0,
       "error_message": "URLError: <urlopen error [Errno 101] Network is unreachable>"
     },
@@ -52,14 +52,14 @@
       "name": "中国汽车工业协会行业数据",
       "tier": 1,
       "status": "ok",
-      "last_checked": "2026-12-07T13:48:20Z",
+      "last_checked": "2026-12-07T14:58:02Z",
       "items_fetched": 2
     },
     {
       "name": "盖世汽车智能网联资讯",
       "tier": 2,
       "status": "error",
-      "last_checked": "2026-12-07T13:48:20Z",
+      "last_checked": "2026-12-07T14:58:02Z",
       "items_fetched": 0,
       "error_message": "HTTPError: HTTP Error 404: Not Found"
     },
@@ -67,46 +67,56 @@
       "name": "36氪汽车与出行频道",
       "tier": 2,
       "status": "ok",
-      "last_checked": "2026-12-07T13:48:20Z",
+      "last_checked": "2026-12-07T14:58:02Z",
       "items_fetched": 0
     },
     {
       "name": "机器之心自动驾驶与AI",
       "tier": 2,
       "status": "ok",
-      "last_checked": "2026-12-07T13:48:20Z",
+      "last_checked": "2026-12-07T14:58:02Z",
       "items_fetched": 0
     },
     {
       "name": "财联社汽车早报与电报",
       "tier": 2,
       "status": "ok",
-      "last_checked": "2026-12-07T13:48:20Z",
+      "last_checked": "2026-12-07T14:58:02Z",
       "items_fetched": 0
     },
     {
       "name": "中汽中心公开新闻与标准动态",
       "tier": 1,
       "status": "ok",
-      "last_checked": "2026-12-07T13:48:20Z",
+      "last_checked": "2026-12-07T14:58:02Z",
       "items_fetched": 0
     },
     {
       "name": "港交所公开披露（智能出行相关）",
       "tier": 1,
       "status": "skipped",
-      "last_checked": "2026-12-07T13:48:20Z",
+      "last_checked": "2026-12-07T14:58:02Z",
       "items_fetched": 0
     }
   ],
   "token_usage": {
-    "daily_tokens": 1997,
+    "daily_tokens": 1999,
     "estimated_cost_cny": 0.0064,
     "budget_limit_cny": 5.0,
     "api_calls": 2,
     "cache_hits": 0
   },
   "logs": [
+    {
+      "timestamp": "2026-12-07T14:58:02Z",
+      "level": "INFO",
+      "message": "Pipeline started in mode=daily allow_network=True"
+    },
+    {
+      "timestamp": "2026-12-07T14:58:02Z",
+      "level": "WARN",
+      "message": "2/12 sources failed; continuing with healthy sources."
+    },
     {
       "timestamp": "2026-12-07T13:48:20Z",
       "level": "INFO",

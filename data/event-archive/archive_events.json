@@ -1,78 +1,76 @@
 [
   {
-    "id": "evt-arch-teda-2026",
-    "name": "第二十二届中国汽车产业发展（泰达）国际论坛（2026）",
-    "english_name": "22nd TEDA Auto Forum 2026",
-    "event_type": "国家级行业智库论坛",
+    "id": "evt-arch-autogz-2026",
+    "name": "2026第二十四届广州国际汽车展览会",
+    "english_name": "Auto Guangzhou 2026",
+    "event_type": "国际A级大型车展",
     "industry": "智慧出行 / 智能网联汽车",
     "tech_directions": [
-      "十五五汽车规划",
-      "固态电池",
-      "车规级芯片",
-      "AI与汽车融合",
-      "汽车出海"
+      "智能电动整车",
+      "高阶智驾普及",
+      "Robotaxi",
+      "智能座舱"
     ],
-    "start_date": "2026-09-17",
-    "end_date": "2026-09-20",
-    "date_display": "2026年9月17日—9月20日（已圆满结束）",
+    "start_date": "2026-11-20",
+    "end_date": "2026-11-29",
+    "date_display": "2026年11月20日—11月29日（已圆满结束）",
     "country": "中国",
-    "city": "天津",
+    "city": "广州",
     "region_group": "domestic",
-    "venue": "天津滨海新区",
+    "venue": "广交会展馆",
     "organizers": [
-      "中国汽车技术研究中心有限公司",
-      "中国汽车工程学会",
+      "中国对外贸易中心",
       "中国汽车工业协会",
-      "中国汽车报社"
+      "广州市贸促会"
     ],
     "co_organizers": [],
     "supporting_units": [],
-    "website": "https://www.catarc.ac.cn/",
-    "announcement_url": "https://www.catarc.ac.cn/",
-    "publish_date": "2026-07-01",
+    "website": "https://www.autoguangzhou.com.cn/",
+    "announcement_url": "https://www.autoguangzhou.com.cn/",
+    "publish_date": "2026-09-01",
     "last_verified_at": "2026-12-07T09:00:00+08:00",
     "status": "ended",
-    "status_change_note": "已于2026年9月20日在天津滨海新区圆满闭幕，归档供2027届参考",
+    "status_change_note": "2026年底收官国际A级车展已圆满结束，第二十五届已正式官宣定档2027年11月19—28日",
     "registration": {
       "start_date": null,
       "deadline": null,
       "fee": "以官网最新票务公告为准",
       "method": "官网在线注册/实名审核",
-      "url": "https://www.catarc.ac.cn/",
+      "url": "https://www.autoguangzhou.com.cn/",
       "eligibility": "产业界、政府招商机构、投资机构及专业观众",
       "public_allowed": true,
       "pro_visitor_channel": true,
       "matchmaking_session": true,
       "roadshow_session": false,
       "one_on_one_booking": false,
-      "official_contact": "中汽中心官网：https://www.catarc.ac.cn/"
+      "official_contact": "官网：https://www.autoguangzhou.com.cn/"
     },
     "resources": {
-      "exhibitors": [],
-      "attendees": [
+      "exhibitors": [
         {
-          "name": "中汽中心",
-          "company_id": "cmp-catarc",
+          "name": "比亚迪",
+          "company_id": "cmp-byd",
+          "booth": "整车馆",
           "edition": "2026届",
-          "source_url": "https://www.catarc.ac.cn/"
+          "source_url": "https://www.autoguangzhou.com.cn/"
         },
         {
-          "name": "地平线",
-          "company_id": "cmp-horizon",
+          "name": "小鹏汽车",
+          "company_id": "cmp-xpeng",
+          "booth": "整车馆",
           "edition": "2026届",
-          "source_url": "https://www.catarc.ac.cn/"
+          "source_url": "https://www.autoguangzhou.com.cn/"
         }
       ],
-      "speakers": [
+      "attendees": [
         {
-          "name": "安铁成",
-          "company": "中汽中心",
-          "company_id": "cmp-catarc",
-          "title": "党委书记、董事长",
+          "name": "小马智行",
+          "company_id": "cmp-pony",
           "edition": "2026届",
-          "source_url": "https://www.catarc.ac.cn/"
+          "source_url": "https://www.autoguangzhou.com.cn/"
         }
       ],
+      "speakers": [],
       "investors": [],
       "research_institutes": [
         "中国汽车技术研究中心（中汽中心）"
@@ -82,63 +80,191 @@
       ],
       "key_forums": [],
       "roadshow_projects": [],
-      "historical_scale": "以“智绿筑基·生态蓄势·共创共赢”为主题，汇聚部委与行业高层超1000人",
-      "historical_scale_edition": "2026第二十二届",
+      "historical_scale": "超22万平方米展区，全面检阅2026年高阶智驾量产车型矩阵",
+      "historical_scale_edition": "2026第二十四届",
       "historical_exhibitors": [],
-      "historical_source_url": "https://www.catarc.ac.cn/"
+      "historical_source_url": "https://www.autoguangzhou.com.cn/"
     },
     "ai_analysis": {
-      "tianjin_match": "2026届在天津滨海新区成功举办，为2027第二十三届主场招商积累了丰富高层资源。",
+      "tianjin_match": "2026年底刚刚闭幕，可结合展期发布的新车供应链配套清单跟踪2027年扩产需求。",
       "chain_segments": [
-        "车规芯片",
-        "AI大模型",
-        "标准政策"
+        "新能源整车",
+        "Robotaxi",
+        "智能座舱"
       ],
       "target_company_ids": [
-        "cmp-catarc",
-        "cmp-horizon",
-        "cmp-huawei-yinwang"
+        "cmp-byd",
+        "cmp-xpeng",
+        "cmp-pony",
+        "cmp-weride"
       ],
       "partner_channel_ids": [
-        "chn-catarc",
-        "chn-caam",
-        "chn-sae-china"
+        "chn-caam"
       ],
-      "meeting_opportunities": "已归档历史活动，可复用往届嘉宾名录对接2027届。",
-      "executive_participation": "极高（历史已验证）",
+      "meeting_opportunities": "已结束归档。",
+      "executive_participation": "高（历史已验证）",
       "recommended_forums": [
-        "开幕大会",
-        "智绿融合主论坛"
+        "2026广州汽车发展高峰论坛"
       ],
       "priority_companies": [
-        "地平线",
-        "华为引望",
-        "中汽中心"
+        "小鹏汽车",
+        "比亚迪",
+        "小马智行"
       ],
-      "total_score": 93,
-      "grade": "S",
+      "total_score": 81,
+      "grade": "A",
       "is_provisional": false,
       "missing_evidence": [],
       "score_breakdown": {
-        "tianjin_match": 25,
+        "tianjin_match": 20,
         "target_companies": 21,
-        "executive_access": 19,
-        "matchmaking_value": 14,
+        "executive_access": 16,
+        "matchmaking_value": 12,
         "industry_influence": 9,
-        "cost_convenience": 5
+        "cost_convenience": 3
       },
       "score_rationale": {
-        "tianjin_match": "天津本土主场（25/25）。",
-        "target_companies": "头部企业云集（21/25）。",
-        "executive_access": "部委与一把手齐聚（19/20）。",
-        "matchmaking_value": "主场对接顺畅（14/15）。",
-        "industry_influence": "中国汽车达沃斯（9/10）。",
-        "cost_convenience": "本土举办（5/5）。"
+        "tianjin_match": "华南产业链参考（20/25）。",
+        "target_companies": "覆盖广州链主（21/25）。",
+        "executive_access": "高管亮相密集（16/20）。",
+        "matchmaking_value": "岁末总结（12/15）。",
+        "industry_influence": "国际A级车展（9/10）。",
+        "cost_convenience": "津穗直飞（3/5）。"
       },
       "credibility": "high",
       "attendance_mode": "已结束（历史归档）",
       "next_steps": [
-        "复盘2026届对接线索，筹备2027第二十三届合作"
+        "提前将2027年11月19—28日第二十五届广州车展纳入年度日历"
+      ]
+    }
+  },
+  {
+    "id": "evt-arch-saecce-2026",
+    "name": "SAECCE 2026 第三十三届中国汽车工程学会年会暨展览会",
+    "english_name": "SAECCE 2026 Suzhou",
+    "event_type": "顶级汽车工程技术年会",
+    "industry": "智慧出行 / 智能网联汽车",
+    "tech_directions": [
+      "2027十大技术趋势",
+      "固态电池",
+      "RISC-V汽车MCU",
+      "高阶智驾"
+    ],
+    "start_date": "2026-10-27",
+    "end_date": "2026-10-30",
+    "date_display": "2026年10月27日—10月30日（已圆满结束）",
+    "country": "中国",
+    "city": "苏州",
+    "region_group": "domestic",
+    "venue": "苏州国际博览中心",
+    "organizers": [
+      "中国汽车工程学会"
+    ],
+    "co_organizers": [],
+    "supporting_units": [],
+    "website": "https://www.saecce.org.cn/",
+    "announcement_url": "https://www.saecce.org.cn/",
+    "publish_date": "2026-08-01",
+    "last_verified_at": "2026-12-07T09:00:00+08:00",
+    "status": "ended",
+    "status_change_note": "已于2026年10月30日在苏州圆满落幕，重磅发布《2027年度中国汽车十大技术趋势》",
+    "registration": {
+      "start_date": null,
+      "deadline": null,
+      "fee": "以官网最新票务公告为准",
+      "method": "官网在线注册/实名审核",
+      "url": "https://www.saecce.org.cn/",
+      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
+      "public_allowed": true,
+      "pro_visitor_channel": true,
+      "matchmaking_session": true,
+      "roadshow_session": false,
+      "one_on_one_booking": false,
+      "official_contact": "中国汽车工程学会官网：https://www.saecce.org.cn/"
+    },
+    "resources": {
+      "exhibitors": [
+        {
+          "name": "经纬恒润",
+          "company_id": "cmp-hirain",
+          "booth": "技术展区",
+          "edition": "2026届",
+          "source_url": "https://www.saecce.org.cn/"
+        }
+      ],
+      "attendees": [
+        {
+          "name": "伯特利",
+          "company_id": "cmp-bethel",
+          "edition": "2026届",
+          "source_url": "https://www.saecce.org.cn/"
+        }
+      ],
+      "speakers": [],
+      "investors": [],
+      "research_institutes": [
+        "中国汽车技术研究中心（中汽中心）"
+      ],
+      "associations": [
+        "中国汽车工业协会"
+      ],
+      "key_forums": [],
+      "roadshow_projects": [],
+      "historical_scale": "汇聚超6000名汽车科技专家与工程师，发布2027年度十大技术趋势",
+      "historical_scale_edition": "SAECCE 2026",
+      "historical_exhibitors": [],
+      "historical_source_url": "https://www.saecce.org.cn/"
+    },
+    "ai_analysis": {
+      "tianjin_match": "会上发布的RISC-V汽车MCU与高阶智驾趋势直接指导高新区2027年车规芯片招商方向。",
+      "chain_segments": [
+        "车规芯片",
+        "线控底盘",
+        "产学研"
+      ],
+      "target_company_ids": [
+        "cmp-hirain",
+        "cmp-bethel",
+        "cmp-horizon"
+      ],
+      "partner_channel_ids": [
+        "chn-sae-china",
+        "chn-tju"
+      ],
+      "meeting_opportunities": "已结束归档。",
+      "executive_participation": "高（历史已验证）",
+      "recommended_forums": [
+        "2027汽车十大技术趋势发布会"
+      ],
+      "priority_companies": [
+        "伯特利",
+        "经纬恒润",
+        "地平线"
+      ],
+      "total_score": 87,
+      "grade": "A",
+      "is_provisional": false,
+      "missing_evidence": [],
+      "score_breakdown": {
+        "tianjin_match": 23,
+        "target_companies": 22,
+        "executive_access": 16,
+        "matchmaking_value": 13,
+        "industry_influence": 9,
+        "cost_convenience": 4
+      },
+      "score_rationale": {
+        "tianjin_match": "硬科技契合度高（23/25）。",
+        "target_companies": "覆盖底盘与芯片标杆（22/25）。",
+        "executive_access": "技术高管密集（16/20）。",
+        "matchmaking_value": "学术产业融合好（13/15）。",
+        "industry_influence": "权威工程年会（9/10）。",
+        "cost_convenience": "高铁直达（4/5）。"
+      },
+      "credibility": "high",
+      "attendance_mode": "已结束（历史归档）",
+      "next_steps": [
+        "围绕2027十大技术趋势中的RISC-V汽车MCU发掘新候选企业"
       ]
     }
   },
@@ -292,207 +418,79 @@
     }
   },
   {
-    "id": "evt-arch-saecce-2026",
-    "name": "SAECCE 2026 第三十三届中国汽车工程学会年会暨展览会",
-    "english_name": "SAECCE 2026 Suzhou",
-    "event_type": "顶级汽车工程技术年会",
+    "id": "evt-arch-teda-2026",
+    "name": "第二十二届中国汽车产业发展（泰达）国际论坛（2026）",
+    "english_name": "22nd TEDA Auto Forum 2026",
+    "event_type": "国家级行业智库论坛",
     "industry": "智慧出行 / 智能网联汽车",
     "tech_directions": [
-      "2027十大技术趋势",
+      "十五五汽车规划",
       "固态电池",
-      "RISC-V汽车MCU",
-      "高阶智驾"
+      "车规级芯片",
+      "AI与汽车融合",
+      "汽车出海"
     ],
-    "start_date": "2026-10-27",
-    "end_date": "2026-10-30",
-    "date_display": "2026年10月27日—10月30日（已圆满结束）",
+    "start_date": "2026-09-17",
+    "end_date": "2026-09-20",
+    "date_display": "2026年9月17日—9月20日（已圆满结束）",
     "country": "中国",
-    "city": "苏州",
+    "city": "天津",
     "region_group": "domestic",
-    "venue": "苏州国际博览中心",
+    "venue": "天津滨海新区",
     "organizers": [
-      "中国汽车工程学会"
+      "中国汽车技术研究中心有限公司",
+      "中国汽车工程学会",
+      "中国汽车工业协会",
+      "中国汽车报社"
     ],
     "co_organizers": [],
     "supporting_units": [],
-    "website": "https://www.saecce.org.cn/",
-    "announcement_url": "https://www.saecce.org.cn/",
-    "publish_date": "2026-08-01",
+    "website": "https://www.catarc.ac.cn/",
+    "announcement_url": "https://www.catarc.ac.cn/",
+    "publish_date": "2026-07-01",
     "last_verified_at": "2026-12-07T09:00:00+08:00",
     "status": "ended",
-    "status_change_note": "已于2026年10月30日在苏州圆满落幕，重磅发布《2027年度中国汽车十大技术趋势》",
+    "status_change_note": "已于2026年9月20日在天津滨海新区圆满闭幕，归档供2027届参考",
     "registration": {
       "start_date": null,
       "deadline": null,
       "fee": "以官网最新票务公告为准",
       "method": "官网在线注册/实名审核",
-      "url": "https://www.saecce.org.cn/",
+      "url": "https://www.catarc.ac.cn/",
       "eligibility": "产业界、政府招商机构、投资机构及专业观众",
       "public_allowed": true,
       "pro_visitor_channel": true,
       "matchmaking_session": true,
       "roadshow_session": false,
       "one_on_one_booking": false,
-      "official_contact": "中国汽车工程学会官网：https://www.saecce.org.cn/"
+      "official_contact": "中汽中心官网：https://www.catarc.ac.cn/"
     },
     "resources": {
-      "exhibitors": [
-        {
-          "name": "经纬恒润",
-          "company_id": "cmp-hirain",
-          "booth": "技术展区",
-          "edition": "2026届",
-          "source_url": "https://www.saecce.org.cn/"
-        }
-      ],
+      "exhibitors": [],
       "attendees": [
         {
-          "name": "伯特利",
-          "company_id": "cmp-bethel",
+          "name": "中汽中心",
+          "company_id": "cmp-catarc",
           "edition": "2026届",
-          "source_url": "https://www.saecce.org.cn/"
-        }
-      ],
-      "speakers": [],
-      "investors": [],
-      "research_institutes": [
-        "中国汽车技术研究中心（中汽中心）"
-      ],
-      "associations": [
-        "中国汽车工业协会"
-      ],
-      "key_forums": [],
-      "roadshow_projects": [],
-      "historical_scale": "汇聚超6000名汽车科技专家与工程师，发布2027年度十大技术趋势",
-      "historical_scale_edition": "SAECCE 2026",
-      "historical_exhibitors": [],
-      "historical_source_url": "https://www.saecce.org.cn/"
-    },
-    "ai_analysis": {
-      "tianjin_match": "会上发布的RISC-V汽车MCU与高阶智驾趋势直接指导高新区2027年车规芯片招商方向。",
-      "chain_segments": [
-        "车规芯片",
-        "线控底盘",
-        "产学研"
-      ],
-      "target_company_ids": [
-        "cmp-hirain",
-        "cmp-bethel",
-        "cmp-horizon"
-      ],
-      "partner_channel_ids": [
-        "chn-sae-china",
-        "chn-tju"
-      ],
-      "meeting_opportunities": "已结束归档。",
-      "executive_participation": "高（历史已验证）",
-      "recommended_forums": [
-        "2027汽车十大技术趋势发布会"
-      ],
-      "priority_companies": [
-        "伯特利",
-        "经纬恒润",
-        "地平线"
-      ],
-      "total_score": 87,
-      "grade": "A",
-      "is_provisional": false,
-      "missing_evidence": [],
-      "score_breakdown": {
-        "tianjin_match": 23,
-        "target_companies": 22,
-        "executive_access": 16,
-        "matchmaking_value": 13,
-        "industry_influence": 9,
-        "cost_convenience": 4
-      },
-      "score_rationale": {
-        "tianjin_match": "硬科技契合度高（23/25）。",
-        "target_companies": "覆盖底盘与芯片标杆（22/25）。",
-        "executive_access": "技术高管密集（16/20）。",
-        "matchmaking_value": "学术产业融合好（13/15）。",
-        "industry_influence": "权威工程年会（9/10）。",
-        "cost_convenience": "高铁直达（4/5）。"
-      },
-      "credibility": "high",
-      "attendance_mode": "已结束（历史归档）",
-      "next_steps": [
-        "围绕2027十大技术趋势中的RISC-V汽车MCU发掘新候选企业"
-      ]
-    }
-  },
-  {
-    "id": "evt-arch-autogz-2026",
-    "name": "2026第二十四届广州国际汽车展览会",
-    "english_name": "Auto Guangzhou 2026",
-    "event_type": "国际A级大型车展",
-    "industry": "智慧出行 / 智能网联汽车",
-    "tech_directions": [
-      "智能电动整车",
-      "高阶智驾普及",
-      "Robotaxi",
-      "智能座舱"
-    ],
-    "start_date": "2026-11-20",
-    "end_date": "2026-11-29",
-    "date_display": "2026年11月20日—11月29日（已圆满结束）",
-    "country": "中国",
-    "city": "广州",
-    "region_group": "domestic",
-    "venue": "广交会展馆",
-    "organizers": [
-      "中国对外贸易中心",
-      "中国汽车工业协会",
-      "广州市贸促会"
-    ],
-    "co_organizers": [],
-    "supporting_units": [],
-    "website": "https://www.autoguangzhou.com.cn/",
-    "announcement_url": "https://www.autoguangzhou.com.cn/",
-    "publish_date": "2026-09-01",
-    "last_verified_at": "2026-12-07T09:00:00+08:00",
-    "status": "ended",
-    "status_change_note": "2026年底收官国际A级车展已圆满结束，第二十五届已正式官宣定档2027年11月19—28日",
-    "registration": {
-      "start_date": null,
-      "deadline": null,
-      "fee": "以官网最新票务公告为准",
-      "method": "官网在线注册/实名审核",
-      "url": "https://www.autoguangzhou.com.cn/",
-      "eligibility": "产业界、政府招商机构、投资机构及专业观众",
-      "public_allowed": true,
-      "pro_visitor_channel": true,
-      "matchmaking_session": true,
-      "roadshow_session": false,
-      "one_on_one_booking": false,
-      "official_contact": "官网：https://www.autoguangzhou.com.cn/"
-    },
-    "resources": {
-      "exhibitors": [
-        {
-          "name": "比亚迪",
-          "company_id": "cmp-byd",
-          "booth": "整车馆",
-          "edition": "2026届",
-          "source_url": "https://www.autoguangzhou.com.cn/"
+          "source_url": "https://www.catarc.ac.cn/"
         },
         {
-          "name": "小鹏汽车",
-          "company_id": "cmp-xpeng",
-          "booth": "整车馆",
+          "name": "地平线",
+          "company_id": "cmp-horizon",
           "edition": "2026届",
-          "source_url": "https://www.autoguangzhou.com.cn/"
+          "source_url": "https://www.catarc.ac.cn/"
         }
       ],
-      "attendees": [
+      "speakers": [
         {
-          "name": "小马智行",
-          "company_id": "cmp-pony",
+          "name": "安铁成",
+          "company": "中汽中心",
+          "company_id": "cmp-catarc",
+          "title": "党委书记、董事长",
           "edition": "2026届",
-          "source_url": "https://www.autoguangzhou.com.cn/"
+          "source_url": "https://www.catarc.ac.cn/"
         }
       ],
-      "speakers": [],
       "investors": [],
       "research_institutes": [
         "中国汽车技术研究中心（中汽中心）"
@@ -502,61 +500,63 @@
       ],
       "key_forums": [],
       "roadshow_projects": [],
-      "historical_scale": "超22万平方米展区，全面检阅2026年高阶智驾量产车型矩阵",
-      "historical_scale_edition": "2026第二十四届",
+      "historical_scale": "以“智绿筑基·生态蓄势·共创共赢”为主题，汇聚部委与行业高层超1000人",
+      "historical_scale_edition": "2026第二十二届",
       "historical_exhibitors": [],
-      "historical_source_url": "https://www.autoguangzhou.com.cn/"
+      "historical_source_url": "https://www.catarc.ac.cn/"
     },
     "ai_analysis": {
-      "tianjin_match": "2026年底刚刚闭幕，可结合展期发布的新车供应链配套清单跟踪2027年扩产需求。",
+      "tianjin_match": "2026届在天津滨海新区成功举办，为2027第二十三届主场招商积累了丰富高层资源。",
       "chain_segments": [
-        "新能源整车",
-        "Robotaxi",
-        "智能座舱"
+        "车规芯片",
+        "AI大模型",
+        "标准政策"
       ],
       "target_company_ids": [
-        "cmp-byd",
-        "cmp-xpeng",
-        "cmp-pony",
-        "cmp-weride"
+        "cmp-catarc",
+        "cmp-horizon",
+        "cmp-huawei-yinwang"
       ],
       "partner_channel_ids": [
-        "chn-caam"
+        "chn-catarc",
+        "chn-caam",
+        "chn-sae-china"
       ],
-      "meeting_opportunities": "已结束归档。",
-      "executive_participation": "高（历史已验证）",
+      "meeting_opportunities": "已归档历史活动，可复用往届嘉宾名录对接2027届。",
+      "executive_participation": "极高（历史已验证）",
       "recommended_forums": [
-        "2026广州汽车发展高峰论坛"
+        "开幕大会",
+        "智绿融合主论坛"
       ],
       "priority_companies": [
-        "小鹏汽车",
-        "比亚迪",
-        "小马智行"
+        "地平线",
+        "华为引望",
+        "中汽中心"
       ],
-      "total_score": 81,
-      "grade": "A",
+      "total_score": 93,
+      "grade": "S",
       "is_provisional": false,
       "missing_evidence": [],
       "score_breakdown": {
-        "tianjin_match": 20,
+        "tianjin_match": 25,
         "target_companies": 21,
-        "executive_access": 16,
-        "matchmaking_value": 12,
+        "executive_access": 19,
+        "matchmaking_value": 14,
         "industry_influence": 9,
-        "cost_convenience": 3
+        "cost_convenience": 5
       },
       "score_rationale": {
-        "tianjin_match": "华南产业链参考（20/25）。",
-        "target_companies": "覆盖广州链主（21/25）。",
-        "executive_access": "高管亮相密集（16/20）。",
-        "matchmaking_value": "岁末总结（12/15）。",
-        "industry_influence": "国际A级车展（9/10）。",
-        "cost_convenience": "津穗直飞（3/5）。"
+        "tianjin_match": "天津本土主场（25/25）。",
+        "target_companies": "头部企业云集（21/25）。",
+        "executive_access": "部委与一把手齐聚（19/20）。",
+        "matchmaking_value": "主场对接顺畅（14/15）。",
+        "industry_influence": "中国汽车达沃斯（9/10）。",
+        "cost_convenience": "本土举办（5/5）。"
       },
       "credibility": "high",
       "attendance_mode": "已结束（历史归档）",
       "next_steps": [
-        "提前将2027年11月19—28日第二十五届广州车展纳入年度日历"
+        "复盘2026届对接线索，筹备2027第二十三届合作"
       ]
     }
   }
