@@ -2,7 +2,7 @@
   {
     "date": "2026-12-07",
     "status": "partial",
-    "summary": "Pipeline daily run (partial): 3 clusters processed.",
+    "summary": "Pipeline daily run (partial): 2 clusters processed.",
     "files": [
       "archive/2026-12-07/system_status.json",
       "archive/2026-12-07/daily_brief.json",
