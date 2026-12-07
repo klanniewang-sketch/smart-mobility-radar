@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-07",
+    "status": "partial",
+    "summary": "Pipeline daily run (partial): 3 clusters processed.",
+    "files": [
+      "archive/2026-12-07/system_status.json",
+      "archive/2026-12-07/daily_brief.json",
+      "archive/2026-12-07/opportunities.json"
+    ]
+  },
+  {
     "id": "arc-2026-03-20",
     "date": "2026-03-20",
     "status": "success",

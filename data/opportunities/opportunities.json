@@ -9,7 +9,11 @@
     "event_date": "2025-12-01",
     "signal_classification": "public_expansion_plan",
     "analysis": "新石器总部位于北京亦庄、主力制造工厂位于江苏盐城。随着国内快递网点万台级订单放量及中东/日韩出海提速，从华东盐城向华北发运存在明显物流成本与交付响应瓶颈，在京津走廊建立华北总装交付与出海集散中心具有极强商业合理性。",
-    "project_types": ["区域总装/改装与交付中心", "华北无人配送运营总部", "天津港整车出口集散基地"],
+    "project_types": [
+      "区域总装/改装与交付中心",
+      "华北无人配送运营总部",
+      "天津港整车出口集散基地"
+    ],
     "total_score": 94,
     "grade": "S",
     "score_breakdown": {
@@ -61,7 +65,10 @@
     "event_date": "2025-12-20",
     "signal_classification": "confirmed_project",
     "analysis": "主线科技起家并成名于天津港全球首个智慧零碳码头，并率先跑通天津港—北京马驹桥（京津塘高速）跨省干线物流。目前正处于港股18C冲刺上市关键期，上市募资将重点投向干线无人重卡算法研发、车队扩张与海外港口交付，天津是其最天然的募投项目承载地。",
-    "project_types": ["港股上市募投研发中心", "京津冀自动驾驶干线运力结算总部"],
+    "project_types": [
+      "港股上市募投研发中心",
+      "京津冀自动驾驶干线运力结算总部"
+    ],
     "total_score": 93,
     "grade": "S",
     "score_breakdown": {
@@ -113,7 +120,10 @@
     "event_date": "2026-01-15",
     "signal_classification": "public_expansion_plan",
     "analysis": "九识智能中标2025年中国邮政超7000台集采最大份额，并与菜鸟无人车合并形成超2万台行业第一大车队。其总部与制造集中在长三角（苏州），面对华北（京津冀+东北）庞大的邮政、快递及菜鸟天津电商保税仓订单，急需设立华北运营结算与交付维保总部。",
-    "project_types": ["华北运营结算总部", "京津冀无人车交付组装与售后中心"],
+    "project_types": [
+      "华北运营结算总部",
+      "京津冀无人车交付组装与售后中心"
+    ],
     "total_score": 92,
     "grade": "S",
     "score_breakdown": {
@@ -165,7 +175,10 @@
     "event_date": "2026-03-10",
     "signal_classification": "public_expansion_plan",
     "analysis": "承泰科技是国内前向毫米波雷达出货量第一的本土供应商，深度受益比亚迪“天神之眼”全民智驾，但存在深圳制造空间成本高与客户集中度偏高两大痛点。港股IPO募资核心用途即扩建自动化产线与4D雷达研发，正处于寻找第二制造基地与开拓北方车企客户（长城、一汽、北汽）的关键窗口。",
-    "project_types": ["4D毫米波雷达北方智造基地（IPO募投）", "华北暗室测试与研发中心"],
+    "project_types": [
+      "4D毫米波雷达北方智造基地（IPO募投）",
+      "华北暗室测试与研发中心"
+    ],
     "total_score": 91,
     "grade": "S",
     "score_breakdown": {
@@ -217,7 +230,10 @@
     "event_date": "2026-02-25",
     "signal_classification": "ai_inferred_opportunity",
     "analysis": "Momenta斩获丰田（含一汽丰田）、奔驰（北京奔驰）及多家北方车企高阶智驾量产大单后，面临庞大的驻场软件工程交付、测试验证与数据闭环人力需求。北京研发人力与办公成本高昂，将部分华北量产交付工程与数据测试团队布局至仅30分钟高铁车程的滨海高新区具有显著经济账。",
-    "project_types": ["华北量产智驾交付与测试工程中心", "汽车数据合规与仿真验证分中心"],
+    "project_types": [
+      "华北量产智驾交付与测试工程中心",
+      "汽车数据合规与仿真验证分中心"
+    ],
     "total_score": 90,
     "grade": "S",
     "score_breakdown": {
@@ -269,7 +285,10 @@
     "event_date": "2026-03-10",
     "signal_classification": "public_expansion_plan",
     "analysis": "轻舟智航近一年连续完成两轮各1亿美元融资（奇瑞+立讯，以及2026年3月D轮），且D轮引入宁波、无锡两家地方科创产业母基金，清晰表明公司高度欢迎“地方产业基金+区域研发/业务落地”合作模式。公司总部位于北京海淀，向天津滨海高新区延伸测试与数据闭环分部极为顺畅。",
-    "project_types": ["华北智驾测试与数据闭环分中心", "龙舟ONE无人小巴高新区示范运营"],
+    "project_types": [
+      "华北智驾测试与数据闭环分中心",
+      "龙舟ONE无人小巴高新区示范运营"
+    ],
     "total_score": 89,
     "grade": "A",
     "score_breakdown": {
@@ -321,7 +340,10 @@
     "event_date": "2025-11-06",
     "signal_classification": "confirmed_project",
     "analysis": "小马智行完成2025年全球最大自动驾驶IPO后现金充裕，且拥有“丰田最大战略股东+一汽丰田天津基地+京津塘高速干线重卡示范”三大与天津高度绑定的优势，极有机会在滨海落地华北智慧物流运营结算主体或北方车队测试中心。",
-    "project_types": ["华北智慧物流（Robotruck）运营总部", "京津冀车队测试运维中心"],
+    "project_types": [
+      "华北智慧物流（Robotruck）运营总部",
+      "京津冀车队测试运维中心"
+    ],
     "total_score": 88,
     "grade": "A",
     "score_breakdown": {
@@ -372,7 +394,10 @@
     "event_date": "2025-02-15",
     "signal_classification": "public_expansion_plan",
     "analysis": "工信部L3准入破冰直接引爆双冗余线控底盘（EMB+SBW）需求。伯特利作为国产线控制动绝对龙头，正在重金加码EMB与线控转向研发和产能，且已在邻近天津的河北唐山设有制造基地。借助中汽中心EMB国标制定与检测资源，极有机会吸引伯特利在滨海高新区设立华北线控底盘软件研发与标定中心。",
-    "project_types": ["北方线控底盘（EMB/SBW）软件研发与标定中心", "电控执行器北方配套线"],
+    "project_types": [
+      "北方线控底盘（EMB/SBW）软件研发与标定中心",
+      "电控执行器北方配套线"
+    ],
     "total_score": 87,
     "grade": "A",
     "score_breakdown": {
@@ -423,7 +448,10 @@
     "event_date": "2025-11-15",
     "signal_classification": "ai_inferred_opportunity",
     "analysis": "地平线总部位于北京海淀，上市后进入百万片级征程6量产交付期。面对华北主机厂（一汽丰田、一汽大众、长城、理想、北汽）的密集软件适配与车规芯片国产检测需求，依托滨海高新区信创IC生态与中汽中心芯片测评中心，具备承接地平线北方芯片测试/生态创新中心及征程6下游生态伙伴的良机。",
-    "project_types": ["地平线北方芯片测评与生态适配中心", "征程6智驾生态伙伴集聚基地"],
+    "project_types": [
+      "地平线北方芯片测评与生态适配中心",
+      "征程6智驾生态伙伴集聚基地"
+    ],
     "total_score": 86,
     "grade": "A",
     "score_breakdown": {
@@ -474,7 +502,10 @@
     "event_date": "2025-02-26",
     "signal_classification": "public_expansion_plan",
     "analysis": "速腾聚创通过二次配售补充近10亿港元弹药，明确投向产线扩建与具身智能机器人视觉新曲线。公司已获一汽丰田、一汽红旗等重要定点，具备在天津滨海高新区设立北方研发测试/客户交付中心或机器人视觉创新节点的合理动因。",
-    "project_types": ["北方研发测试与客户交付中心", "机器人视觉/激光雷达北方创新节点"],
+    "project_types": [
+      "北方研发测试与客户交付中心",
+      "机器人视觉/激光雷达北方创新节点"
+    ],
     "total_score": 85,
     "grade": "A",
     "score_breakdown": {
@@ -525,7 +556,10 @@
     "event_date": "2025-03-25",
     "signal_classification": "ai_inferred_opportunity",
     "analysis": "华阳集团核心大客户涵盖长城汽车（河北保定/天津）、一汽、理想等北方车企，且下一代光波导/VPD全景AR-HUD高度依赖顶尖光学工程研发人才。天津大学精仪学院光电工程全国领先，在滨海高新区设立北方光学（AR-HUD）研发中心与客户交付分部高度契合其人才与客户双需求。",
-    "project_types": ["华阳多媒体北方光学（AR-HUD）研发中心", "华北座舱电子客户交付支持分部"],
+    "project_types": [
+      "华阳多媒体北方光学（AR-HUD）研发中心",
+      "华北座舱电子客户交付支持分部"
+    ],
     "total_score": 84,
     "grade": "A",
     "score_breakdown": {
@@ -576,7 +610,10 @@
     "event_date": "2024-10-31",
     "signal_classification": "public_expansion_plan",
     "analysis": "保隆科技是国产空气悬架与汽车传感器龙头，生产基地目前集中于上海、合肥、宁国、武汉与匈牙利，在华北存在明显布局空白。随着空悬下探至20-25万元车型及理想（北京）、小米（北京）、长城（保定/天津）、一汽需求激增，在天津滨海设立华北传感器/空悬交付及4D雷达测试分部具备强逻辑。",
-    "project_types": ["华北汽车传感器与空悬交付装配基地", "4D毫米波雷达北方测试分部"],
+    "project_types": [
+      "华北汽车传感器与空悬交付装配基地",
+      "4D毫米波雷达北方测试分部"
+    ],
     "total_score": 83,
     "grade": "A",
     "score_breakdown": {
@@ -627,7 +664,10 @@
     "event_date": "2025-10-24",
     "signal_classification": "ai_inferred_opportunity",
     "analysis": "科大讯飞已在天津拥有良好AI生态合作基础，且其星火大模型坚持全国产算力底座，与滨海高新区“中国信创谷”基因高度一致。借中国汽车经天津港大举出海及华北车企大模型座舱升级契机，适合推动讯飞在津存量合作向“智能汽车北方研发与出海多语种适配中心”高价值赛道跃升。",
-    "project_types": ["智能汽车北方研发与测试中心", "汽车出海多语种大模型座舱适配基地"],
+    "project_types": [
+      "智能汽车北方研发与测试中心",
+      "汽车出海多语种大模型座舱适配基地"
+    ],
     "total_score": 82,
     "grade": "A",
     "score_breakdown": {
@@ -678,7 +718,10 @@
     "event_date": "2026-01-20",
     "signal_classification": "public_expansion_plan",
     "analysis": "黑芝麻智能研发中心目前分布于武汉、上海、成都、重庆、深圳，在华北/京津地区尚无独立研发与客户适配节点。2026年初引入武岳峰科创等知名半导体资本再融资后，随着一汽、均胜电子等合作深化及具身智能芯片新业务启动，具备落户滨海高新区设立北方芯片应用研发分部的良好窗口。",
-    "project_types": ["华北车规芯片应用适配与研发中心", "具身智能端侧芯片北方生态节点"],
+    "project_types": [
+      "华北车规芯片应用适配与研发中心",
+      "具身智能端侧芯片北方生态节点"
+    ],
     "total_score": 81,
     "grade": "A",
     "score_breakdown": {
@@ -729,7 +772,9 @@
     "event_date": "2025-11-10",
     "signal_classification": "ai_inferred_opportunity",
     "analysis": "蘑菇车联具备车路云全栈产品，但商业模式高度依赖地方政府财政总包采购，且公开大额融资停留在2023年5月C2轮，真实营收回款与现金流状况存在关键信息缺口。按照严格招商风控原则，评级设为“待评估（pending）”，须完成过往项目验收与财报尽调后再决定是否推进实质落地。",
-    "project_types": ["轻量化车路云示范试点（须先完成财务与履约尽调）"],
+    "project_types": [
+      "轻量化车路云示范试点（须先完成财务与履约尽调）"
+    ],
     "total_score": 68,
     "grade": "pending",
     "score_breakdown": {
