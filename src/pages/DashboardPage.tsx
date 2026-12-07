@@ -15,16 +15,19 @@ import {
   AlertTriangle,
   Sparkles,
   CheckSquare,
+  RefreshCw,
 } from 'lucide-react';
 import type * as echarts from 'echarts';
 import { useRadarData } from '../hooks/useData';
 import { EChartBox } from '../components/EChartBox';
 import { CredibilityBadge, SystemStatusBadge } from '../components/Badges';
+import { ManualUpdateModal } from '../components/ManualUpdateModal';
 import { exportToMarkdown, formatDateTime } from '../utils/format';
 
 export const DashboardPage: React.FC = () => {
   const { data, loading, errors, openCompanyDetail } = useRadarData();
   const [range, setRange] = useState<'days7' | 'days30' | 'days90'>('days30');
+  const [updateModalOpen, setUpdateModalOpen] = useState(false);
   const navigate = useNavigate();
 
   const counts = data.status?.counts;
@@ -394,8 +397,22 @@ export const DashboardPage: React.FC = () => {
           <span className="font-mono text-xs text-slate-500 dark:text-slate-400">
             最近成功更新：{formatDateTime(data.status?.last_success_at)}
           </span>
+          <button
+            type="button"
+            onClick={() => setUpdateModalOpen(true)}
+            className="inline-flex items-center gap-1.5 rounded-lg bg-brand-cyan px-3 py-1.5 text-xs font-semibold text-white shadow-sm transition hover:bg-sky-500"
+          >
+            <RefreshCw className="h-3.5 w-3.5" />
+            更新最新信息
+          </button>
         </div>
       </div>
+
+      <ManualUpdateModal
+        open={updateModalOpen}
+        onClose={() => setUpdateModalOpen(false)}
+        lastSuccessAt={formatDateTime(data.status?.last_success_at)}
+      />
 
       {errorKeys.length > 0 && (
         <div className="flex items-start gap-2.5 rounded-xl border border-red-500/30 bg-red-500/10 p-3 text-xs text-red-700 dark:text-red-300">
