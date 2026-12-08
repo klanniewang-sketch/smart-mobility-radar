@@ -1,0 +1,176 @@
+{
+  "last_success_at": "2026-12-08T13:34:31Z",
+  "last_run_at": "2026-12-08T13:34:31Z",
+  "status": "partial",
+  "counts": {
+    "today_intel": 31,
+    "today_policies": 16,
+    "monitored_companies": 32,
+    "new_funding": 18,
+    "new_expansion": 10,
+    "new_opportunities": 15,
+    "high_priority_opportunities": 14
+  },
+  "sources_health": [
+    {
+      "name": "工业和信息化部政策发布",
+      "tier": 1,
+      "status": "ok",
+      "last_checked": "2026-12-08T13:34:31Z",
+      "items_fetched": 0
+    },
+    {
+      "name": "国家发改委政策发布",
+      "tier": 1,
+      "status": "ok",
+      "last_checked": "2026-12-08T13:34:31Z",
+      "items_fetched": 0
+    },
+    {
+      "name": "交通运输部政策文件",
+      "tier": 1,
+      "status": "ok",
+      "last_checked": "2026-12-08T13:34:31Z",
+      "items_fetched": 0
+    },
+    {
+      "name": "天津市人民政府政务公开",
+      "tier": 1,
+      "status": "ok",
+      "last_checked": "2026-12-08T13:34:31Z",
+      "items_fetched": 0
+    },
+    {
+      "name": "天津滨海高新区官网动态",
+      "tier": 1,
+      "status": "error",
+      "last_checked": "2026-12-08T13:34:31Z",
+      "items_fetched": 0,
+      "error_message": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "name": "中国汽车工业协会行业数据",
+      "tier": 1,
+      "status": "ok",
+      "last_checked": "2026-12-08T13:34:31Z",
+      "items_fetched": 2
+    },
+    {
+      "name": "盖世汽车智能网联资讯",
+      "tier": 2,
+      "status": "error",
+      "last_checked": "2026-12-08T13:34:31Z",
+      "items_fetched": 0,
+      "error_message": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "name": "36氪汽车与出行频道",
+      "tier": 2,
+      "status": "ok",
+      "last_checked": "2026-12-08T13:34:31Z",
+      "items_fetched": 0
+    },
+    {
+      "name": "机器之心自动驾驶与AI",
+      "tier": 2,
+      "status": "ok",
+      "last_checked": "2026-12-08T13:34:31Z",
+      "items_fetched": 0
+    },
+    {
+      "name": "财联社汽车早报与电报",
+      "tier": 2,
+      "status": "ok",
+      "last_checked": "2026-12-08T13:34:31Z",
+      "items_fetched": 0
+    },
+    {
+      "name": "中汽中心公开新闻与标准动态",
+      "tier": 1,
+      "status": "ok",
+      "last_checked": "2026-12-08T13:34:31Z",
+      "items_fetched": 0
+    },
+    {
+      "name": "港交所公开披露（智能出行相关）",
+      "tier": 1,
+      "status": "skipped",
+      "last_checked": "2026-12-08T13:34:31Z",
+      "items_fetched": 0
+    }
+  ],
+  "token_usage": {
+    "daily_tokens": 2004,
+    "estimated_cost_cny": 0.0065,
+    "budget_limit_cny": 5.0,
+    "api_calls": 2,
+    "cache_hits": 0
+  },
+  "logs": [
+    {
+      "timestamp": "2026-12-08T13:34:31Z",
+      "level": "INFO",
+      "message": "Pipeline started in mode=daily allow_network=True"
+    },
+    {
+      "timestamp": "2026-12-08T13:34:31Z",
+      "level": "WARN",
+      "message": "2/12 sources failed; continuing with healthy sources."
+    },
+    {
+      "timestamp": "2026-12-07T14:58:02Z",
+      "level": "INFO",
+      "message": "Pipeline started in mode=daily allow_network=True"
+    },
+    {
+      "timestamp": "2026-12-07T14:58:02Z",
+      "level": "WARN",
+      "message": "2/12 sources failed; continuing with healthy sources."
+    },
+    {
+      "timestamp": "2026-12-07T13:48:20Z",
+      "level": "INFO",
+      "message": "Pipeline started in mode=daily allow_network=True"
+    },
+    {
+      "timestamp": "2026-12-07T13:48:20Z",
+      "level": "WARN",
+      "message": "2/12 sources failed; continuing with healthy sources."
+    },
+    {
+      "timestamp": "2026-12-07T13:39:33Z",
+      "level": "INFO",
+      "message": "Pipeline started in mode=daily allow_network=True"
+    },
+    {
+      "timestamp": "2026-12-07T13:39:33Z",
+      "level": "WARN",
+      "message": "2/12 sources failed; continuing with healthy sources."
+    },
+    {
+      "timestamp": "2026-03-20T06:05:00+08:00",
+      "level": "INFO",
+      "message": "启动每日智慧出行产业情报采集任务（6类权威信源健康度100%）"
+    },
+    {
+      "timestamp": "2026-03-20T06:10:00+08:00",
+      "level": "INFO",
+      "message": "完成政策（16项）、技术情报（15项）、融资IPO（18起）清洗去重与真实性核验"
+    },
+    {
+      "timestamp": "2026-03-20T06:13:00+08:00",
+      "level": "INFO",
+      "message": "完成32家链主/配套企业画像校验（链主16家、配套16家）与25节点产业链图谱关联"
+    },
+    {
+      "timestamp": "2026-03-20T06:14:30+08:00",
+      "level": "INFO",
+      "message": "完成15项AI招商机会评分（S级高优5项、A级9项、审慎待评估1项），已实现事实与推断严格分离"
+    },
+    {
+      "timestamp": "2026-03-20T06:15:00+08:00",
+      "level": "INFO",
+      "message": "全部12份JSON数据文件通过Schema与交叉引用校验，系统状态更新为 success"
+    }
+  ]
+}
