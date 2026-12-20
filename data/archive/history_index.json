@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-20",
+    "status": "success",
+    "summary": "Pipeline daily run (success): 10 clusters processed.",
+    "files": [
+      "archive/2026-12-20/system_status.json",
+      "archive/2026-12-20/daily_brief.json",
+      "archive/2026-12-20/opportunities.json"
+    ]
+  },
+  {
     "date": "2026-12-08",
     "status": "partial",
     "summary": "Pipeline daily run (partial): 2 clusters processed.",
