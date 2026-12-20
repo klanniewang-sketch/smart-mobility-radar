@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   Activity,
@@ -16,19 +16,350 @@ import {
   Sparkles,
   CheckSquare,
   RefreshCw,
+  Settings,
+  Loader2,
+  CheckCircle2,
+  X,
 } from 'lucide-react';
 import type * as echarts from 'echarts';
 import { useRadarData } from '../hooks/useData';
+import type { DailyBrief } from '../types';
 import { EChartBox } from '../components/EChartBox';
 import { CredibilityBadge, SystemStatusBadge } from '../components/Badges';
-import { ManualUpdateModal } from '../components/ManualUpdateModal';
-import { exportToMarkdown, formatDateTime } from '../utils/format';
+import {
+  ManualUpdateModal,
+  REPO_OWNER,
+  REPO_NAME,
+  WORKFLOW_FILE,
+  LOCAL_BRIEF_CACHE_KEY,
+  loadSavedGhToken,
+  loadSavedDeepSeekKey,
+  loadUpdatePrefs,
+  type RunMode,
+  type UpdateChannel,
+  type WorkflowRunInfo,
+} from '../components/ManualUpdateModal';
+import {
+  exportToMarkdown,
+  formatDateTime,
+  getBeijingDateString,
+  getBeijingIsoString,
+} from '../utils/format';
+
+interface CachedLocalBrief {
+  brief: DailyBrief;
+  savedAt: string;
+}
+
+function readLocalBrief(): CachedLocalBrief | null {
+  try {
+    const raw = localStorage.getItem(LOCAL_BRIEF_CACHE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as CachedLocalBrief;
+    if (parsed && parsed.brief && parsed.brief.date) return parsed;
+  } catch {
+    // ignore
+  }
+  return null;
+}
 
 export const DashboardPage: React.FC = () => {
-  const { data, loading, errors, openCompanyDetail } = useRadarData();
+  const { data, loading, errors, reload, openCompanyDetail } = useRadarData();
   const [range, setRange] = useState<'days7' | 'days30' | 'days90'>('days30');
   const [updateModalOpen, setUpdateModalOpen] = useState(false);
+  const [localBriefCache, setLocalBriefCache] = useState<CachedLocalBrief | null>(() => readLocalBrief());
+  const [updateState, setUpdateState] = useState<'idle' | 'running' | 'success' | 'error'>('idle');
+  const [updateBannerMsg, setUpdateBannerMsg] = useState<string | null>(null);
+  const [activeRunUrl, setActiveRunUrl] = useState<string | null>(null);
+  const [elapsedSec, setElapsedSec] = useState(0);
+  const pollTimerRef = useRef<number | null>(null);
+  const elapsedTimerRef = useRef<number | null>(null);
   const navigate = useNavigate();
+
+  const stopTimers = () => {
+    if (pollTimerRef.current) {
+      window.clearInterval(pollTimerRef.current);
+      pollTimerRef.current = null;
+    }
+    if (elapsedTimerRef.current) {
+      window.clearInterval(elapsedTimerRef.current);
+      elapsedTimerRef.current = null;
+    }
+  };
+
+  useEffect(() => {
+    return () => stopTimers();
+  }, []);
+
+  // Automatically drop stale local brief cache if a newer cloud brief is deployed
+  useEffect(() => {
+    if (localBriefCache && data.dailyBrief?.generated_at) {
+      const cloudTime = new Date(data.dailyBrief.generated_at).getTime();
+      const localTime = new Date(localBriefCache.brief.generated_at || localBriefCache.savedAt).getTime();
+      if (!Number.isNaN(cloudTime) && !Number.isNaN(localTime) && cloudTime >= localTime) {
+        try {
+          localStorage.removeItem(LOCAL_BRIEF_CACHE_KEY);
+        } catch {
+          // ignore
+        }
+        setLocalBriefCache(null);
+      }
+    }
+  }, [data.dailyBrief, localBriefCache]);
+
+  const effectiveBrief = useMemo<{ brief: DailyBrief | null; isLocalOverride: boolean }>(() => {
+    if (localBriefCache && data.dailyBrief?.generated_at) {
+      const cloudTime = new Date(data.dailyBrief.generated_at).getTime();
+      const localTime = new Date(localBriefCache.brief.generated_at || localBriefCache.savedAt).getTime();
+      if (!Number.isNaN(localTime) && (Number.isNaN(cloudTime) || localTime > cloudTime)) {
+        return { brief: localBriefCache.brief, isLocalOverride: true };
+      }
+    } else if (localBriefCache) {
+      return { brief: localBriefCache.brief, isLocalOverride: true };
+    }
+    return { brief: data.dailyBrief, isLocalOverride: false };
+  }, [data.dailyBrief, localBriefCache]);
+
+  const activeBrief = effectiveBrief.brief;
+
+  const runCloudAutoUpdate = async (mode: RunMode) => {
+    const ghToken = loadSavedGhToken();
+    if (!ghToken) {
+      setUpdateModalOpen(true);
+      return;
+    }
+    stopTimers();
+    setUpdateState('running');
+    setActiveRunUrl(null);
+    setElapsedSec(0);
+    setUpdateBannerMsg(`正在直接触发云端更新（${mode}），完成后将自动刷新页面数据...`);
+    const startedAt = Date.now();
+    elapsedTimerRef.current = window.setInterval(() => {
+      setElapsedSec(Math.floor((Date.now() - startedAt) / 1000));
+    }, 1000);
+
+    try {
+      const res = await fetch(
+        `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/actions/workflows/${WORKFLOW_FILE}/dispatches`,
+        {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${ghToken}`,
+            Accept: 'application/vnd.github+json',
+            'X-GitHub-Api-Version': '2022-11-28',
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            ref: 'main',
+            inputs: { mode },
+          }),
+        }
+      );
+
+      if (!(res.status === 204 || res.ok)) {
+        stopTimers();
+        setUpdateState('error');
+        if (res.status === 401 || res.status === 403) {
+          setUpdateBannerMsg(`GitHub 令牌无效或权限不足（HTTP ${res.status}），请点击右侧设置图标重新配置。`);
+        } else {
+          const errBody = await res.json().catch(() => ({}));
+          setUpdateBannerMsg(`触发云端更新失败（HTTP ${res.status}）：${errBody?.message || '请稍后重试'}`);
+        }
+        return;
+      }
+
+      setUpdateBannerMsg('已向云端发送更新指令，正在等待 GitHub Actions 开始执行（约 1～2 分钟）...');
+
+      const pollRun = async () => {
+        try {
+          const listRes = await fetch(
+            `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/actions/workflows/${WORKFLOW_FILE}/runs?event=workflow_dispatch&per_page=5`,
+            {
+              headers: {
+                Authorization: `Bearer ${ghToken}`,
+                Accept: 'application/vnd.github+json',
+                'X-GitHub-Api-Version': '2022-11-28',
+              },
+            }
+          );
+          if (!listRes.ok) return;
+          const payload = await listRes.json();
+          const runs: WorkflowRunInfo[] = payload?.workflow_runs || [];
+          const matched = runs.find((r) => new Date(r.created_at).getTime() >= startedAt - 15000);
+          if (!matched) return;
+          setActiveRunUrl(matched.html_url);
+
+          if (matched.status === 'completed') {
+            stopTimers();
+            if (matched.conclusion === 'success') {
+              setUpdateBannerMsg('云端更新与发布已完成！正在自动同步最新数据...');
+              // Wait briefly for GitHub Pages CDN propagation, then reload JSONs cleanly
+              window.setTimeout(async () => {
+                await reload();
+                setUpdateState('success');
+                setUpdateBannerMsg('已自动更新到最新数据与简报日期！');
+              }, 3500);
+            } else {
+              setUpdateState('error');
+              setUpdateBannerMsg(`云端任务结束但未成功（${matched.conclusion || 'unknown'}），点击右侧查看日志。`);
+            }
+          } else {
+            setUpdateBannerMsg(
+              matched.status === 'queued'
+                ? '云端更新任务排队中，即将启动采集与 DeepSeek 分析...'
+                : '云端正在联网采集、调用 DeepSeek 更新简报并重新部署网站...'
+            );
+          }
+        } catch {
+          // ignore transient network errors
+        }
+      };
+
+      window.setTimeout(pollRun, 3000);
+      pollTimerRef.current = window.setInterval(pollRun, 5000);
+    } catch (e) {
+      stopTimers();
+      setUpdateState('error');
+      setUpdateBannerMsg(`网络连接异常：${e instanceof Error ? e.message : '无法连接 GitHub API'}`);
+    }
+  };
+
+  const runDirectDeepSeekUpdate = async () => {
+    const dsKey = loadSavedDeepSeekKey();
+    if (!dsKey) {
+      setUpdateModalOpen(true);
+      return;
+    }
+    stopTimers();
+    setUpdateState('running');
+    setActiveRunUrl(null);
+    setElapsedSec(0);
+    setUpdateBannerMsg('正在拉取最新库内数据并调用 DeepSeek API 实时刷新今日 AI 简报...');
+    const startedAt = Date.now();
+    elapsedTimerRef.current = window.setInterval(() => {
+      setElapsedSec(Math.floor((Date.now() - startedAt) / 1000));
+    }, 1000);
+
+    try {
+      await reload();
+      const bjtDate = getBeijingDateString();
+      const bjtIso = getBeijingIsoString();
+      const baseBrief = data.dailyBrief;
+      const topOpps = data.opportunities
+        .slice(0, 5)
+        .map((o) => ({ company: o.company_name, grade: o.grade, trigger: o.trigger_event, date: o.event_date }));
+      const recentPolicies = data.policies
+        .slice(0, 5)
+        .map((p) => ({ title: p.title, level: p.level, date: p.publish_date }));
+
+      const res = await fetch('https://api.deepseek.com/chat/completions', {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${dsKey}`,
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          model: 'deepseek-chat',
+          response_format: { type: 'json_object' },
+          messages: [
+            {
+              role: 'system',
+              content:
+                '你是天津滨海高新区智慧出行产业招商首席研究员。请严格依据提供的真实数据库快照，生成最新日期的结构化JSON招商简报。严禁编造数据、融资或日期。必须包含字段：executive_summary (string), policy_highlight (string), tech_highlight (string), capital_highlight (string), opportunity_highlight (string), tianjin_recommendations (string[])。',
+            },
+            {
+              role: 'user',
+              content: JSON.stringify({
+                report_date_bjt: bjtDate,
+                counts: data.status?.counts,
+                top_opportunities: topOpps,
+                recent_policies: recentPolicies,
+                previous_summary: baseBrief?.executive_summary || '',
+              }),
+            },
+          ],
+          temperature: 0.3,
+        }),
+      });
+
+      if (!res.ok) {
+        const errText = await res.text().catch(() => '');
+        throw new Error(`DeepSeek API HTTP ${res.status}: ${errText.slice(0, 120)}`);
+      }
+      const payload = await res.json();
+      const contentStr = payload?.choices?.[0]?.message?.content || '{}';
+      const parsed = JSON.parse(contentStr) as {
+        executive_summary?: string;
+        policy_highlight?: string;
+        tech_highlight?: string;
+        capital_highlight?: string;
+        opportunity_highlight?: string;
+        tianjin_recommendations?: string[];
+      };
+
+      const nextBrief: DailyBrief = {
+        ...(baseBrief || { date: bjtDate }),
+        date: bjtDate,
+        generated_at: bjtIso,
+        title: `天津滨海高新区智慧出行产业招商每日AI简报（${bjtDate}）`,
+        executive_summary: parsed.executive_summary || baseBrief?.executive_summary || '',
+        section_highlights: {
+          policy: parsed.policy_highlight || baseBrief?.section_highlights?.policy,
+          technology: parsed.tech_highlight || baseBrief?.section_highlights?.technology,
+          capital: parsed.capital_highlight || baseBrief?.section_highlights?.capital,
+          opportunities: parsed.opportunity_highlight || baseBrief?.section_highlights?.opportunities,
+        },
+        tianjin_recommendations:
+          Array.isArray(parsed.tianjin_recommendations) && parsed.tianjin_recommendations.length > 0
+            ? parsed.tianjin_recommendations
+            : (baseBrief?.tianjin_recommendations ?? []),
+        priority_actions: baseBrief?.priority_actions ?? [],
+      };
+
+      const cached: CachedLocalBrief = { brief: nextBrief, savedAt: bjtIso };
+      setLocalBriefCache(cached);
+      try {
+        localStorage.setItem(LOCAL_BRIEF_CACHE_KEY, JSON.stringify(cached));
+      } catch {
+        // ignore storage errors
+      }
+      stopTimers();
+      setUpdateState('success');
+      setUpdateBannerMsg(`已实时调用 DeepSeek 刷新今日简报（${bjtDate}），无需跳转 GitHub！`);
+    } catch (e) {
+      stopTimers();
+      setUpdateState('error');
+      setUpdateBannerMsg(`直连 DeepSeek 刷新失败：${e instanceof Error ? e.message : '请检查 API Key'}`);
+    }
+  };
+
+  const triggerUpdateByChannel = (channel: UpdateChannel, mode: RunMode) => {
+    if (channel === 'direct_deepseek') {
+      void runDirectDeepSeekUpdate();
+    } else {
+      void runCloudAutoUpdate(mode);
+    }
+  };
+
+  const handleOneClickUpdate = () => {
+    if (updateState === 'running') return;
+    const prefs = loadUpdatePrefs();
+    const hasGh = Boolean(loadSavedGhToken());
+    const hasDs = Boolean(loadSavedDeepSeekKey());
+
+    if (prefs.channel === 'cloud' && hasGh) {
+      void runCloudAutoUpdate(prefs.mode);
+    } else if (prefs.channel === 'direct_deepseek' && hasDs) {
+      void runDirectDeepSeekUpdate();
+    } else if (hasGh) {
+      void runCloudAutoUpdate(prefs.mode);
+    } else if (hasDs) {
+      void runDirectDeepSeekUpdate();
+    } else {
+      // First-time setup only
+      setUpdateModalOpen(true);
+    }
+  };
 
   const counts = data.status?.counts;
   const kpiCards = [
@@ -295,31 +626,31 @@ export const DashboardPage: React.FC = () => {
     };
   }, [data.opportunities]);
 
-  const briefSummary = data.dailyBrief?.executive_summary || data.dailyBrief?.summary || '';
-  const topIntelList = data.dailyBrief?.top5_intel || data.dailyBrief?.top_intel || [];
-  const policyHighlights = data.dailyBrief?.policy_highlights?.length
-    ? data.dailyBrief.policy_highlights
-    : data.dailyBrief?.section_highlights?.policy
-      ? [data.dailyBrief.section_highlights.policy]
+  const briefSummary = activeBrief?.executive_summary || activeBrief?.summary || '';
+  const topIntelList = activeBrief?.top5_intel || activeBrief?.top_intel || [];
+  const policyHighlights = activeBrief?.policy_highlights?.length
+    ? activeBrief.policy_highlights
+    : activeBrief?.section_highlights?.policy
+      ? [activeBrief.section_highlights.policy]
       : [];
-  const techHighlights = data.dailyBrief?.tech_highlights?.length
-    ? data.dailyBrief.tech_highlights
-    : data.dailyBrief?.section_highlights?.technology
-      ? [data.dailyBrief.section_highlights.technology]
+  const techHighlights = activeBrief?.tech_highlights?.length
+    ? activeBrief.tech_highlights
+    : activeBrief?.section_highlights?.technology
+      ? [activeBrief.section_highlights.technology]
       : [];
-  const capitalHighlights = data.dailyBrief?.capital_highlights?.length
-    ? data.dailyBrief.capital_highlights
-    : data.dailyBrief?.section_highlights?.capital
-      ? [data.dailyBrief.section_highlights.capital]
+  const capitalHighlights = activeBrief?.capital_highlights?.length
+    ? activeBrief.capital_highlights
+    : activeBrief?.section_highlights?.capital
+      ? [activeBrief.section_highlights.capital]
       : [];
-  const oppHighlights = data.dailyBrief?.opportunity_highlights?.length
-    ? data.dailyBrief.opportunity_highlights
-    : data.dailyBrief?.section_highlights?.opportunities
-      ? [data.dailyBrief.section_highlights.opportunities]
+  const oppHighlights = activeBrief?.opportunity_highlights?.length
+    ? activeBrief.opportunity_highlights
+    : activeBrief?.section_highlights?.opportunities
+      ? [activeBrief.section_highlights.opportunities]
       : [];
 
   const handleExportBriefMarkdown = () => {
-    const brief = data.dailyBrief;
+    const brief = activeBrief;
     if (!brief) return;
     const lines = [
       `# ${brief.title || `智慧出行产业招商每日AI简报（${brief.date}）`}`,
@@ -392,26 +723,88 @@ export const DashboardPage: React.FC = () => {
             聚焦智能网联汽车、自动驾驶与核心零部件赛道，服务天津滨海高新区精准产业招商
           </p>
         </div>
-        <div className="flex flex-wrap items-center gap-2.5">
+        <div className="flex flex-wrap items-center gap-2">
           <SystemStatusBadge status={data.status?.status} />
           <span className="font-mono text-xs text-slate-500 dark:text-slate-400">
-            最近成功更新：{formatDateTime(data.status?.last_success_at)}
+            最近更新：{formatDateTime(data.status?.last_success_at || data.status?.last_run_at)}
           </span>
-          <button
-            type="button"
-            onClick={() => setUpdateModalOpen(true)}
-            className="inline-flex items-center gap-1.5 rounded-lg bg-brand-cyan px-3 py-1.5 text-xs font-semibold text-white shadow-sm transition hover:bg-sky-500"
-          >
-            <RefreshCw className="h-3.5 w-3.5" />
-            更新最新信息
-          </button>
+          <div className="inline-flex items-center overflow-hidden rounded-lg shadow-sm">
+            <button
+              type="button"
+              onClick={handleOneClickUpdate}
+              disabled={updateState === 'running'}
+              className="inline-flex items-center gap-1.5 bg-brand-cyan px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-sky-500 disabled:opacity-75"
+            >
+              {updateState === 'running' ? (
+                <Loader2 className="h-3.5 w-3.5 animate-spin" />
+              ) : (
+                <RefreshCw className="h-3.5 w-3.5" />
+              )}
+              {updateState === 'running' ? `自动更新中 (${elapsedSec}s)` : '更新最新信息'}
+            </button>
+            <button
+              type="button"
+              onClick={() => setUpdateModalOpen(true)}
+              title="更新模式与令牌设置"
+              aria-label="更新设置"
+              className="border-l border-white/25 bg-brand-cyan px-2 py-1.5 text-white transition hover:bg-sky-500"
+            >
+              <Settings className="h-3.5 w-3.5" />
+            </button>
+          </div>
         </div>
       </div>
+
+      {/* Inline Live Auto-Update Status Strip */}
+      {updateState !== 'idle' && updateBannerMsg && (
+        <div
+          className={`flex flex-wrap items-center justify-between gap-2 rounded-xl border px-3.5 py-2.5 text-xs ${
+            updateState === 'success'
+              ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
+              : updateState === 'error'
+                ? 'border-red-500/30 bg-red-500/10 text-red-700 dark:text-red-300'
+                : 'border-brand-cyan/30 bg-brand-cyan/10 text-slate-800 dark:text-slate-100'
+          }`}
+        >
+          <div className="flex items-center gap-2">
+            {updateState === 'running' && <Loader2 className="h-4 w-4 shrink-0 animate-spin text-brand-cyan" />}
+            {updateState === 'success' && <CheckCircle2 className="h-4 w-4 shrink-0" />}
+            {updateState === 'error' && <AlertTriangle className="h-4 w-4 shrink-0" />}
+            <span>{updateBannerMsg}</span>
+          </div>
+          <div className="flex items-center gap-2.5">
+            {activeRunUrl && (
+              <a
+                href={activeRunUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1 font-medium underline"
+              >
+                查看运行日志 <ExternalLink className="h-3 w-3" />
+              </a>
+            )}
+            {updateState !== 'running' && (
+              <button
+                type="button"
+                onClick={() => {
+                  setUpdateState('idle');
+                  setUpdateBannerMsg(null);
+                }}
+                aria-label="关闭提示"
+                className="rounded p-0.5 opacity-70 hover:opacity-100"
+              >
+                <X className="h-3.5 w-3.5" />
+              </button>
+            )}
+          </div>
+        </div>
+      )}
 
       <ManualUpdateModal
         open={updateModalOpen}
         onClose={() => setUpdateModalOpen(false)}
-        lastSuccessAt={formatDateTime(data.status?.last_success_at)}
+        lastSuccessAt={formatDateTime(data.status?.last_success_at || data.status?.last_run_at)}
+        onSaveAndRun={triggerUpdateByChannel}
       />
 
       {errorKeys.length > 0 && (
@@ -451,14 +844,27 @@ export const DashboardPage: React.FC = () => {
       {/* Daily AI Industry Brief */}
       <section className="terminal-card overflow-hidden">
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-slate-50/80 px-5 py-3.5 dark:border-navy-700 dark:bg-navy-850/80">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <Sparkles className="h-4 w-4 text-brand-orange" />
             <h2 className="text-sm font-bold">
-              每日 AI 产业招商简报 {data.dailyBrief?.date ? `· ${data.dailyBrief.date}` : ''}
+              每日 AI 产业招商简报 {activeBrief?.date ? `· ${activeBrief.date}` : ''}
             </h2>
+            {activeBrief?.generated_at && (
+              <span className="rounded bg-slate-200/70 px-1.5 py-0.5 font-mono text-[10px] text-slate-600 dark:bg-navy-700/80 dark:text-slate-300">
+                生成于 {formatDateTime(activeBrief.generated_at)}
+              </span>
+            )}
+            {effectiveBrief.isLocalOverride && (
+              <span className="rounded bg-brand-orange/15 px-1.5 py-0.5 text-[10px] font-medium text-brand-orange">
+                浏览器实时刷新
+              </span>
+            )}
           </div>
           <div className="no-print flex items-center gap-2">
-            <button onClick={handleExportBriefMarkdown} disabled={!data.dailyBrief} className="terminal-btn">
+            <button onClick={() => void reload()} title="强制重新拉取最新数据" className="terminal-btn">
+              <RefreshCw className="h-3.5 w-3.5" /> 刷新数据
+            </button>
+            <button onClick={handleExportBriefMarkdown} disabled={!activeBrief} className="terminal-btn">
               <Download className="h-3.5 w-3.5" /> 导出 Markdown
             </button>
             <button onClick={() => window.print()} className="terminal-btn-primary">
@@ -467,7 +873,7 @@ export const DashboardPage: React.FC = () => {
           </div>
         </div>
 
-        {data.dailyBrief ? (
+        {activeBrief ? (
           <div className="space-y-5 p-5">
             <p className="rounded-lg border border-brand-cyan/25 bg-brand-cyan/5 p-3.5 text-xs leading-relaxed text-slate-700 dark:text-slate-200">
               {briefSummary}
@@ -566,7 +972,7 @@ export const DashboardPage: React.FC = () => {
               <div className="rounded-lg border border-brand-orange/30 bg-brand-orange/5 p-3.5">
                 <div className="mb-2 font-semibold text-brand-orange">天津滨海高新区招商针对性建议</div>
                 <ul className="list-disc space-y-1.5 pl-4 text-slate-700 dark:text-slate-200">
-                  {(data.dailyBrief.tianjin_recommendations || []).map((x, i) => (
+                  {(activeBrief.tianjin_recommendations || []).map((x, i) => (
                     <li key={i}>{x}</li>
                   ))}
                 </ul>
@@ -576,7 +982,7 @@ export const DashboardPage: React.FC = () => {
                   <CheckSquare className="h-3.5 w-3.5" /> 今日优先行动清单
                 </div>
                 <ol className="space-y-2 text-slate-700 dark:text-slate-200">
-                  {(data.dailyBrief.priority_actions || []).map((item, i) =>
+                  {(activeBrief.priority_actions || []).map((item, i) =>
                     typeof item === 'string' ? (
                       <li key={i} className="flex items-start gap-2">
                         <span className="font-mono font-bold text-brand-cyan">{i + 1}.</span>

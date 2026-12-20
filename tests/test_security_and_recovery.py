@@ -198,6 +198,48 @@ class TestSecurityAndRecovery(unittest.TestCase):
                             leaks.append(f"{path.relative_to(REPO_ROOT)} matched {rx.pattern}")
         self.assertEqual(leaks, [], msg=f"Potential API key leaks found: {leaks}")
 
+    def test_daily_brief_date_updates_on_no_new_data_run(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = Path(tmp) / "data"
+            _write_minimal_valid_dataset(data_dir)
+            brief_path = data_dir / "reports" / "daily_brief.json"
+            brief_path.write_text(
+                json.dumps(
+                    {
+                        "date": "2026-03-20",
+                        "generated_at": "2026-03-20T06:15:00+08:00",
+                        "title": "旧简报（2026-03-20）",
+                        "executive_summary": "初始摘要内容。",
+                        "top5_intel": [{"id": "i1", "date": "2026-03-10", "title": "旧事件"}],
+                    },
+                    ensure_ascii=False,
+                ),
+                encoding="utf-8",
+            )
+
+            def empty_collector(cfg_path: Path, since_dt: Any = None) -> Tuple[List[RawIntelItem], List[SourceHealth]]:
+                return [], [
+                    SourceHealth(name="工信部", tier=1, status="ok", last_checked="2026-12-20T12:00:00Z", items_fetched=0)
+                ]
+
+            client = DeepSeekClient(
+                config=DeepSeekConfig(api_key="test-placeholder", min_interval_seconds=0.0),
+                transport=lambda body: {"content": "{}", "prompt_tokens": 0, "completion_tokens": 0},
+            )
+            res = run_pipeline(
+                data_dir=data_dir,
+                config_dir=REPO_ROOT / "config",
+                mode="daily",
+                client=client,
+                collector_fn=empty_collector,
+            )
+            self.assertEqual(res["status"], "no_new_data")
+            updated_brief = json.loads(brief_path.read_text(encoding="utf-8"))
+            self.assertNotEqual(updated_brief["date"], "2026-03-20")
+            self.assertIn(updated_brief["date"], updated_brief["title"])
+            # Original event date MUST remain untouched!
+            self.assertEqual(updated_brief["top5_intel"][0]["date"], "2026-03-10")
+
 
 if __name__ == "__main__":
     unittest.main()

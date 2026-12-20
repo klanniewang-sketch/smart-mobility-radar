@@ -80,7 +80,62 @@ export function isUnknownValue(val: unknown): boolean {
 
 export function formatDateTime(input?: string | null): string {
   if (!input) return '未知';
-  return input.replace('T', ' ').replace('Z', ' UTC').slice(0, 19);
+  const parsed = new Date(input);
+  if (Number.isNaN(parsed.getTime())) {
+    return input.replace('T', ' ').replace('Z', '').slice(0, 19);
+  }
+  try {
+    const parts = new Intl.DateTimeFormat('zh-CN', {
+      timeZone: 'Asia/Shanghai',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      hour12: false,
+    }).formatToParts(parsed);
+    const get = (type: string) => parts.find((p) => p.type === type)?.value || '';
+    const hour = get('hour') === '24' ? '00' : get('hour');
+    return `${get('year')}-${get('month')}-${get('day')} ${hour}:${get('minute')}:${get('second')} 北京时间`;
+  } catch {
+    return input.replace('T', ' ').replace('Z', '').slice(0, 19);
+  }
+}
+
+export function getBeijingDateString(date: Date = new Date()): string {
+  try {
+    const parts = new Intl.DateTimeFormat('zh-CN', {
+      timeZone: 'Asia/Shanghai',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+    }).formatToParts(date);
+    const get = (type: string) => parts.find((p) => p.type === type)?.value || '';
+    return `${get('year')}-${get('month')}-${get('day')}`;
+  } catch {
+    return date.toISOString().slice(0, 10);
+  }
+}
+
+export function getBeijingIsoString(date: Date = new Date()): string {
+  try {
+    const parts = new Intl.DateTimeFormat('zh-CN', {
+      timeZone: 'Asia/Shanghai',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      hour12: false,
+    }).formatToParts(date);
+    const get = (type: string) => parts.find((p) => p.type === type)?.value || '';
+    const hour = get('hour') === '24' ? '00' : get('hour');
+    return `${get('year')}-${get('month')}-${get('day')}T${hour}:${get('minute')}:${get('second')}+08:00`;
+  } catch {
+    return date.toISOString();
+  }
 }
 
 export function exportToCsv(filename: string, headers: string[], rows: (string | number | null | undefined)[][]) {

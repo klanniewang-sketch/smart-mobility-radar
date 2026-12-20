@@ -404,10 +404,17 @@ def filter_by_overlap_window(
 
 
 def default_http_fetch(url: str, timeout: int, user_agent: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": user_agent})
+    headers = {
+        "User-Agent": user_agent,
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+    }
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         raw_bytes = resp.read()
         encoding = resp.headers.get_content_charset() or "utf-8"
+        if encoding.lower() in {"gb2312", "gbk"}:
+            encoding = "gb18030"
         return raw_bytes.decode(encoding, errors="replace")
 
 

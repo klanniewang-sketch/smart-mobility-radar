@@ -4,9 +4,9 @@
 
 defaults:
   timeout_seconds: 15
-  overlap_hours: 6
+  overlap_hours: 12
   max_items_per_source: 30
-  user_agent: "SmartMobilityRadarBot/1.0 (+https://github.com/smart-mobility-radar)"
+  user_agent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36 SmartMobilityRadar/1.0"
 
 sources:
   # --- Tier 1: 权威官方与监管机构 ---
@@ -61,7 +61,8 @@ sources:
     url: https://www.tht.gov.cn/
     category: policy
     region: 天津滨海高新区
-    enabled: true
+    # GitHub 海外节点访问 tht.gov.cn 持续出现 Network unreachable，暂时关闭以避免每次误报 partial；天津政策继续由 tianjin-gov 与 catarc-news 覆盖
+    enabled: false
     timeout_seconds: 15
     overlap_hours: 12
 
@@ -80,13 +81,13 @@ sources:
   - id: gasgoo-auto
     name: 盖世汽车智能网联资讯
     tier: 2
-    type: rss
-    url: https://auto.gasgoo.com/rss/news.xml
+    type: html
+    url: https://auto.gasgoo.com/
     category: tech
     region: 全国
     enabled: true
     timeout_seconds: 12
-    overlap_hours: 6
+    overlap_hours: 12
 
   - id: 36kr-auto
     name: 36氪汽车与出行频道

@@ -23,7 +23,7 @@ interface DataContextValue {
   data: AllRadarData;
   loading: boolean;
   errors: Record<string, string>;
-  reload: () => void;
+  reload: () => Promise<void>;
   bookmarkedCompanies: string[];
   toggleCompanyBookmark: (id: string) => void;
   bookmarkedOpportunities: string[];
@@ -71,7 +71,8 @@ const emptyData: AllRadarData = {
 const DataContext = createContext<DataContextValue | null>(null);
 
 async function fetchJson<T>(path: string): Promise<T> {
-  const res = await fetch(path, { cache: 'no-cache' });
+  const sep = path.includes('?') ? '&' : '?';
+  const res = await fetch(`${path}${sep}_t=${Date.now()}`, { cache: 'no-store' });
   if (!res.ok) {
     throw new Error(`HTTP ${res.status} (${path})`);
   }
